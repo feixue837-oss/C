@@ -1,0 +1,66 @@
+---
+import type { Company } from "../data/schema";
+import { citiesOf, fmtNum, noteBadge } from "../lib/format";
+import AccuracyBadge from "./AccuracyBadge.astro";
+
+interface Props {
+  company: Company;
+}
+const { company: c } = Astro.props;
+const cw = (c.headcount as { company_wide?: { value: unknown; accuracy: string } }).company_wide;
+const footprint = (c.china_footprint || {}) as { summary?: string };
+---
+{c.header_layout === "huawei" && c.hero ? (
+  <header class="hero">
+    <div class="eyebrow">{c.hero.eyebrow}</div>
+    <h1>{c.hero.title}</h1>
+    <p class="sub">把华为拆成三层来看：第 1 层是五大板块，第 2 层是各板块下的主体与体系，第 3 层是细分的部门、产品线与典型岗位。每个节点都标注了它是<strong>集团母体</strong>、<strong>内部体系</strong>还是<strong>独立公司</strong>，点击任意节点可在右侧查看大白话解释与来源。</p>
+    <div class="kpis">
+      {c.hero.kpis.map((k) => (
+        <div class="kpi"><div class="v">{k.value}<small>{k.unit}</small></div><div class="l">{k.label}</div></div>
+      ))}
+    </div>
+    <p class="kpi-note" set:html={c.hero.note_html} />
+  </header>
+) : (
+  <header class="cohead">
+    <div class="eyebrow">组织架构 · 从粗到细</div>
+    <h1>{c.name_zh} {c.name_en}<small>{c.industry.split("：")[0].split("、")[0]}</small></h1>
+    <p class="sub">{c.one_liner}</p>
+    <div class="facts">
+      <div class="fact"><span class="k">总部 / 背景</span>{c.country_hq}</div>
+      <div class="fact"><span class="k">行业</span>{c.industry}</div>
+      <div class="fact"><span class="k">上市 / 所有权</span>{c.ownership}</div>
+      <div class="fact"><span class="k">官方招聘入口</span><a href={c.careers_url} target="_blank" rel="noopener">{c.careers_url}</a></div>
+      <div class="fact">
+        <span class="k">中国城市分布</span>{citiesOf(c)}
+        {footprint.summary && <span class="sub2" style="display:block;color:var(--muted);font-size:12px">{footprint.summary}</span>}
+      </div>
+      {cw && (
+        <div class="fact">
+          <span class="k">全球人数</span>
+          {typeof cw.value === "number" ? `${fmtNum(cw.value)} 人` : String(cw.value)} <AccuracyBadge label={cw.accuracy} />
+        </div>
+      )}
+    </div>
+    {c.user_notes && c.user_notes.length > 0 && (
+      <div class="notes">
+        <div style="font-size:12.5px;color:var(--muted)">你提供的说法与核实结果：</div>
+        {c.user_notes.map((u) => {
+          const b = noteBadge(u.verified);
+          return (
+            <div class="unote">
+              <div class="q">“{u.note}”</div>
+              <div class="v">
+                <span class:list={["vb", b[0]]}>{b[1]}</span>{u.verified}
+                {c.id === "wiley" && /mvc\.wiley\.cn/.test(u.note) && (
+                  <> 官方招聘页：<a href={c.careers_url} target="_blank" rel="noopener">{c.careers_url}</a></>
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    )}
+  </header>
+)}

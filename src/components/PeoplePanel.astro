@@ -1,0 +1,184 @@
+---
+import type { Company } from "../data/schema";
+import { citiesOf, fmtNum } from "../lib/format";
+import AccuracyBadge from "./AccuracyBadge.astro";
+import SourceList from "./SourceList.astro";
+
+interface Props { company: Company }
+const { company: c } = Astro.props;
+const hc = c.headcount as any;
+const comp = c.compensation as any;
+const wi = c.work_intensity as any;
+const fp = (c.china_footprint || {}) as any;
+const nodeHC = c.node_headcount || {};
+---
+{c.people_layout === "huawei" ? (
+  <section class="panel" id="panel-people" hidden>
+    <h2>各部门人数、薪资与工作强度</h2>
+    <p class="lead">每个数字都带精确度标注。<span class="acc official">官方年报</span> 来自华为官方报告或官网；<span class="acc derived">官方年报推算</span> 由官方数字直接计算；<span class="acc media">公开披露/媒体估算</span> 来自招聘介绍、百科或媒体报道，附年份；<span class="acc ref">公开招聘/职场参考</span> 来自公开的校招薪资汇总；<span class="acc feedback">职场公开反馈</span> 来自员工或求职社区的公开讨论，不是官方数据；<span class="acc none">未公开</span> 表示没有找到可靠公开数字，不做猜测。</p>
+    <div class="cards">
+      <div class="card">
+        <h3>全公司员工：研发 vs 非研发</h3>
+        <div style="font-size:14px">全球员工总数 <strong>{hc.rd_split.total}</strong> <AccuracyBadge label="官方年报" /></div>
+        <div class="split" aria-label="研发与非研发占比">
+          <div style={`width:${hc.rd_split.rd_pct}%;background:#3d6ea8`}>研发 {hc.rd_split.rd_pct}%</div>
+          <div style={`width:${hc.rd_split.non_rd_pct}%;background:#b9b4a8;color:#333`}>非研发 {hc.rd_split.non_rd_pct}%</div>
+        </div>
+        <dl class="kv">
+          <dt>研发员工</dt><dd>{hc.rd_split.rd} <AccuracyBadge label="官方年报" /></dd>
+          <dt>非研发员工</dt><dd>{hc.rd_split.non_rd} <AccuracyBadge label="官方年报推算" /></dd>
+        </dl>
+        <p class="note">{hc.rd_split.note}</p>
+      </div>
+      <div class="card">
+        <h3>薪资水平</h3>
+        <dl class="kv">
+          <dt>人均雇员费用</dt>
+          <dd>
+            <strong>{comp.company_level.value}</strong> <AccuracyBadge label={comp.company_level.accuracy} /><br />
+            <span style="font-size:12.5px;color:var(--muted)">{comp.company_level.note}</span>
+          </dd>
+          <dt>25 届校招开发岗</dt>
+          <dd>
+            <AccuracyBadge label={comp.campus.accuracy} /><br />
+            {comp.campus.bands.map((b: string) => (<><span>{b}</span><br /></>))}
+            <span style="font-size:12.5px;color:var(--muted)">{comp.campus.note}</span>
+          </dd>
+          <dt>各部门薪资</dt>
+          <dd><AccuracyBadge label="未公开" /> {comp.departments}</dd>
+        </dl>
+      </div>
+      <div class="card full">
+        <h3>各单位人数对比</h3>
+        <div id="hcList">
+          {hc.units.map((u: any) => {
+            const d = nodeHC[u.id] || { v: "未公开", acc: "none", src: "华为不按部门披露人数，本次检索也没有找到可靠的公开数字。" };
+            return (
+              <div class="hcrow">
+                <div class="hn"><a href="#" data-goto={u.id}>{u.name}</a></div>
+                <div>
+                  <div class="hv">{d.v} <AccuracyBadge label={d.acc} /></div>
+                  {d.n ? <div class:list={["hcbar", { media: d.acc === "media" }]}><i style={`width:${Math.max(2, d.n / 21.3 * 100).toFixed(1)}%`}></i></div> : null}
+                  <div class="hs">{d.src}</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+        <p class="note">{hc.units_note}</p>
+      </div>
+      <div class="card full">
+        <h3>各部门工作强度 <AccuracyBadge label="职场公开反馈" /></h3>
+        <p class="note" style="margin-top:0">{wi.caveat}</p>
+        <div id="wiList">
+          {wi.order.map((id: string) => {
+            const d = (c.node_intensity || {})[id];
+            if (!d) return null;
+            const nodeName = (() => {
+              let found = id;
+              const walk = (n: any) => { if (n.id === id) found = n.name; (n.children || []).forEach(walk); };
+              walk(c.org_tree);
+              return found;
+            })();
+            return (
+              <div class="hcrow">
+                <div class="hn"><a href="#" data-goto={id}>{nodeName}</a></div>
+                <div>
+                  <div class="hv"><span class="wi">强度：{d.r}</span> <AccuracyBadge label="feedback" /></div>
+                  <div class="hs">{d.why}</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  </section>
+) : (
+  <section class="panel" id="panel-people" hidden>
+    <h2>{c.name_zh}：人数、薪资与工作强度</h2>
+    <p class="lead">每个数字都带精确度标注。<span class="acc official">官方年报</span> 指公司年报或官网披露；<span class="acc derived">官方年报推算</span> 由官方数字直接计算；<span class="acc media">公开披露/媒体估算</span> 来自第三方或媒体；<span class="acc ref">公开招聘/职场参考</span> 来自招聘平台挂牌薪资；<span class="acc feedback">职场公开反馈</span> 来自员工评价，非官方；<span class="acc none">未公开</span> 表示没有可靠公开数字，不做猜测。</p>
+    <div class="cards">
+      <div class="card full">
+        <h3>人数</h3>
+        <div class="hcrow">
+          <div class="hn"><a href="#" data-goto={c.org_tree.id}>全球员工</a></div>
+          <div>
+            <div class="hv">{(typeof hc.company_wide.value === "number" ? fmtNum(hc.company_wide.value) + " 人" : hc.company_wide.value) + (hc.company_wide.as_of ? "（" + hc.company_wide.as_of + "）" : "")} <AccuracyBadge label={hc.company_wide.accuracy} /></div>
+            {hc.company_wide.note && <div class="hs">{hc.company_wide.note}</div>}
+          </div>
+        </div>
+        {(hc.regions || []).map((r: any) => (
+          <div class="hcrow"><div class="hn">地区：{r.unit}</div><div><div class="hv">{fmtNum(r.value)} 人 <AccuracyBadge label={r.accuracy} /></div>{r.note && <div class="hs">{r.note}</div>}</div></div>
+        ))}
+        <div class="hcrow">
+          <div class="hn">中国区员工</div>
+          <div>
+            <div class="hv">{(hc.china?.value == null ? "未公开" : (typeof hc.china.value === "number" ? fmtNum(hc.china.value) + " 人" : hc.china.value) + (hc.china.as_of ? "（" + hc.china.as_of + "）" : ""))} <AccuracyBadge label={hc.china?.accuracy} /></div>
+            {[hc.china?.note, hc.china?.platform_hint ? "参考：" + hc.china.platform_hint : ""].filter(Boolean).length > 0 && (
+              <div class="hs">{[hc.china?.note, hc.china?.platform_hint ? "参考：" + hc.china.platform_hint : ""].filter(Boolean).join(" ")}</div>
+            )}
+          </div>
+        </div>
+        {(hc.china_units || []).map((u: any) => (
+          <div class="hcrow"><div class="hn">{u.unit}</div><div><div class="hv">{typeof u.value === "number" ? fmtNum(u.value) + " 人" : u.value} <AccuracyBadge label={u.accuracy} /></div>{u.note && <div class="hs">{u.note}</div>}</div></div>
+        ))}
+        {(hc.departments || []).map((d: any) => (
+          <div class="hcrow"><div class="hn">部门：{d.unit}</div><div><div class="hv">{d.value == null ? "未公开" : fmtNum(d.value) + " 人" + (d.share ? "（" + d.share + "）" : "")} <AccuracyBadge label={d.accuracy} /></div>{d.note && <div class="hs">{d.note}</div>}</div></div>
+        ))}
+        {hc.gender && (
+          <div class="hcrow"><div class="hn">性别构成</div><div><div class="hv">{hc.gender.value} <AccuracyBadge label={hc.gender.accuracy} /></div>{hc.gender.latest_range && <div class="hs">{hc.gender.latest_range}</div>}</div></div>
+        )}
+      </div>
+      <div class="card full">
+        <h3>薪资水平</h3>
+        <dl class="kv">
+          <dt>全公司</dt>
+          <dd>
+            {comp.company_level?.value ? <>{comp.company_level.value} </> : null}
+            <AccuracyBadge label={comp.company_level?.accuracy} />
+            {comp.company_level?.note && <><br /><span style="font-size:12.5px;color:var(--muted)">{comp.company_level.note}</span></>}
+            {comp.company_level?.basis && <><br /><span style="font-size:12.5px;color:var(--muted)">{comp.company_level.basis}</span></>}
+          </dd>
+          <dt>部门级薪资</dt>
+          <dd><AccuracyBadge label="未公开" /> {comp.departments || ""}</dd>
+        </dl>
+        <h3 style="margin-top:14px">中国区岗位薪资参考 <AccuracyBadge label={comp.china?.accuracy} /></h3>
+        {(comp.china?.as_of || comp.china?.currency) && <p class="note" style="margin-top:0">{[comp.china.currency, comp.china.as_of].filter(Boolean).join(" · ")}</p>}
+        {(comp.china?.bands || []).map((b: any) => (
+          <div class="payband"><div>{b.role}</div><div class="pr">{b.cities || ""}</div><div><strong>{b.range}</strong></div><div class="pr">{b.requirement || b.note || ""}</div></div>
+        ))}
+        {comp.china?.other && <p class="note">{comp.china.other}</p>}
+        {comp.china?.note && <p class="note">{comp.china.note}</p>}
+        <SourceList items={comp.china?.source} />
+      </div>
+      <div class="card full">
+        <h3>工作强度 <AccuracyBadge label="职场公开反馈" /></h3>
+        <div class="hcrow"><div class="hn">全公司整体</div><div><div class="hv"><span class="wi">强度：{wi.overall.rating}</span> <AccuracyBadge label="职场公开反馈" /></div><div class="hs">{wi.overall.rationale}</div></div></div>
+        {(wi.departments || []).map((d: any) => (
+          <div class="hcrow"><div class="hn">{d.unit}</div><div><div class="hv"><span class="wi">强度：{d.rating}</span> <AccuracyBadge label="职场公开反馈" /></div><div class="hs">{d.rationale}</div></div></div>
+        ))}
+        {wi.caveat && <p class="note">{wi.caveat}</p>}
+      </div>
+      <div class="card full">
+        <h3>中国办公室与福利核实</h3>
+        <dl class="kv">
+          <dt>中国分布</dt><dd>{citiesOf(c)}{fp.summary ? `（${fp.summary}）` : ""}</dd>
+          {fp.offices && (<><dt>办公室</dt><dd>{fp.offices.join("；")}</dd></>)}
+          {fp.entities && (<><dt>中国主体</dt><dd>{fp.entities.join("；")}</dd></>)}
+        </dl>
+        <SourceList items={fp.source} />
+        {c.benefits && c.benefits.length > 0 && (
+          <>
+            <h3 style="margin-top:12px">福利与办公方式</h3>
+            <ul class="scale">{c.benefits.map((b) => <li>{b}</li>)}</ul>
+          </>
+        )}
+      </div>
+      <div class="card full">
+        <h3>主要来源</h3>
+        <SourceList items={c.sources} />
+      </div>
+    </div>
+  </section>
+)}

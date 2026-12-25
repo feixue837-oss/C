@@ -1,0 +1,172 @@
+---
+import type { Company } from "../data/schema";
+import { fmtNum, PALETTE } from "../lib/format";
+import AccuracyBadge from "./AccuracyBadge.astro";
+import SourceList from "./SourceList.astro";
+
+interface Props { company: Company }
+const { company: c } = Astro.props;
+const f = c.financials as any;
+
+function segVal(s: any) {
+  if (s.sales_billion_jpy != null) return { n: s.sales_billion_jpy, t: fmtNum(s.sales_billion_jpy) + " 十亿日元" };
+  if (s.revenue_million_usd != null) return { n: s.revenue_million_usd, t: fmtNum(s.revenue_million_usd) + " 百万美元" };
+  if (s.revenue_million_nok != null) return { n: s.revenue_million_nok, t: fmtNum(s.revenue_million_nok) + " 百万挪威克朗" };
+  return { n: 0, t: "" };
+}
+
+const segs = f.segments || [];
+const items: any[] = [];
+segs.forEach((s: any) => {
+  const v = segVal(s);
+  items.push({ name: s.name, n: v.n, t: v.t, share: s.share || s.share_of_segment_total || "", extra: s.operating_profit_billion_jpy != null ? "营业利润 " + s.operating_profit_billion_jpy + " 十亿日元" : "" });
+  (s.children || []).forEach((ch: any) => {
+    const cv = segVal(ch);
+    items.push({ name: "　└ " + ch.name, n: cv.n, t: cv.t, share: ch.share || "" });
+  });
+});
+const top = segs.map((s: any) => ({ name: s.name, n: segVal(s).n }));
+const tot = top.reduce((a: number, x: any) => a + x.n, 0) || 1;
+const max = Math.max(...items.map((x) => x.n), 0.0001);
+const parent = f.parent_context || {};
+---
+{c.finance_layout === "huawei" ? (
+  <section class="panel" id="panel-fin" hidden>
+    <h2>{f.title}</h2>
+    <p class="lead">{f.lead}</p>
+    <div class="cards">
+      <div class="card">
+        <h3>{f.segment_title}</h3>
+        <div class="stack" aria-label="业务板块收入占比">
+          {f.segments.map((s: any) => (
+            <span style={`width:${s.stack_pct}%;background:${s.color}`} title={`${s.name} ${s.share}`}></span>
+          ))}
+        </div>
+        <div class="bars">
+          {f.segments.map((s: any) => (
+            <div class="bar"><div class="bl">{s.name}</div><div class="bt"><div class="bf" style={`width:${s.bar_pct}%;background:${s.color}`}></div></div><div class="bv">{s.display}<small>{s.share} · {s.yoy}</small></div></div>
+          ))}
+        </div>
+        <p class="note">{f.segments_note}</p>
+      </div>
+      <div class="card">
+        <h3>{f.region_title}</h3>
+        <div class="stack" aria-label="区域收入占比">
+          {f.regions.map((s: any) => (
+            <span style={`width:${s.stack_pct}%;background:${s.color}`} title={`${s.name} ${s.share}`}></span>
+          ))}
+        </div>
+        <div class="bars">
+          {f.regions.map((s: any) => (
+            <div class="bar"><div class="bl">{s.name}</div><div class="bt"><div class="bf" style={`width:${s.bar_pct}%;background:${s.color}`}></div></div><div class="bv">{s.display}<small>{s.share} · {s.yoy}</small></div></div>
+          ))}
+        </div>
+        <p class="note">{f.regions_note}</p>
+      </div>
+      <div class="card full">
+        <h3>{f.cost_title}</h3>
+        <table class="fin">
+          <thead><tr><th>项目</th><th>{f.cost_amount_header}</th><th>占收入</th><th>说明</th></tr></thead>
+          <tbody>
+            {f.cost_breakdown.map((r: any) => (
+              <tr class={r.row || undefined}>
+                <td>{r.item}</td><td>{r.amount}</td><td>{r.pct_of_revenue}</td><td style="text-align:left">{r.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <div class="bars" style="margin-top:14px">
+          {f.cost_bars.map((b: any) => (
+            <div class="bar"><div class="bl">{b.name}</div><div class="bt"><div class="bf" style={`width:${b.width}%;background:${b.color}`}></div></div><div class="bv">{b.pct}</div></div>
+          ))}
+        </div>
+        <div class="callout"><strong>注意：</strong>{f.callout}</div>
+        <p class="note" set:html={f.source_note_html} />
+      </div>
+    </div>
+  </section>
+) : (
+  <section class="panel" id="panel-fin" hidden>
+    <h2>{c.name_zh}：收入与成本费用</h2>
+    {f.status === "未公开" ? (
+      <>
+        <p class="lead">该公司不公开财务报表。</p>
+        <div class="cards">
+          <div class="card full"><div class="unknown-card"><div class="big">未公开</div><p>{f.summary}</p></div></div>
+          <div class="card full">
+            <h3>母公司 / 集团背景：{parent.parent || ""}</h3>
+            <dl class="kv">
+              {parent.fiscal_year && (<><dt>财年</dt><dd>{parent.fiscal_year}</dd></>)}
+              {parent.currency && (<><dt>币种</dt><dd>{parent.currency}</dd></>)}
+              {parent.sales && (<><dt>销售额</dt><dd>{parent.sales} {parent.accuracy && parent.sales !== "未公开" ? <AccuracyBadge label={parent.accuracy} /> : null}</dd></>)}
+              {parent.ordinary_income && (<><dt>经常利润</dt><dd>{parent.ordinary_income} {parent.accuracy && parent.ordinary_income !== "未公开" ? <AccuracyBadge label={parent.accuracy} /> : null}</dd></>)}
+              {parent.revenue && (<><dt>收入</dt><dd>{parent.revenue} {parent.accuracy && parent.revenue !== "未公开" ? <AccuracyBadge label={parent.accuracy} /> : null}</dd></>)}
+            </dl>
+            {parent.note && <div class="callout">{parent.note}</div>}
+            <SourceList items={parent.source} />
+          </div>
+        </div>
+      </>
+    ) : (
+      <>
+        <p class="lead">
+          {f.fiscal_year}，币种：{f.currency}{f.accounting ? `，会计准则：${f.accounting}` : ""}。
+          总收入 {f.total_revenue?.display || ""}
+          {f.total_revenue?.yoy ? `（${/^[+−-]/.test(f.total_revenue.yoy) ? "同比 " : ""}${f.total_revenue.yoy}）` : ""}
+          {" "}<AccuracyBadge label={f.accuracy} />
+        </p>
+        <div class="cards">
+          {segs.length > 0 && (
+            <div class="card full">
+              <h3>{c.id === "airbnb" ? "按房源所在地区的收入" : "按业务板块的收入"}</h3>
+              <div class="stack">
+                {top.map((x: any, i: number) => (
+                  <span style={`width:${(x.n / tot * 100).toFixed(1)}%;background:${PALETTE[i % PALETTE.length]}`}></span>
+                ))}
+              </div>
+              <div class="bars">
+                {items.map((x: any, i: number) => (
+                  <div class="bar">
+                    <div class="bl">{x.name}</div>
+                    <div class="bt"><div class="bf" style={`width:${(x.n / max * 100).toFixed(1)}%;background:${PALETTE[i % PALETTE.length]}`}></div></div>
+                    <div class="bv">{x.t}<small>{x.share}{x.extra ? ` · ${x.extra}` : ""}</small></div>
+                  </div>
+                ))}
+              </div>
+              {f.segments_note && <p class="note">{f.segments_note}</p>}
+            </div>
+          )}
+          {(f.cost_breakdown || []).length > 0 && (
+            <div class="card full">
+              <h3>从收入到利润：成本、费用与利润</h3>
+              {f.cost_breakdown_note && <p class="note" style="margin-top:0">{f.cost_breakdown_note}</p>}
+              <table class="fin">
+                <thead><tr><th>项目</th><th>金额</th><th>占收入</th><th>说明</th></tr></thead>
+                <tbody>
+                  {f.cost_breakdown.map((r: any) => {
+                    const amt = r.amount_billion_jpy != null ? fmtNum(r.amount_billion_jpy) + " 十亿日元" : r.amount_million_usd != null ? fmtNum(r.amount_million_usd) + " 百万美元" : r.amount_million_nok != null ? fmtNum(r.amount_million_nok) + " 百万挪威克朗" : (r.amount || "");
+                    const cls = /^(营业利润|净利润|本期利润|毛利|EBITDA)/.test(r.item) ? "sub" : undefined;
+                    const note = [r.yoy ? "同比 " + r.yoy : "", r.note || "", r.detail || ""].filter(Boolean).join("；");
+                    return (
+                      <tr class={cls}><td>{r.item}</td><td>{amt}</td><td>{r.pct_of_revenue || ""}</td><td style="text-align:left">{note}</td></tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+              <div class="bars" style="margin-top:14px">
+                {f.cost_breakdown.map((r: any, i: number) => {
+                  const pct = parseFloat(r.pct_of_revenue) || 0;
+                  return (
+                    <div class="bar"><div class="bl">{r.item}</div><div class="bt"><div class="bf" style={`width:${Math.min(100, pct).toFixed(1)}%;background:${PALETTE[i % PALETTE.length]}`}></div></div><div class="bv">{r.pct_of_revenue || ""}</div></div>
+                  );
+                })}
+              </div>
+              {f.note && <div class="callout">{f.note}</div>}
+              <SourceList items={f.source} />
+            </div>
+          )}
+        </div>
+      </>
+    )}
+  </section>
+)}

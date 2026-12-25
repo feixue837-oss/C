@@ -1,0 +1,843 @@
+{
+  "id": "dnv",
+  "name_zh": "DNV 挪威船级社",
+  "name_en": "DNV",
+  "country_hq": "挪威",
+  "industry": "船级社、认证、检测、技术保障与风险管理",
+  "ownership": "由 Det Norske Veritas 基金会拥有，不上市",
+  "listed": false,
+  "one_liner": "独立的技术保障和风险管理机构，为船舶、能源、企业管理和供应链等提供检验、认证、咨询和软件。",
+  "user_notes": [
+    {
+      "note": "北京、上海、天津、广州、深圳、威海、舟山、青岛、大连等沿海城市有岗位，全职兼职都有",
+      "verified": "DNV 中国招聘页称在中国 21 个城市设有 32 个办事处；当前职位列出上海、北京、天津、广州、威海、烟台、舟山、大连等地。职位类型有长期雇员和定期合同雇员；“兼职”未逐项核实"
+    },
+    {
+      "note": "上下班不打卡，每周两天居家办公，免费自助午餐",
+      "verified": "未在官方页面核实；猎聘岗位福利列出带薪年假、餐费补贴、企业年金等"
+    }
+  ],
+  "org_tree": {
+    "id": "dnv-root",
+    "name": "DNV",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "1864 年成立，由基金会拥有。2025 年收入 352.91 亿挪威克朗，员工 15,380 人。",
+    "source": [
+      {
+        "title": "DNV Annual Report 2025",
+        "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+      }
+    ],
+    "children": [
+      {
+        "id": "dnv-biz",
+        "name": "业务领域（2025 年报口径）",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "2025 年按六个业务领域披露收入和员工。",
+        "source": [
+          {
+            "title": "DNV Annual Report 2025",
+            "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+          }
+        ],
+        "children": [
+          {
+            "id": "dnv-mar",
+            "name": "海事（Maritime）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "船舶和海工装备的入级、检验、技术咨询，覆盖设计、建造和营运阶段。",
+            "scale": [
+              "2025 年收入 117.06 亿挪威克朗，占 33.2%",
+              "员工 3,629 人"
+            ],
+            "roles": [
+              "验船师（新造船/营运船）",
+              "审图工程师",
+              "项目经理"
+            ],
+            "source": [
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              }
+            ],
+            "children": [
+              {
+                "id": "dnv-mar-nb",
+                "name": "新造船检验",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "在船厂监督新船建造是否符合规范和法规。",
+                "roles": [
+                  "Newbuilding Surveyor"
+                ],
+                "source": [
+                  {
+                    "title": "DNV China | Jobs in China",
+                    "url": "https://jobs.dnv.com/locations/china"
+                  }
+                ]
+              },
+              {
+                "id": "dnv-mar-fis",
+                "name": "营运船检验",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "对在航船舶做定期检验，常需登船和出差。",
+                "roles": [
+                  "Fleet in Service Surveyor",
+                  "General Surveyor"
+                ],
+                "source": [
+                  {
+                    "title": "DNV China | Jobs in China",
+                    "url": "https://jobs.dnv.com/locations/china"
+                  }
+                ]
+              },
+              {
+                "id": "dnv-mar-approval",
+                "name": "审图与认可",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "审查船舶设计图纸和设备材料认证。",
+                "roles": [
+                  "Project Manager Approval",
+                  "审图工程师"
+                ],
+                "source": [
+                  {
+                    "title": "DNV China | Jobs in China",
+                    "url": "https://jobs.dnv.com/locations/china"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dnv-es",
+            "name": "能源系统（Energy Systems）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "面向电力、油气、可再生能源的技术咨询、认证和风险管理。",
+            "scale": [
+              "2025 年收入 122.17 亿挪威克朗，占 34.6%",
+              "员工 5,131 人"
+            ],
+            "roles": [
+              "可再生能源认证项目经理",
+              "能源顾问",
+              "叶片与材料工程师"
+            ],
+            "source": [
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              },
+              {
+                "title": "DNV China | Jobs in China",
+                "url": "https://jobs.dnv.com/locations/china"
+              }
+            ]
+          },
+          {
+            "id": "dnv-ba",
+            "name": "业务保障（Business Assurance）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "ISO 等管理体系认证和培训。",
+            "scale": [
+              "2025 年收入 44.04 亿挪威克朗，占 12.5%",
+              "员工 1,720 人"
+            ],
+            "roles": [
+              "审核员",
+              "销售",
+              "培训师"
+            ],
+            "source": [
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              },
+              {
+                "title": "DNV China | Jobs in China",
+                "url": "https://jobs.dnv.com/locations/china"
+              }
+            ]
+          },
+          {
+            "id": "dnv-sc",
+            "name": "供应链与产品保障（Supply Chain & Product Assurance）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "产品、设施和供应链的检验认证，覆盖食品、医疗器械、陆上交通等。",
+            "scale": [
+              "2025 年收入 25.72 亿挪威克朗，占 7.3%",
+              "员工 1,420 人"
+            ],
+            "roles": [
+              "检验员",
+              "审核员"
+            ],
+            "source": [
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              }
+            ]
+          },
+          {
+            "id": "dnv-ds",
+            "name": "数字解决方案（Digital Solutions）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "资产管理、风险分析等工业软件。",
+            "scale": [
+              "2025 年收入 14.43 亿挪威克朗，占 4.1%",
+              "员工 600 人"
+            ],
+            "roles": [
+              "软件工程师",
+              "产品顾问"
+            ],
+            "source": [
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              }
+            ]
+          },
+          {
+            "id": "dnv-acc",
+            "name": "加速器（The Accelerator，含网络安全等）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "培育新业务的板块，包含 DNV Cyber 网络安全等。",
+            "scale": [
+              "2025 年收入 27.24 亿挪威克朗，占 7.7%",
+              "员工 827 人"
+            ],
+            "roles": [
+              "网络安全工程师",
+              "AI 研究员"
+            ],
+            "source": [
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dnv-func",
+        "name": "全球共享服务与集团职能",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "包括集团研发、房地产等。",
+        "scale": [
+          "员工 2,053 人，占 13.3%"
+        ],
+        "source": [
+          {
+            "title": "DNV Annual Report 2025",
+            "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+          }
+        ],
+        "children": [
+          {
+            "id": "dnv-rd",
+            "name": "集团研发（Group Research and Development）",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "前瞻研究和能源转型预测。",
+            "source": [
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dnv-cn",
+        "name": "大中国区",
+        "type": "group",
+        "level": 1,
+        "category": "china",
+        "conf": "official",
+        "plain": "1888 年在中国设立办事处，现在是 DNV 的重要战略区域。",
+        "scale": [
+          "中国员工 1,080 人（2025 年，年报；女性 320、男性 760）",
+          "21 个城市、32 个办事处（招聘页）"
+        ],
+        "source": [
+          {
+            "title": "DNV Annual Report 2025",
+            "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+          },
+          {
+            "title": "DNV China | Jobs in China",
+            "url": "https://jobs.dnv.com/locations/china"
+          }
+        ],
+        "children": [
+          {
+            "id": "dnv-cn-entity",
+            "name": "挪威船级社（中国）有限公司 / DNV China Company Limited",
+            "type": "company",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "中国主要运营主体。",
+            "source": [
+              {
+                "title": "猎聘：DNV 上海 Sales Executive",
+                "url": "https://www.liepin.com/job/1976067113.shtml"
+              },
+              {
+                "title": "DNV Annual Report 2025",
+                "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+              }
+            ]
+          },
+          {
+            "id": "dnv-cn-south",
+            "name": "海事 Area China South",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "隶属海事大中华区，4 个主要地点、100 多名员工，负责船舶和海工入级及材料部件认证。",
+            "source": [
+              {
+                "title": "猎聘：DNV 青岛 General Surveyor",
+                "url": "https://www.liepin.com/job/1977187407.shtml"
+              }
+            ]
+          },
+          {
+            "id": "dnv-cn-coast",
+            "name": "沿海检验站点",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "上海、天津、广州、威海、烟台、舟山、大连、青岛等地有验船师岗位。",
+            "roles": [
+              "验船师"
+            ],
+            "source": [
+              {
+                "title": "DNV China | Jobs in China",
+                "url": "https://jobs.dnv.com/locations/china"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2025 年（截至 2025-12-31）",
+    "currency": "NOK",
+    "total_revenue": {
+      "value": 35290.9,
+      "unit": "百万挪威克朗",
+      "display": "352.91 亿挪威克朗",
+      "yoy": "+0.9%"
+    },
+    "segments": [
+      {
+        "name": "能源系统 Energy Systems",
+        "revenue_million_nok": 12217.2,
+        "share": "34.6%"
+      },
+      {
+        "name": "海事 Maritime",
+        "revenue_million_nok": 11705.7,
+        "share": "33.2%"
+      },
+      {
+        "name": "业务保障 Business Assurance",
+        "revenue_million_nok": 4403.8,
+        "share": "12.5%"
+      },
+      {
+        "name": "加速器 The Accelerator",
+        "revenue_million_nok": 2724,
+        "share": "7.7%"
+      },
+      {
+        "name": "供应链与产品保障 Supply Chain & Product Assurance",
+        "revenue_million_nok": 2571.9,
+        "share": "7.3%"
+      },
+      {
+        "name": "数字解决方案 Digital Solutions",
+        "revenue_million_nok": 1443.4,
+        "share": "4.1%"
+      },
+      {
+        "name": "房地产 Real Estate",
+        "revenue_million_nok": 44.9,
+        "share": "0.1%"
+      },
+      {
+        "name": "其他 Other",
+        "revenue_million_nok": 179.9,
+        "share": "0.5%"
+      }
+    ],
+    "cost_breakdown_note": "DNV 是服务型机构，不单独列示销售成本和毛利。",
+    "cost_breakdown": [
+      {
+        "item": "薪酬费用合计",
+        "amount_million_nok": 20107.3,
+        "pct_of_revenue": "57.0%",
+        "detail": "工资 146.97 亿、利润分享奖金 14.57 亿、工资税 17.31 亿、养老金 12.72 亿、其他 9.51 亿"
+      },
+      {
+        "item": "其他经营费用",
+        "amount_million_nok": 9568.5,
+        "pct_of_revenue": "27.1%"
+      },
+      {
+        "item": "EBITDA",
+        "amount_million_nok": 5615.1,
+        "pct_of_revenue": "15.9%"
+      },
+      {
+        "item": "折旧、摊销及减值",
+        "amount_million_nok": 1266.1,
+        "pct_of_revenue": "3.6%"
+      },
+      {
+        "item": "营业利润（EBIT）",
+        "amount_million_nok": 4349,
+        "pct_of_revenue": "12.3%"
+      },
+      {
+        "item": "年度利润",
+        "amount_million_nok": 3153.5,
+        "pct_of_revenue": "8.9%"
+      }
+    ],
+    "accuracy": "官方年报",
+    "source": [
+      {
+        "title": "DNV Annual Report 2025",
+        "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+      }
+    ]
+  },
+  "headcount": {
+    "company_wide": {
+      "value": 15380,
+      "as_of": "2025-12-31",
+      "accuracy": "官方年报",
+      "note": "可持续披露表按人力数据库统计为 15,298 人，差额 82 人为新收购公司员工",
+      "source": [
+        {
+          "title": "DNV Annual Report 2025",
+          "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "能源系统",
+        "value": 5131,
+        "share": "33.4%",
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "海事",
+        "value": 3629,
+        "share": "23.6%",
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "全球共享服务与集团职能",
+        "value": 2053,
+        "share": "13.3%",
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "业务保障",
+        "value": 1720,
+        "share": "11.2%",
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "供应链与产品保障",
+        "value": 1420,
+        "share": "9.2%",
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "加速器",
+        "value": 827,
+        "share": "5.4%",
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "数字解决方案",
+        "value": 600,
+        "share": "3.9%",
+        "accuracy": "官方年报"
+      }
+    ],
+    "china": {
+      "value": 1080,
+      "as_of": "2025 年",
+      "accuracy": "官方年报",
+      "note": "2024 年为 1,035 人；女性占 29.6%",
+      "source": [
+        {
+          "title": "DNV Annual Report 2025",
+          "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+        }
+      ]
+    },
+    "china_units": [
+      {
+        "unit": "海事 Area China South",
+        "value": "100 多名",
+        "accuracy": "公开披露/媒体估算",
+        "note": "猎聘职位描述",
+        "source": [
+          {
+            "title": "猎聘：DNV 青岛 General Surveyor",
+            "url": "https://www.liepin.com/job/1977187407.shtml"
+          }
+        ]
+      }
+    ]
+  },
+  "compensation": {
+    "company_level": {
+      "value": "人均薪酬费用约 132.9 万挪威克朗/全职当量；其中人均工资约 97.1 万挪威克朗",
+      "accuracy": "官方年报推算",
+      "basis": "2025 年薪酬费用合计 201.073 亿挪威克朗 ÷ 全职当量 15,135；工资 146.966 亿 ÷ 15,135。包含奖金、工资税、养老金，是全球平均，挪威等北欧薪酬较高，不能代表中国",
+      "source": [
+        {
+          "title": "DNV Annual Report 2025",
+          "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+        }
+      ]
+    },
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "CNY",
+      "bands": [
+        {
+          "role": "Sales Executive（业务保障）",
+          "cities": "上海-长宁区",
+          "range": "10–15k（猎聘标注，通常为月薪）",
+          "requirement": "3–5 年，本科"
+        },
+        {
+          "role": "General Surveyor（验船师）",
+          "cities": "青岛-市北区",
+          "range": "150–200k（猎聘标注，通常为年薪）",
+          "requirement": "3–5 年，大专"
+        },
+        {
+          "role": "项目经理/主管（审图）",
+          "cities": "上海-长宁区",
+          "range": "300–500k（猎聘标注，通常为年薪）",
+          "requirement": "10 年以上，本科"
+        }
+      ],
+      "note": "猎聘页面未写明“月”或“年”，按平台惯例判断口径。",
+      "source": [
+        {
+          "title": "猎聘：DNV 上海 Sales Executive",
+          "url": "https://www.liepin.com/job/1976067113.shtml"
+        },
+        {
+          "title": "猎聘：DNV 青岛 General Surveyor",
+          "url": "https://www.liepin.com/job/1977187407.shtml"
+        },
+        {
+          "title": "猎聘：DNV 上海 项目经理/主管",
+          "url": "https://www.liepin.com/job/1976307941.shtml"
+        }
+      ]
+    },
+    "departments": "部门级薪资未公开。"
+  },
+  "work_intensity": {
+    "overall": {
+      "rating": "中",
+      "basis": "职场公开反馈",
+      "rationale": "Indeed 工作生活平衡 3.8/5（446 条评价），员工提到时间和地点灵活；DNV 中国 2025 年获 HRoot 最佳雇主。",
+      "source": [
+        {
+          "title": "Indeed：DNV Employee Reviews",
+          "url": "https://www.indeed.com/cmp/Dnv/reviews"
+        },
+        {
+          "title": "龙de船人 2025-12-31：DNV 中国获评 HRoot 2025 年度最佳雇主",
+          "url": "https://www.imarine.cn/212365.html"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "海事验船师（新造船/营运船）",
+        "rating": "中高",
+        "basis": "职场公开反馈",
+        "rationale": "需要去船厂、码头或登船检验，出差多，部分检验受船期影响要在非工作时间进行。"
+      },
+      {
+        "unit": "审图与认可",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "以办公室审图为主，项目节点前较忙。"
+      },
+      {
+        "unit": "能源系统咨询与认证",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "项目制工作，强度随项目周期变化，有一定出差。"
+      },
+      {
+        "unit": "业务保障审核员",
+        "rating": "中高",
+        "basis": "职场公开反馈",
+        "rationale": "审核员需到客户现场审核，出差频繁。"
+      },
+      {
+        "unit": "数字解决方案 / 网络安全",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "以办公室和远程技术工作为主。"
+      },
+      {
+        "unit": "职能与共享服务",
+        "rating": "偏低",
+        "basis": "职场公开反馈",
+        "rationale": "后台岗位节奏相对稳定。"
+      }
+    ],
+    "caveat": "部门评级为定性判断。"
+  },
+  "china_footprint": {
+    "summary": "21 个城市、32 个办事处；员工 1,080 人（2025 年报）",
+    "cities": [
+      "北京",
+      "上海",
+      "天津",
+      "广州",
+      "深圳",
+      "威海",
+      "烟台",
+      "舟山",
+      "青岛",
+      "大连",
+      "江阴等"
+    ],
+    "source": [
+      {
+        "title": "DNV China | Jobs in China",
+        "url": "https://jobs.dnv.com/locations/china"
+      },
+      {
+        "title": "DNV Annual Report 2025",
+        "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+      }
+    ]
+  },
+  "benefits": [
+    "利润分享计划：按营业利润的一定比例与员工分享，2025 年计提 14.57 亿挪威克朗（年报）",
+    "五险一金、带薪年假、定期体检、补充商业医疗保险、企业年金、出差补贴（猎聘岗位，企业提供）",
+    "部分岗位有餐费补贴（猎聘）",
+    "用户提到的不打卡、每周两天居家、免费自助午餐：未在官方页面核实"
+  ],
+  "careers_url": "https://jobs.dnv.com/locations/china",
+  "sources": [
+    {
+      "title": "DNV Annual Report 2025",
+      "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/26/669431_DNV%20Annual%20Report%202025.pdf"
+    },
+    {
+      "title": "DNV Annual Report 页面",
+      "url": "https://www.dnv.com/annualreport/"
+    },
+    {
+      "title": "DNV China | Jobs in China",
+      "url": "https://jobs.dnv.com/locations/china"
+    },
+    {
+      "title": "龙de船人 2025-12-31：DNV 中国获评 HRoot 2025 年度最佳雇主",
+      "url": "https://www.imarine.cn/212365.html"
+    },
+    {
+      "title": "猎聘：DNV 上海 Sales Executive",
+      "url": "https://www.liepin.com/job/1976067113.shtml"
+    },
+    {
+      "title": "猎聘：DNV 青岛 General Surveyor",
+      "url": "https://www.liepin.com/job/1977187407.shtml"
+    },
+    {
+      "title": "猎聘：DNV 上海 项目经理/主管",
+      "url": "https://www.liepin.com/job/1976307941.shtml"
+    },
+    {
+      "title": "Indeed：DNV Employee Reviews",
+      "url": "https://www.indeed.com/cmp/Dnv/reviews"
+    }
+  ],
+  "nav_label": "7. DNV 挪威船级社",
+  "nav_sub": "认证/海事/能源",
+  "sort": 7,
+  "filter_mode": "category",
+  "search_placeholder": "搜索名称、解释、细分部门或岗位",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "node_headcount": {
+    "dnv-root": {
+      "v": "15,380 人",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报（截至 2025-12-31）。 可持续披露表按人力数据库统计为 15,298 人，差额 82 人为新收购公司员工"
+    },
+    "dnv-cn": {
+      "v": "1,080 人",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报：中国员工 1,080 人（2024 年为 1,035 人），女性占 29.6%。"
+    },
+    "dnv-cn-entity": {
+      "v": "1,080 人（大中国区）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报披露的中国员工数。"
+    },
+    "dnv-cn-south": {
+      "v": "100 多名",
+      "acc": "公开披露/媒体估算",
+      "src": "猎聘职位描述中的说法。"
+    },
+    "dnv-func": {
+      "v": "2,053 人（13.3%）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报按业务领域披露的员工数。"
+    },
+    "dnv-es": {
+      "v": "5,131 人（33.4%）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报按业务领域披露的员工数。"
+    },
+    "dnv-mar": {
+      "v": "3,629 人（23.6%）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报按业务领域披露的员工数。"
+    },
+    "dnv-ba": {
+      "v": "1,720 人（11.2%）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报按业务领域披露的员工数。"
+    },
+    "dnv-sc": {
+      "v": "1,420 人（9.2%）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报按业务领域披露的员工数。"
+    },
+    "dnv-acc": {
+      "v": "827 人（5.4%）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报按业务领域披露的员工数。"
+    },
+    "dnv-ds": {
+      "v": "600 人（3.9%）",
+      "acc": "官方年报",
+      "src": "DNV 2025 年年报按业务领域披露的员工数。"
+    }
+  },
+  "node_intensity": {
+    "dnv-root": {
+      "r": "中",
+      "why": "Indeed 工作生活平衡 3.8/5（446 条评价），员工提到时间和地点灵活；DNV 中国 2025 年获 HRoot 最佳雇主。",
+      "unit": "全公司"
+    },
+    "dnv-mar-nb": {
+      "r": "中高",
+      "why": "需要去船厂、码头或登船检验，出差多，部分检验受船期影响要在非工作时间进行。",
+      "unit": "海事验船师（新造船/营运船）"
+    },
+    "dnv-mar-fis": {
+      "r": "中高",
+      "why": "需要去船厂、码头或登船检验，出差多，部分检验受船期影响要在非工作时间进行。",
+      "unit": "海事验船师（新造船/营运船）"
+    },
+    "dnv-mar-approval": {
+      "r": "中",
+      "why": "以办公室审图为主，项目节点前较忙。",
+      "unit": "审图与认可"
+    },
+    "dnv-es": {
+      "r": "中",
+      "why": "项目制工作，强度随项目周期变化，有一定出差。",
+      "unit": "能源系统咨询与认证"
+    },
+    "dnv-ba": {
+      "r": "中高",
+      "why": "审核员需到客户现场审核，出差频繁。",
+      "unit": "业务保障审核员"
+    },
+    "dnv-ds": {
+      "r": "中",
+      "why": "以办公室和远程技术工作为主。",
+      "unit": "数字解决方案 / 网络安全"
+    },
+    "dnv-acc": {
+      "r": "中",
+      "why": "以办公室和远程技术工作为主。",
+      "unit": "数字解决方案 / 网络安全"
+    },
+    "dnv-func": {
+      "r": "偏低",
+      "why": "后台岗位节奏相对稳定。",
+      "unit": "职能与共享服务"
+    }
+  },
+  "footer": {
+    "reading": "组织架构根据官网、年报、招聘信息与公开报道整理，标注“公开资料”的节点可能与内部实际编制有出入。工作强度为职场公开反馈的定性评估，不是官方数据。",
+    "careers": true
+  }
+}

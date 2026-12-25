@@ -1,0 +1,780 @@
+{
+  "id": "kuoni-tumlare",
+  "name_zh": "库奥尼图乐",
+  "name_en": "Kuoni Tumlare",
+  "country_hq": "瑞士背景（Built In 公司页标注总部 Zürich）",
+  "industry": "B2B 旅游：目的地管理（DMC）、会奖旅游与活动（MICE）、团体定制游",
+  "ownership": "隶属于日本 JTB 集团（官网招聘页：“Kuoni Tumlare 隶属于 JTB 集团”）",
+  "listed": false,
+  "one_liner": "有百年历史的瑞士背景 B2B 旅游服务商，帮海外旅行社、企业和机构在目的地落地团体游、会议、奖励旅游和大型活动。",
+  "user_notes": [
+    {
+      "note": "瑞士旅游外企，小众，专注 B2B 定制旅游、目的地管理和会展活动",
+      "verified": "业务定位与官网一致（DMC 与 MICE）"
+    },
+    {
+      "note": "员工 70% 是女性",
+      "verified": "官网 2023 年 4 月文章称 70% 员工、67% 一线经理为女性；2026 年 WEPs 页面只给区间“51%–80% 女性员工”。70% 是 2023 年口径"
+    },
+    {
+      "note": "北京、成都、上海、广州在招，远程办公，要求英语",
+      "verified": "智联招聘在招职位覆盖北京、上海、广州、成都；官网说的是“混合办公”和短期跨国旅居办公，没有说完全远程。多个岗位写明要求英语"
+    }
+  ],
+  "org_tree": {
+    "id": "kt-root",
+    "name": "Kuoni Tumlare",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "JTB 集团旗下的全球目的地管理与 MICE 公司，2,000 多名员工分布在 30 多个国家或地区。",
+    "scale": [
+      "2,000 多名员工，30 多个国家或地区（官网）"
+    ],
+    "source": [
+      {
+        "title": "Kuoni Tumlare 关于我们（官网）",
+        "url": "https://www.kuonitumlare.com/zh-CN/about-us"
+      },
+      {
+        "title": "Kuoni Tumlare 招聘页（官网，中文）",
+        "url": "https://www.kuonitumlare.com/zh-CN/careers"
+      }
+    ],
+    "children": [
+      {
+        "id": "kt-parent",
+        "name": "母公司：JTB 集团",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "日本大型旅游集团，1912 年在东京成立。Kuoni Tumlare 是它旗下的海外目的地管理业务。",
+        "scale": [
+          "JTB 集团 FY2025（截至 2026-03-31）销售额 1.1333 万亿日元（+6%）",
+          "经常利润 173 亿日元（+4%）",
+          "员工 20,029 人"
+        ],
+        "source": [
+          {
+            "title": "Kuoni Tumlare 招聘页（官网，中文）",
+            "url": "https://www.kuonitumlare.com/zh-CN/careers"
+          },
+          {
+            "title": "JTB Group Reports Consolidated Financial Results for FY2025（2026-05-29）",
+            "url": "https://www.jtbcorp.jp/jp/newsroom/asset/20260529_17/JTB_Group_Reports_Consolidated_Financial_Results_for_FY2025.pdf"
+          }
+        ],
+        "children": [
+          {
+            "id": "kt-parent-global",
+            "name": "JTB 全球业务（Global DMC / Global Business Solution）",
+            "type": "parent",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "JTB 业绩报告把全球目的地管理（DMC）和全球会奖、商务旅行放在 Global Business 下；Kuoni Tumlare 属于其海外 DMC 网络。",
+            "source": [
+              {
+                "title": "JTB Group Reports Consolidated Financial Results for FY2025（2026-05-29）",
+                "url": "https://www.jtbcorp.jp/jp/newsroom/asset/20260529_17/JTB_Group_Reports_Consolidated_Financial_Results_for_FY2025.pdf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt-biz",
+        "name": "业务线",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "按服务内容划分的业务线，各业务线收入不单独披露。",
+        "source": [
+          {
+            "title": "Kuoni Tumlare 招聘页（官网，中文）",
+            "url": "https://www.kuonitumlare.com/zh-CN/careers"
+          },
+          {
+            "title": "Kuoni Tumlare 关于我们（官网）",
+            "url": "https://www.kuonitumlare.com/zh-CN/about-us"
+          }
+        ],
+        "children": [
+          {
+            "id": "kt-dmc",
+            "name": "目的地管理（DMC）与团体定制游",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "替海外旅行社和企业客户安排当地交通、酒店、景点、餐厅和导游，并提供全程支持。",
+            "roles": [
+              "Operations Executive（旅游操作）",
+              "Hotel Reservation Expert（酒店预订）"
+            ],
+            "source": [
+              {
+                "title": "Kuoni Tumlare 关于我们（官网）",
+                "url": "https://www.kuonitumlare.com/zh-CN/about-us"
+              },
+              {
+                "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+              }
+            ],
+            "children": [
+              {
+                "id": "kt-dmc-ops",
+                "name": "旅游操作与预订",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "接到订单后落实酒店、用车、门票和行程细节，处理变更和突发情况。",
+                "roles": [
+                  "Operations Executive",
+                  "Hotel Reservation Expert"
+                ],
+                "source": [
+                  {
+                    "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                    "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+                  }
+                ]
+              },
+              {
+                "id": "kt-dmc-product",
+                "name": "行程设计与供应商管理",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "设计团体线路，谈酒店、车队、餐厅等当地供应商的价格和档期。",
+                "roles": [
+                  "产品/行程策划",
+                  "供应商采购"
+                ],
+                "source": [
+                  {
+                    "title": "Kuoni Tumlare 关于我们（官网）",
+                    "url": "https://www.kuonitumlare.com/zh-CN/about-us"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt-mice",
+            "name": "MICE 会奖旅游与活动",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "为企业会议、奖励旅游、国际研讨会和展览做策划与现场执行；官网案例包括 3,000 人规模的国际学术会议。",
+            "roles": [
+              "Account Manager, MICE",
+              "活动项目经理",
+              "现场执行"
+            ],
+            "source": [
+              {
+                "title": "Kuoni Tumlare 关于我们（官网）",
+                "url": "https://www.kuonitumlare.com/zh-CN/about-us"
+              },
+              {
+                "title": "Kuoni Tumlare 联系/办公室列表（官网）",
+                "url": "https://www.kuonitumlare.com/contact"
+              }
+            ],
+            "children": [
+              {
+                "id": "kt-mice-plan",
+                "name": "会议与活动策划执行",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "负责会议场地、议程、接待、晚宴和线上会议技术支持。",
+                "roles": [
+                  "MICE 客户经理",
+                  "活动执行"
+                ],
+                "source": [
+                  {
+                    "title": "Kuoni Tumlare 联系/办公室列表（官网）",
+                    "url": "https://www.kuonitumlare.com/contact"
+                  }
+                ]
+              },
+              {
+                "id": "kt-mice-incentive",
+                "name": "奖励旅游",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "为企业设计并执行员工或客户奖励旅行。",
+                "roles": [
+                  "奖励旅游策划"
+                ],
+                "source": [
+                  {
+                    "title": "Kuoni Tumlare 联系/办公室列表（官网）",
+                    "url": "https://www.kuonitumlare.com/contact"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt-sales",
+            "name": "销售与客户管理",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "面向海外旅行社和企业客户开发业务，中国区岗位多要求英语。",
+            "roles": [
+              "Account Executive (Sales)",
+              "大客户销售",
+              "Account Executive – Worldwide Development"
+            ],
+            "source": [
+              {
+                "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+              }
+            ],
+            "children": [
+              {
+                "id": "kt-sales-trade",
+                "name": "旅行社/同业销售",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "对接海外旅行社，销售目的地团体游产品。",
+                "roles": [
+                  "旅行业销售"
+                ],
+                "source": [
+                  {
+                    "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                    "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+                  }
+                ]
+              },
+              {
+                "id": "kt-sales-corp",
+                "name": "企业与会展销售",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "面向企业客户销售会议、会展和奖励旅游服务。",
+                "roles": [
+                  "会议/会展销售"
+                ],
+                "source": [
+                  {
+                    "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                    "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt-func",
+        "name": "职能支持",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "public",
+        "plain": "支撑业务的后台职能。公司不公开内部架构，这里按官网和招聘中出现的职能归纳。",
+        "source": [
+          {
+            "title": "Kuoni Tumlare 招聘页（官网，中文）",
+            "url": "https://www.kuonitumlare.com/zh-CN/careers"
+          },
+          {
+            "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+            "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+          }
+        ],
+        "children": [
+          {
+            "id": "kt-hr",
+            "name": "人力资源与人才发展",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "负责招聘、全球人才流动、导师辅导和员工关怀计划 Caring4You。",
+            "roles": [
+              "人事经理",
+              "Recruiter"
+            ],
+            "source": [
+              {
+                "title": "Kuoni Tumlare 招聘页（官网，中文）",
+                "url": "https://www.kuonitumlare.com/zh-CN/careers"
+              },
+              {
+                "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+              }
+            ]
+          },
+          {
+            "id": "kt-fin",
+            "name": "财务",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "public",
+            "plain": "处理团款结算、供应商付款和报表。",
+            "roles": [
+              "Assistant Finance Controller（Glassdoor 薪资样本中出现的岗位）"
+            ],
+            "source": [
+              {
+                "title": "Glassdoor：Kuoni Tumlare Salaries",
+                "url": "https://www.glassdoor.com/Salary/Kuoni-Tumlare-Salaries-E2148903.htm"
+              }
+            ]
+          },
+          {
+            "id": "kt-sus",
+            "name": "可持续发展与多元包容（DEIB）",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "推动负责任旅游，以及多元、公平、包容与归属感。",
+            "source": [
+              {
+                "title": "Kuoni Tumlare 招聘页（官网，中文）",
+                "url": "https://www.kuonitumlare.com/zh-CN/careers"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt-cn",
+        "name": "中国区",
+        "type": "group",
+        "level": 1,
+        "category": "china",
+        "conf": "public",
+        "plain": "中国团队主要做出境团体游的销售与操作，以及会奖业务。",
+        "source": [
+          {
+            "title": "Kuoni Tumlare 联系/办公室列表（官网）",
+            "url": "https://www.kuonitumlare.com/contact"
+          },
+          {
+            "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+            "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+          }
+        ],
+        "children": [
+          {
+            "id": "kt-cn-bj",
+            "name": "库奥尼图乐（北京）商务咨询有限责任公司",
+            "type": "company",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "北京法人主体，2005 年成立，台港澳法人独资；北京在招操作、销售和实习岗位。",
+            "scale": [
+              "智联招聘标注公司规模 100–299 人（平台区间，非官方人数）"
+            ],
+            "source": [
+              {
+                "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+              }
+            ]
+          },
+          {
+            "id": "kt-cn-other",
+            "name": "上海 / 广州 / 成都岗位",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "智联在招职位显示上海、广州有操作、酒店预订和销售岗位，成都有实习岗位。",
+            "source": [
+              {
+                "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+                "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+              }
+            ]
+          },
+          {
+            "id": "kt-cn-hk",
+            "name": "香港",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "官网办公室列表的亚洲地区包含中国内地和香港。",
+            "source": [
+              {
+                "title": "Kuoni Tumlare 联系/办公室列表（官网）",
+                "url": "https://www.kuonitumlare.com/contact"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "Kuoni Tumlare 不单独公开收入、成本和利润。",
+    "parent_context": {
+      "parent": "JTB 集团",
+      "fiscal_year": "FY2025（2025-04-01 至 2026-03-31）",
+      "currency": "JPY",
+      "sales": "1.1333 万亿日元（同比 +6%）",
+      "ordinary_income": "173 亿日元（同比 +4%）",
+      "note": "JTB 集团合并口径，未单独列出 Kuoni Tumlare。",
+      "accuracy": "官方年报",
+      "source": [
+        {
+          "title": "JTB Group Reports Consolidated Financial Results for FY2025（2026-05-29）",
+          "url": "https://www.jtbcorp.jp/jp/newsroom/asset/20260529_17/JTB_Group_Reports_Consolidated_Financial_Results_for_FY2025.pdf"
+        }
+      ]
+    },
+    "segments": [],
+    "cost_breakdown": []
+  },
+  "headcount": {
+    "company_wide": {
+      "value": "2,000 多名",
+      "as_of": "官网当前页面（2026-12 检索）",
+      "accuracy": "官方年报",
+      "note": "官网“关于我们”和招聘页均写“超过 2,000 名”；标签“官方年报”在此指公司官方网站披露",
+      "source": [
+        {
+          "title": "Kuoni Tumlare 关于我们（官网）",
+          "url": "https://www.kuonitumlare.com/zh-CN/about-us"
+        },
+        {
+          "title": "Kuoni Tumlare 招聘页（官网，中文）",
+          "url": "https://www.kuonitumlare.com/zh-CN/careers"
+        }
+      ]
+    },
+    "gender": {
+      "value": "女性员工 70%，女性一线经理 67%（2023 年 4 月官网文章）",
+      "latest_range": "2026 年 WEPs 页面：女性员工 51%–80%",
+      "accuracy": "官方年报",
+      "source": [
+        {
+          "title": "Kuoni Tumlare 2023 国际妇女节文章（官网，女性员工占比 70%）",
+          "url": "https://www.kuonitumlare.com/insights-and-news/embracing-equity-uniting-voices-and-values-on-international-women-s-day"
+        },
+        {
+          "title": "UN Women's Empowerment Principles – Kuoni Tumlare（2026-07-30 签署）",
+          "url": "https://www.weps.org/company/kuoni-tumlare"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "各业务线/部门",
+        "value": null,
+        "accuracy": "未公开",
+        "note": "公司不披露部门人数"
+      }
+    ],
+    "china": {
+      "value": null,
+      "accuracy": "未公开",
+      "platform_hint": "智联招聘标注北京法人“100–299 人”，是平台规模区间，不代表精确人数",
+      "source": [
+        {
+          "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+          "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+        }
+      ]
+    }
+  },
+  "compensation": {
+    "company_level": {
+      "value": null,
+      "accuracy": "未公开",
+      "note": "公司不披露薪酬。Glassdoor 有少量全球薪资样本，多为欧美岗位（如 Tour Coordinator 42K–60K 美元/年、Sales Manager 75K–123K 美元/年），不能代表中国薪资",
+      "source": [
+        {
+          "title": "Glassdoor：Kuoni Tumlare Salaries",
+          "url": "https://www.glassdoor.com/Salary/Kuoni-Tumlare-Salaries-E2148903.htm"
+        }
+      ]
+    },
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "CNY",
+      "as_of": "智联招聘在招职位（2026-12 检索）",
+      "bands": [
+        {
+          "role": "Operations Executive（旅游操作）",
+          "cities": "北京/上海/广州",
+          "range": "8,000–10,000 元/月·13 薪",
+          "requirement": "经验不限，本科"
+        },
+        {
+          "role": "Hotel Reservation Expert（酒店预订）",
+          "cities": "广州/上海",
+          "range": "8,000–13,000 元/月",
+          "requirement": "经验不限，本科"
+        },
+        {
+          "role": "Account Executive (Sales) / 大客户销售",
+          "cities": "广州/上海",
+          "range": "8,000–15,000 元/月·13 薪",
+          "requirement": "3–5 年，大专，英语精通"
+        },
+        {
+          "role": "Sales",
+          "cities": "北京",
+          "range": "10,000–15,000 元/月·13 薪",
+          "requirement": "3–5 年，大专"
+        },
+        {
+          "role": "Account Executive – Worldwide Development（旅行业销售）",
+          "cities": "北京/上海",
+          "range": "10,000–13,000 元/月·13 薪",
+          "requirement": "5–10 年，本科"
+        },
+        {
+          "role": "Account Manager, MICE",
+          "cities": "上海",
+          "range": "12,000–18,000 元/月·13 薪",
+          "requirement": "经验不限，大专"
+        },
+        {
+          "role": "实习生",
+          "cities": "北京/上海/广州/成都",
+          "range": "120–160 元/天",
+          "requirement": "本科"
+        }
+      ],
+      "source": [
+        {
+          "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+          "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+        }
+      ]
+    },
+    "departments": "部门级薪资未公开；上表按岗位区分操作、预订、销售和 MICE。"
+  },
+  "work_intensity": {
+    "overall": {
+      "rating": "中",
+      "basis": "职场公开反馈",
+      "rationale": "Indeed 员工评价工作生活平衡 3.7/5（共 26 条评价），总体 3.9/5；官网提供混合办公。",
+      "source": [
+        {
+          "title": "Indeed：Kuoni Tumlare 员工评价",
+          "url": "https://www.indeed.com/cmp/Kuoni-Tumlare/reviews"
+        },
+        {
+          "title": "Kuoni Tumlare 招聘页（官网，中文）",
+          "url": "https://www.kuonitumlare.com/zh-CN/careers"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "旅游操作 / 预订",
+        "rating": "中高",
+        "basis": "职场公开反馈",
+        "rationale": "跟着团期和客户时差响应，旅游旺季和行程临时变更时工作量集中；公司介绍提到提供全天候客户支持。"
+      },
+      {
+        "unit": "MICE 会奖与活动执行",
+        "rating": "中高",
+        "basis": "职场公开反馈",
+        "rationale": "会议和活动有固定日期，筹备后期和现场执行阶段强度高，可能有夜间和周末工作。"
+      },
+      {
+        "unit": "销售与客户管理",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "以业绩目标为导向，强度随客户开发和展会季波动。"
+      },
+      {
+        "unit": "职能支持（人力、财务）",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "后台岗位节奏相对稳定，没有单独的公开评价。"
+      }
+    ],
+    "caveat": "部门评级是结合公开评价、业务季节性和岗位性质的定性判断，没有部门级官方数据。"
+  },
+  "china_footprint": {
+    "cities": [
+      "北京",
+      "上海",
+      "广州",
+      "成都（实习岗位）",
+      "香港"
+    ],
+    "entities": [
+      "库奥尼图乐（北京）商务咨询有限责任公司"
+    ],
+    "source": [
+      {
+        "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+        "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+      },
+      {
+        "title": "Kuoni Tumlare 联系/办公室列表（官网）",
+        "url": "https://www.kuonitumlare.com/contact"
+      }
+    ]
+  },
+  "benefits": [
+    "混合办公，可灵活选择每天的工作地点（官网）",
+    "旅居办公政策：可短期在其他国家远程工作（官网）",
+    "员工关怀计划 Caring4You：心理健康支持和导师辅导（官网）",
+    "全球人才流动计划、自主学习平台、反向导师计划（官网）",
+    "用户提到的“远程办公”：官网表述为混合办公和短期旅居办公"
+  ],
+  "careers_url": "https://www.kuonitumlare.com/zh-CN/careers",
+  "sources": [
+    {
+      "title": "Kuoni Tumlare 关于我们（官网）",
+      "url": "https://www.kuonitumlare.com/zh-CN/about-us"
+    },
+    {
+      "title": "Kuoni Tumlare 招聘页（官网，中文）",
+      "url": "https://www.kuonitumlare.com/zh-CN/careers"
+    },
+    {
+      "title": "Kuoni Tumlare 2023 国际妇女节文章（官网，女性员工占比 70%）",
+      "url": "https://www.kuonitumlare.com/insights-and-news/embracing-equity-uniting-voices-and-values-on-international-women-s-day"
+    },
+    {
+      "title": "UN Women's Empowerment Principles – Kuoni Tumlare（2026-07-30 签署）",
+      "url": "https://www.weps.org/company/kuoni-tumlare"
+    },
+    {
+      "title": "Kuoni Tumlare 联系/办公室列表（官网）",
+      "url": "https://www.kuonitumlare.com/contact"
+    },
+    {
+      "title": "智联招聘：库奥尼图乐（北京）商务咨询有限责任公司在招职位",
+      "url": "https://www.zhaopin.com/companydetail/jobs-CZL1515847010/"
+    },
+    {
+      "title": "Indeed：Kuoni Tumlare 员工评价",
+      "url": "https://www.indeed.com/cmp/Kuoni-Tumlare/reviews"
+    },
+    {
+      "title": "Glassdoor：Kuoni Tumlare Salaries",
+      "url": "https://www.glassdoor.com/Salary/Kuoni-Tumlare-Salaries-E2148903.htm"
+    },
+    {
+      "title": "JTB Group Reports Consolidated Financial Results for FY2025（2026-05-29）",
+      "url": "https://www.jtbcorp.jp/jp/newsroom/asset/20260529_17/JTB_Group_Reports_Consolidated_Financial_Results_for_FY2025.pdf"
+    }
+  ],
+  "nav_label": "2. Kuoni Tumlare",
+  "nav_sub": "瑞士 B2B 旅游",
+  "sort": 2,
+  "filter_mode": "category",
+  "search_placeholder": "搜索名称、解释、细分部门或岗位",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "node_headcount": {
+    "kt-root": {
+      "v": "2,000 多名 名员工",
+      "acc": "官方年报",
+      "src": "官网“关于我们”与招聘页：超过 2,000 名员工，分布在 30 多个国家或地区。"
+    },
+    "kt-parent": {
+      "v": "JTB 集团 20,029 人",
+      "acc": "官方年报",
+      "src": "JTB 集团 FY2025 合并业绩（截至 2026-03-31）披露的集团员工数，不是 Kuoni Tumlare 本身的人数。"
+    }
+  },
+  "node_intensity": {
+    "kt-root": {
+      "r": "中",
+      "why": "Indeed 员工评价工作生活平衡 3.7/5（共 26 条评价），总体 3.9/5；官网提供混合办公。",
+      "unit": "全公司"
+    },
+    "kt-dmc": {
+      "r": "中高",
+      "why": "跟着团期和客户时差响应，旅游旺季和行程临时变更时工作量集中；公司介绍提到提供全天候客户支持。",
+      "unit": "旅游操作 / 预订"
+    },
+    "kt-dmc-ops": {
+      "r": "中高",
+      "why": "跟着团期和客户时差响应，旅游旺季和行程临时变更时工作量集中；公司介绍提到提供全天候客户支持。",
+      "unit": "旅游操作 / 预订"
+    },
+    "kt-mice": {
+      "r": "中高",
+      "why": "会议和活动有固定日期，筹备后期和现场执行阶段强度高，可能有夜间和周末工作。",
+      "unit": "MICE 会奖与活动执行"
+    },
+    "kt-mice-plan": {
+      "r": "中高",
+      "why": "会议和活动有固定日期，筹备后期和现场执行阶段强度高，可能有夜间和周末工作。",
+      "unit": "MICE 会奖与活动执行"
+    },
+    "kt-mice-incentive": {
+      "r": "中高",
+      "why": "会议和活动有固定日期，筹备后期和现场执行阶段强度高，可能有夜间和周末工作。",
+      "unit": "MICE 会奖与活动执行"
+    },
+    "kt-sales": {
+      "r": "中",
+      "why": "以业绩目标为导向，强度随客户开发和展会季波动。",
+      "unit": "销售与客户管理"
+    },
+    "kt-sales-trade": {
+      "r": "中",
+      "why": "以业绩目标为导向，强度随客户开发和展会季波动。",
+      "unit": "销售与客户管理"
+    },
+    "kt-sales-corp": {
+      "r": "中",
+      "why": "以业绩目标为导向，强度随客户开发和展会季波动。",
+      "unit": "销售与客户管理"
+    },
+    "kt-func": {
+      "r": "中",
+      "why": "后台岗位节奏相对稳定，没有单独的公开评价。",
+      "unit": "职能支持（人力、财务）"
+    },
+    "kt-hr": {
+      "r": "中",
+      "why": "后台岗位节奏相对稳定，没有单独的公开评价。",
+      "unit": "职能支持（人力、财务）"
+    },
+    "kt-fin": {
+      "r": "中",
+      "why": "后台岗位节奏相对稳定，没有单独的公开评价。",
+      "unit": "职能支持（人力、财务）"
+    }
+  },
+  "footer": {
+    "reading": "组织架构根据官网、年报、招聘信息与公开报道整理，标注“公开资料”的节点可能与内部实际编制有出入。工作强度为职场公开反馈的定性评估，不是官方数据。",
+    "careers": true
+  }
+}
