@@ -1,0 +1,663 @@
+{
+  "id": "karla-otto",
+  "name_zh": "卡拉奥图",
+  "name_en": "Karla Otto",
+  "country_hq": "第三方公司资料标注总部在英国伦敦；公司 1982 年由 Karla Otto 创立",
+  "industry": "时尚、美妆、设计、生活方式与艺术文化领域的品牌传播与公关",
+  "ownership": "隶属于 The Independents 集团（私营）",
+  "listed": false,
+  "one_liner": "全球时尚与生活方式公关代理公司，为奢侈品牌做媒体公关、时装秀和活动传播、明星与达人合作。",
+  "user_notes": [
+    {
+      "note": "北京朝阳区有公司，北京没有在招岗位，上海和香港有在招岗位",
+      "verified": "官网联系页列出北京朝阳区建国路 86 号凯德嘉茂大厦北楼 3201；招聘页当前 15 个职位中，上海有多个、香港有 1 个，没有北京职位"
+    },
+    {
+      "note": "核心业务是时装秀统筹、形象广告、品牌发布会和艺人相关拍摄传播",
+      "verified": "官网称其为全服务品牌建设代理，覆盖时尚、美妆、设计、生活方式与艺术文化；招聘职位分为时尚传播、生活方式传播、VIP & Influence（明星与达人）等"
+    }
+  ],
+  "org_tree": {
+    "id": "ko-root",
+    "name": "Karla Otto",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "1982 年创立的全服务品牌建设代理公司，在全球 15 个城市运营。",
+    "source": [
+      {
+        "title": "Karla Otto About（官网）",
+        "url": "https://karlaotto.com/about"
+      }
+    ],
+    "children": [
+      {
+        "id": "ko-parent",
+        "name": "母公司：The Independents",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "public",
+        "plain": "奢侈品与生活方式领域的创意传播集团。2017 年 k2 与 Karla Otto 合并成立 The Independents。",
+        "scale": [
+          "Business of Fashion 称集团拥有 20 家创意机构，全球团队 1,200 人，覆盖 16 个国家",
+          "集团收入未公开"
+        ],
+        "source": [
+          {
+            "title": "Karla Otto About（官网）",
+            "url": "https://karlaotto.com/about"
+          },
+          {
+            "title": "Business of Fashion BoF 500：Isabelle & Olivier Chouvet / The Independents",
+            "url": "https://www.businessoffashion.com/people/isabelle-olivier-chouvet/"
+          }
+        ]
+      },
+      {
+        "id": "ko-biz",
+        "name": "业务部门（按招聘职位分类）",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "公司不公开内部架构，这里按官网招聘职位的部门标签归纳。",
+        "source": [
+          {
+            "title": "Karla Otto Current Vacancies",
+            "url": "https://careers.karlaotto.com/jobs"
+          }
+        ],
+        "children": [
+          {
+            "id": "ko-fashion",
+            "name": "时尚传播（Fashion, Communications）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "为时装品牌做媒体关系、时装周和系列发布传播。",
+            "roles": [
+              "PR Account Assistant",
+              "Senior Account Coordinator",
+              "Account Manager - PR",
+              "Public Relations Account Manager"
+            ],
+            "source": [
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              }
+            ],
+            "children": [
+              {
+                "id": "ko-fashion-pr",
+                "name": "媒体关系与品牌公关",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "维护媒体和编辑关系，安排采访、刊发和样衣借还。",
+                "roles": [
+                  "Account Coordinator",
+                  "Account Manager"
+                ],
+                "source": [
+                  {
+                    "title": "Karla Otto Current Vacancies",
+                    "url": "https://careers.karlaotto.com/jobs"
+                  },
+                  {
+                    "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+                    "url": "https://www.liepin.com/company-jobs/21055397/"
+                  }
+                ]
+              },
+              {
+                "id": "ko-fashion-show",
+                "name": "时装秀与发布活动",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "时装周和品牌活动期间负责邀请、现场接待和传播。",
+                "roles": [
+                  "活动执行",
+                  "现场接待"
+                ],
+                "source": [
+                  {
+                    "title": "Karla Otto About（官网）",
+                    "url": "https://karlaotto.com/about"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ko-life",
+            "name": "生活方式 / 艺术设计文化传播（Lifestyle, Communications）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "服务设计、生活方式、艺术与文化类客户。",
+            "roles": [
+              "Senior Director, Lifestyle",
+              "Account Director - Art, Design and Culture"
+            ],
+            "source": [
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              }
+            ]
+          },
+          {
+            "id": "ko-vip",
+            "name": "VIP 与达人（Talent Services, VIP & Influence）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "安排明星、名人与达人合作，出席活动和拍摄。",
+            "roles": [
+              "Account Coordinator, VIP & Influence",
+              "Director, VIP"
+            ],
+            "source": [
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              }
+            ]
+          },
+          {
+            "id": "ko-digital",
+            "name": "数字与社交媒体",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "负责品牌社交媒体和数字传播。",
+            "roles": [
+              "Senior / Account Coordinator (Digital)",
+              "Account Manager - Digital"
+            ],
+            "source": [
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              },
+              {
+                "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+                "url": "https://www.liepin.com/company-jobs/21055397/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ko-func",
+        "name": "职能支持",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "public",
+        "plain": "财务、人力资源等后台职能。",
+        "source": [
+          {
+            "title": "Karla Otto Current Vacancies",
+            "url": "https://careers.karlaotto.com/jobs"
+          },
+          {
+            "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+            "url": "https://www.liepin.com/company-jobs/21055397/"
+          }
+        ],
+        "children": [
+          {
+            "id": "ko-fin",
+            "name": "财务",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "应收应付、总账等。",
+            "roles": [
+              "Accounts Receivable Accountant",
+              "总账会计"
+            ],
+            "source": [
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              },
+              {
+                "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+                "url": "https://www.liepin.com/company-jobs/21055397/"
+              }
+            ]
+          },
+          {
+            "id": "ko-hr",
+            "name": "人力资源",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "招聘与员工事务。",
+            "roles": [
+              "HR Intern",
+              "HR Manager"
+            ],
+            "source": [
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              }
+            ]
+          },
+          {
+            "id": "ko-log",
+            "name": "物流与样衣管理",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "管理样衣、物料的收发和运输。",
+            "roles": [
+              "物流助理（巴黎实习）"
+            ],
+            "source": [
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ko-cn",
+        "name": "大中华区办公室",
+        "type": "group",
+        "level": 1,
+        "category": "china",
+        "conf": "official",
+        "plain": "官网列出北京、上海、香港三个办公室。",
+        "source": [
+          {
+            "title": "Karla Otto Contacts（官网办公室列表）",
+            "url": "https://karlaotto.com/contacts"
+          }
+        ],
+        "children": [
+          {
+            "id": "ko-cn-bj",
+            "name": "北京（朝阳区建国路 86 号凯德嘉茂大厦北楼 3201）",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "法人主体为卡拉奥图公关咨询（北京）有限公司。",
+            "source": [
+              {
+                "title": "Karla Otto Contacts（官网办公室列表）",
+                "url": "https://karlaotto.com/contacts"
+              },
+              {
+                "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+                "url": "https://www.liepin.com/company-jobs/21055397/"
+              }
+            ]
+          },
+          {
+            "id": "ko-cn-sh",
+            "name": "上海（北京东路 256 号）",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "当前招聘主要集中在上海。",
+            "source": [
+              {
+                "title": "Karla Otto Contacts（官网办公室列表）",
+                "url": "https://karlaotto.com/contacts"
+              },
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              }
+            ]
+          },
+          {
+            "id": "ko-cn-hk",
+            "name": "香港（上环 Bonham Strand East）",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "香港在招 PR Account Assistant。",
+            "source": [
+              {
+                "title": "Karla Otto Contacts（官网办公室列表）",
+                "url": "https://karlaotto.com/contacts"
+              },
+              {
+                "title": "Karla Otto Current Vacancies",
+                "url": "https://careers.karlaotto.com/jobs"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "Karla Otto 为私营公司，不公开收入、成本和利润。",
+    "parent_context": {
+      "parent": "The Independents",
+      "revenue": "未公开",
+      "note": "Business of Fashion 称集团 2023 年融资 4 亿美元，全球团队 1,200 人、覆盖 16 个国家；未披露收入。",
+      "accuracy": "公开披露/媒体估算",
+      "source": [
+        {
+          "title": "Business of Fashion BoF 500：Isabelle & Olivier Chouvet / The Independents",
+          "url": "https://www.businessoffashion.com/people/isabelle-olivier-chouvet/"
+        }
+      ]
+    },
+    "segments": [],
+    "cost_breakdown": []
+  },
+  "headcount": {
+    "company_wide": {
+      "value": "约 470–500",
+      "accuracy": "公开披露/媒体估算",
+      "note": "公司未官方披露。第三方数据：Revelio Labs 估算 2026 年 6 月 466 人；Crustdata 估算 2026 年 9 月 504 人",
+      "source": [
+        {
+          "title": "Revelio Labs：Karla Otto Number of Employees（第三方劳动力数据）",
+          "url": "https://www.reveliolabs.com/companies/karla-otto/employees"
+        },
+        {
+          "title": "Crustdata：KARLA OTTO Headcount（第三方，基于 LinkedIn 类数据）",
+          "url": "https://profiles.crustdata.com/company/karla-otto"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "各业务部门",
+        "value": null,
+        "accuracy": "未公开"
+      }
+    ],
+    "china": {
+      "value": null,
+      "accuracy": "未公开",
+      "platform_hint": "猎聘标注上海分公司规模 50–99 人，是平台区间，不代表精确人数",
+      "source": [
+        {
+          "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+          "url": "https://www.liepin.com/company-jobs/21055397/"
+        }
+      ]
+    }
+  },
+  "compensation": {
+    "company_level": {
+      "value": null,
+      "accuracy": "未公开"
+    },
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "CNY，月薪",
+      "as_of": "猎聘上海分公司招聘页（2026-12 检索）",
+      "bands": [
+        {
+          "role": "(Senior) Account Coordinator（资深）客户专员",
+          "cities": "上海",
+          "range": "9–11k/月·13 薪",
+          "requirement": "本科"
+        },
+        {
+          "role": "Senior Account Coordinator",
+          "cities": "上海",
+          "range": "10–12k/月·13 薪",
+          "requirement": "统招本科"
+        },
+        {
+          "role": "Account Manager - PR",
+          "cities": "上海",
+          "range": "18–22k/月·13 薪",
+          "requirement": "本科"
+        },
+        {
+          "role": "Account Manager - Digital",
+          "cities": "上海",
+          "range": "18–23k/月·13 薪",
+          "requirement": "本科"
+        },
+        {
+          "role": "Senior Account Manager - PR",
+          "cities": "上海",
+          "range": "20–25k/月·13 薪",
+          "requirement": "本科"
+        },
+        {
+          "role": "Associate/Account Director 公关总监",
+          "cities": "北京-朝阳区",
+          "range": "25–30k/月·13 薪",
+          "requirement": "统招本科"
+        },
+        {
+          "role": "Account Director 公关总监",
+          "cities": "上海",
+          "range": "30–45k/月·13 薪",
+          "requirement": "统招本科"
+        }
+      ],
+      "other": "Glassdoor 香港：Account Coordinator 平均年薪约 15.6 万港元（2022 年样本，仅 2 条，可信度低）",
+      "note": "同一猎聘页面还列出 IT 经理、活动项目经理、3D 设计师等岗位，可能属于集团内其他业务，未计入上表。",
+      "source": [
+        {
+          "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+          "url": "https://www.liepin.com/company-jobs/21055397/"
+        },
+        {
+          "title": "Glassdoor HK：Karla Otto Account Coordinator Salaries",
+          "url": "https://www.glassdoor.com.hk/Salary/Karla-Otto-Account-Coordinator-Salaries-E316643_D_KO11,30.htm?payPeriod=ANNUAL"
+        }
+      ]
+    },
+    "departments": "部门级薪资未公开；上表按职级区分。"
+  },
+  "work_intensity": {
+    "overall": {
+      "rating": "中高",
+      "basis": "职场公开反馈",
+      "rationale": "Glassdoor 工作生活平衡 2.9/5（126 条评价），是六家中最低；Indeed 工作生活平衡 3.4/5（22 条）。有员工评论提到人手不足、加班多、人员流动高。",
+      "source": [
+        {
+          "title": "Glassdoor：Karla Otto Reviews",
+          "url": "https://www.glassdoor.com.hk/Reviews/Karla-Otto-Reviews-E316643.htm"
+        },
+        {
+          "title": "Indeed：Karla Otto Employee Reviews",
+          "url": "https://www.indeed.com/cmp/Karla-Otto/reviews"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "时尚传播 / 公关客户团队",
+        "rating": "高",
+        "basis": "职场公开反馈",
+        "rationale": "时装周、品牌发布前后工作量集中，需要配合媒体和客户的临时需求；公开评论提到人手不足和加班。"
+      },
+      {
+        "unit": "VIP 与达人",
+        "rating": "高",
+        "basis": "职场公开反馈",
+        "rationale": "活动和拍摄日程密集，常需现场跟进和夜间沟通。"
+      },
+      {
+        "unit": "活动与现场执行",
+        "rating": "高",
+        "basis": "职场公开反馈",
+        "rationale": "活动筹备和现场执行阶段工时长，含周末。"
+      },
+      {
+        "unit": "数字与社交媒体",
+        "rating": "中高",
+        "basis": "职场公开反馈",
+        "rationale": "需要紧跟发布节奏和热点，强度略低于现场团队。"
+      },
+      {
+        "unit": "职能支持（财务、人力）",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "后台岗位相对稳定，没有单独公开评价。"
+      }
+    ],
+    "caveat": "部门评级为定性判断，公开评价以海外办公室为主。"
+  },
+  "china_footprint": {
+    "cities": [
+      "北京（朝阳区）",
+      "上海",
+      "香港"
+    ],
+    "entities": [
+      "卡拉奥图公关咨询（北京）有限公司",
+      "卡拉奥图公关咨询（北京）有限公司上海分公司"
+    ],
+    "source": [
+      {
+        "title": "Karla Otto Contacts（官网办公室列表）",
+        "url": "https://karlaotto.com/contacts"
+      },
+      {
+        "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+        "url": "https://www.liepin.com/company-jobs/21055397/"
+      }
+    ]
+  },
+  "benefits": [
+    "部分海外办公室岗位为混合办公（招聘页标注 Hybrid）",
+    "公司未公开中国区具体福利"
+  ],
+  "careers_url": "https://careers.karlaotto.com/jobs",
+  "sources": [
+    {
+      "title": "Karla Otto About（官网）",
+      "url": "https://karlaotto.com/about"
+    },
+    {
+      "title": "Karla Otto Contacts（官网办公室列表）",
+      "url": "https://karlaotto.com/contacts"
+    },
+    {
+      "title": "Karla Otto Current Vacancies",
+      "url": "https://careers.karlaotto.com/jobs"
+    },
+    {
+      "title": "Business of Fashion BoF 500：Isabelle & Olivier Chouvet / The Independents",
+      "url": "https://www.businessoffashion.com/people/isabelle-olivier-chouvet/"
+    },
+    {
+      "title": "Revelio Labs：Karla Otto Number of Employees（第三方劳动力数据）",
+      "url": "https://www.reveliolabs.com/companies/karla-otto/employees"
+    },
+    {
+      "title": "Crustdata：KARLA OTTO Headcount（第三方，基于 LinkedIn 类数据）",
+      "url": "https://profiles.crustdata.com/company/karla-otto"
+    },
+    {
+      "title": "猎聘：卡拉奥图公关咨询（北京）有限公司上海分公司招聘信息",
+      "url": "https://www.liepin.com/company-jobs/21055397/"
+    },
+    {
+      "title": "Glassdoor：Karla Otto Reviews",
+      "url": "https://www.glassdoor.com.hk/Reviews/Karla-Otto-Reviews-E316643.htm"
+    },
+    {
+      "title": "Indeed：Karla Otto Employee Reviews",
+      "url": "https://www.indeed.com/cmp/Karla-Otto/reviews"
+    },
+    {
+      "title": "Glassdoor HK：Karla Otto Account Coordinator Salaries",
+      "url": "https://www.glassdoor.com.hk/Salary/Karla-Otto-Account-Coordinator-Salaries-E316643_D_KO11,30.htm?payPeriod=ANNUAL"
+    }
+  ],
+  "nav_label": "5. Karla Otto",
+  "nav_sub": "时尚艺术公关",
+  "sort": 5,
+  "filter_mode": "category",
+  "search_placeholder": "搜索名称、解释、细分部门或岗位",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "node_headcount": {
+    "ko-root": {
+      "v": "约 470–500 人",
+      "acc": "公开披露/媒体估算",
+      "src": "公司未官方披露。第三方数据：Revelio Labs 估算 2026 年 6 月 466 人；Crustdata 估算 2026 年 9 月 504 人"
+    }
+  },
+  "node_intensity": {
+    "ko-root": {
+      "r": "中高",
+      "why": "Glassdoor 工作生活平衡 2.9/5（126 条评价），是六家中最低；Indeed 工作生活平衡 3.4/5（22 条）。有员工评论提到人手不足、加班多、人员流动高。",
+      "unit": "全公司"
+    },
+    "ko-fashion": {
+      "r": "高",
+      "why": "时装周、品牌发布前后工作量集中，需要配合媒体和客户的临时需求；公开评论提到人手不足和加班。",
+      "unit": "时尚传播 / 公关客户团队"
+    },
+    "ko-fashion-pr": {
+      "r": "高",
+      "why": "时装周、品牌发布前后工作量集中，需要配合媒体和客户的临时需求；公开评论提到人手不足和加班。",
+      "unit": "时尚传播 / 公关客户团队"
+    },
+    "ko-fashion-show": {
+      "r": "高",
+      "why": "活动筹备和现场执行阶段工时长，含周末。",
+      "unit": "活动与现场执行"
+    },
+    "ko-vip": {
+      "r": "高",
+      "why": "活动和拍摄日程密集，常需现场跟进和夜间沟通。",
+      "unit": "VIP 与达人"
+    },
+    "ko-digital": {
+      "r": "中高",
+      "why": "需要紧跟发布节奏和热点，强度略低于现场团队。",
+      "unit": "数字与社交媒体"
+    },
+    "ko-func": {
+      "r": "中",
+      "why": "后台岗位相对稳定，没有单独公开评价。",
+      "unit": "职能支持（财务、人力）"
+    },
+    "ko-fin": {
+      "r": "中",
+      "why": "后台岗位相对稳定，没有单独公开评价。",
+      "unit": "职能支持（财务、人力）"
+    },
+    "ko-hr": {
+      "r": "中",
+      "why": "后台岗位相对稳定，没有单独公开评价。",
+      "unit": "职能支持（财务、人力）"
+    }
+  },
+  "footer": {
+    "reading": "组织架构根据官网、年报、招聘信息与公开报道整理，标注“公开资料”的节点可能与内部实际编制有出入。工作强度为职场公开反馈的定性评估，不是官方数据。",
+    "careers": true
+  }
+}

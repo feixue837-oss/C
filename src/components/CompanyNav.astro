@@ -1,0 +1,23 @@
+---
+import type { Company } from "../data/schema";
+import { companyHref, compareHref, withBase } from "../lib/paths";
+
+interface Props {
+  companies: Company[];
+  active: string;
+}
+
+const { companies, active } = Astro.props;
+---
+<nav class="conav" id="coNav" aria-label="公司切换">
+  <div class="inner">
+    <a class="brand" href={withBase()}>公司图谱</a>
+    <a class:list={["cobtn", "cmp", { on: active === "compare" }]} href={compareHref()}>7 家公司横向对比</a>
+    {companies.map((c) => (
+      <a class:list={["cobtn", { on: active === c.id }]} href={companyHref(c.id)}>
+        {c.nav_label}
+        <small>{c.nav_sub}</small>
+      </a>
+    ))}
+  </div>
+</nav>

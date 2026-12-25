@@ -1,0 +1,9 @@
+---
+import { accClass, accText } from "../lib/format";
+
+interface Props {
+  label?: string;
+}
+const { label } = Astro.props;
+---
+<span class:list={["acc", accClass(label)]}>{accText(label)}</span>

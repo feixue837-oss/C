@@ -1,0 +1,44 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CompanyHeader from "../components/CompanyHeader.astro";
+import OrgExplorer from "../components/OrgExplorer.astro";
+import FinancePanel from "../components/FinancePanel.astro";
+import PeoplePanel from "../components/PeoplePanel.astro";
+import SourceList from "../components/SourceList.astro";
+import { loadCompanies } from "../data/load";
+
+export function getStaticPaths() {
+  return loadCompanies().map((company) => ({
+    params: { slug: company.id },
+    props: { company },
+  }));
+}
+
+const { company } = Astro.props;
+const companies = loadCompanies();
+const title = company.id === "huawei"
+  ? "华为组织架构全景图 · 从粗到细"
+  : `${company.name_zh} ${company.name_en} · 组织架构图谱`;
+---
+<BaseLayout title={title} companies={companies} active={company.id}>
+  <CompanyHeader company={company} />
+  <OrgExplorer company={company} />
+  <FinancePanel company={company} />
+  <PeoplePanel company={company} />
+  <footer class="foot">
+    <p><strong>阅读说明：</strong>{company.footer?.reading}</p>
+    {company.footer?.sources && (
+      <p><strong>主要来源：</strong>
+        {company.footer.sources.map((s, i) => (
+          <>
+            {i > 0 ? " · " : ""}
+            {s.url ? <a href={s.url} target="_blank" rel="noopener">{s.title}</a> : s.title}
+          </>
+        ))}
+      </p>
+    )}
+    {company.footer?.careers && (
+      <p><strong>官方招聘入口：</strong><a href={company.careers_url} target="_blank" rel="noopener">{company.careers_url}</a></p>
+    )}
+  </footer>
+</BaseLayout>
