@@ -50,7 +50,7 @@ npm run preview
 
 1. 在 `src/data/companies/` 下新增一个 JSON 文件，文件名就是路由 slug，例如 `src/data/companies/example-co.json`。
 2. 保证 JSON 里的 `id` 与文件名一致，并填写共享字段：`name_zh`、`name_en`、`nav_label`、`nav_sub`、`sort`、`org_tree`、`financials`、`headcount`、`compensation`、`work_intensity`、`careers_url`。
-3. 字段约定见 `src/data/schema.ts`。构建时会自动生成 `/C/example-co/`，顶部导航也会读到这家公司。原 7 家对比表只读取未设置 `atlas_group` 的公司。
+3. 字段约定见 `src/data/schema.ts`。构建时会自动生成 `/C/example-co/`，顶部导航的对应分组菜单和公司搜索也会读到这家公司。原 7 家对比表只读取未设置 `atlas_group` 的公司。
 4. 若这家公司属于某个行业，设置 `"atlas_group"` 为行业 id（例如 `wig`、`food`），并填写 `chain`（所在环节、产业集群、法律主体）。行业 JSON 放在 `src/data/industries/`，文件名必须等于 `meta.id`。首页和顶部导航会自动读到新行业；行业页本身仍按该行业的内容来写。
 
 不需要改页面组件。数字请继续带来源和精确度标注（`官方年报`、`官方年报推算`、`公开披露/媒体估算`、`公开招聘/职场参考`、`职场公开反馈`、`未公开`、`反馈不足`）；无法核实的内容标为“未公开”，不要推测。
