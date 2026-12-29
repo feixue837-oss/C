@@ -1,0 +1,129 @@
+{
+  "id": "xiangyu",
+  "name_zh": "浙江乡雨茶业",
+  "name_en": "Xiangyu Tea",
+  "nav_label": "乡雨茶业",
+  "nav_sub": "武义抹茶",
+  "sort": 26,
+  "atlas_group": "food",
+  "country_hq": "浙江金华武义",
+  "industry": "碾茶与抹茶加工",
+  "ownership": "未上市；浙江乡雨茶业有限公司。负责人公开报道为祝凌平",
+  "listed": false,
+  "one_liner": "浙江抹茶代表企业。人民日报和浙江地方报道能核对产线、客户分层和出口试单。没有年报，销售部门名单未公开。",
+  "careers_url": "https://www.sialchina.cn/exhibitorlistsz/17830.html",
+  "careers_label": "展会公开介绍",
+  "chain": {
+    "industry_id": "food",
+    "position": "浙江抹茶加工，供应食品工业、茶饮品牌和出口客户",
+    "stages": ["raw", "process", "formula", "customer"],
+    "cluster": "浙江金华武义",
+    "legal_entity": "浙江乡雨茶业有限公司",
+    "legal_note": "名称来自地方报道和食品展名录。财务未公开。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索碾茶、茶饮客户、出口",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "xy-root",
+    "name": "浙江乡雨茶业有限公司",
+    "type": "company",
+    "level": 0,
+    "category": "company",
+    "conf": "public",
+    "plain": "报道称 2018 或 2019 年开始做抹茶，两处年份不完全一样。现有 8 条碾茶生产线。内部部门未公开。",
+    "source": [
+      { "title": "浙江在线：武义抹茶抢占新茶饮赛道", "url": "https://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202604/t20260422_31621621.shtml" },
+      { "title": "人民日报：中国抹茶为何香飘全球", "url": "http://paper.people.com.cn/rmrb/pc/content/202606/12/content_30162614.html" }
+    ],
+    "children": [
+      {
+        "id": "xy-farm",
+        "name": "茶园与鲜叶",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "报道称自有基地约 1000 亩，订单合作茶园约 4000 到 5000 亩，两篇报道口径略有差别。品种包括薮北、奥绿等。",
+        "source": [{ "title": "农民日报：浙江武义抢占抹茶新高地", "url": "https://ctma.com.cn/hangyeyaowen/82488.html" }]
+      },
+      {
+        "id": "xy-proc",
+        "name": "碾茶与抹茶加工",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "展会介绍称碾茶年产能约 300 吨、抹茶年产能约 600 吨。2026 年春茶报道称 8 条线一天消化约 30 吨鲜叶、产出约 4 吨碾茶。金华日报称 2025 年生产碾茶和抹茶约 200 吨。",
+        "source": [
+          { "title": "SIAL 展商介绍：浙江乡雨茶业", "url": "https://www.sialchina.cn/exhibitorlistsz/17830.html" },
+          { "title": "金华日报：武义茶产业全链迈进有机时代", "url": "http://www.brand.zju.edu.cn/2026/0506/c57338a3158972/page.htm" }
+        ]
+      },
+      {
+        "id": "xy-sales",
+        "name": "销售与客户分层",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "2026 年巴黎展报道把客户分成三类：食品工业客户看稳定性和认证，茶饮品牌看色泽和悬浮，高端买手看香气和细度。销售团队编制未公开。",
+        "source": [{ "title": "浙江在线：武义抹茶又出息了", "url": "http://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202610/t20261022_31982836.shtml" }],
+        "children": [
+          { "id": "xy-b2b", "name": "国内茶饮与食品工业", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "地方报道称抹茶相关产品年产值已突破 4000 万元，并称其为新茶饮原料供应商。具体客户名单未公开。", "source": [{ "title": "浙江在线：武义抹茶抢占新茶饮赛道", "url": "https://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202604/t20260422_31621621.shtml" }] },
+          { "id": "xy-export", "name": "出口试单", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "报道称已在东南亚有市场，2026 年 10 月巴黎展上有德国客户订购 50 公斤，企业称先小批量试单再谈批量。", "source": [{ "title": "浙江在线：武义抹茶又出息了", "url": "http://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202610/t20261022_31982836.shtml" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "没有审计财报。产值来自地方报道，口径不完全相同。",
+    "public_figures": [
+      { "metric": "碾茶和抹茶产量", "value": "约 200 吨", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "金华日报" },
+      { "metric": "碾茶和抹茶产值", "value": "2000 多万元", "period": "报道中的上一年", "accuracy": "公开披露/媒体估算", "note": "农民日报 2025-11" },
+      { "metric": "抹茶相关产品年产值", "value": "突破 4000 万元", "period": "2026-04 报道", "accuracy": "公开披露/媒体估算" },
+      { "metric": "2026 年产值目标", "value": "6000 万元", "period": "2026", "accuracy": "公开披露/媒体估算", "note": "企业目标，不是已实现收入" }
+    ],
+    "source": [
+      { "title": "金华日报：武义茶产业", "url": "http://www.brand.zju.edu.cn/2026/0506/c57338a3158972/page.htm" },
+      { "title": "浙江在线：武义抹茶抢占新茶饮赛道", "url": "https://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202604/t20260422_31621621.shtml" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": "未公开", "accuracy": "未公开", "note": "人民日报称企业有 15 人抹茶技术研发团队，这不是全员人数。" },
+    "china": { "value": "未公开", "accuracy": "未公开" }
+  },
+  "compensation": {
+    "company_level": { "value": "未公开", "accuracy": "未公开" },
+    "departments": "未找到该公司销售岗位的公开薪资。",
+    "china": {
+      "accuracy": "未公开",
+      "bands": [],
+      "note": "销售薪资未公开。可对照贵茶等抹茶原料销售的公开挂牌，但不能当成乡雨的工资。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有员工评价。春茶季产线满负荷，这是生产节奏，不是销售工时。" },
+    "departments": [],
+    "caveat": "反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["武义"],
+    "summary": "报道中的生产和茶园在武义。销售办公室城市未公开。",
+    "source": [{ "title": "浙江在线：武义抹茶抢占新茶饮赛道", "url": "https://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202604/t20260422_31621621.shtml" }]
+  },
+  "sources": [
+    { "title": "人民日报：中国抹茶为何香飘全球", "url": "http://paper.people.com.cn/rmrb/pc/content/202606/12/content_30162614.html" },
+    { "title": "浙江在线：武义抹茶又出息了", "url": "http://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202610/t20261022_31982836.shtml" }
+  ],
+  "footer": {
+    "reading": "产能、产量和客户分层来自 2025–2026 年媒体报道，不同报道的产值口径并列保留。销售组织和薪资未公开。",
+    "sources": [
+      { "title": "人民日报：中国抹茶为何香飘全球", "url": "http://paper.people.com.cn/rmrb/pc/content/202606/12/content_30162614.html" }
+    ],
+    "careers": false
+  }
+}

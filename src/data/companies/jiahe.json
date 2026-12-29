@@ -1,0 +1,213 @@
+{
+  "id": "jiahe",
+  "name_zh": "佳禾食品",
+  "name_en": "Jiahe Foods",
+  "nav_label": "佳禾食品",
+  "nav_sub": "605300 · 植脂末",
+  "sort": 21,
+  "atlas_group": "food",
+  "country_hq": "江苏苏州吴江",
+  "industry": "食品原料：粉末油脂、咖啡、植物基、糖浆",
+  "ownership": "上交所上市，605300",
+  "listed": true,
+  "one_liner": "A 股粉末油脂代表企业。销售以直销为主、经销为辅，并单列餐饮事业部和国际贸易。组织架构按 2025 年年报和 2026 年半年报整理，岗位薪资来自公开招聘。",
+  "careers_url": "https://www.cograin.cn/",
+  "careers_label": "佳禾食品官网",
+  "chain": {
+    "industry_id": "food",
+    "position": "植脂末中游制造与 B 端销售，兼做咖啡、植物基和糖浆",
+    "stages": ["raw", "process", "formula", "channel", "customer"],
+    "cluster": "江苏苏州吴江 / 南通",
+    "legal_entity": "佳禾食品工业股份有限公司",
+    "legal_note": "2025 年报披露母公司员工 258 人，主要子公司 654 人，合计 912 人。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索餐饮事业部、经销、海外销售、应用调试",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "jh-root",
+    "name": "佳禾食品工业股份有限公司",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "2001 年成立，总部吴江。2025 年营业收入 22.56 亿元，同比 -2.36%；归母净利润 3079.63 万元，同比 -63.31%。董事长兼总经理柳新荣。",
+    "scale": ["2025 年营业收入 22.56 亿元", "员工 912 人", "销售人员 124 人"],
+    "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }],
+    "children": [
+      {
+        "id": "jh-gov",
+        "name": "董事会与高级管理人员",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "年报披露的董事和高管。销售相关职责能对上的，是餐饮事业部和采购条线。",
+        "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }],
+        "children": [
+          { "id": "jh-chair", "name": "董事长兼总经理 柳新荣", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "2001 年创办公司。2025 年从公司获得税前报酬，详见年报董事薪酬表。", "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] },
+          { "id": "jh-sec", "name": "副总经理、董事会秘书 柳新仁", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "曾任采购经理、采购总监。现任董事、副总经理、董事会秘书。", "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] },
+          { "id": "jh-catering", "name": "董事、餐饮事业部总经理 梅华", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2007 年加入，历任销售经理、重点客户部总监，现任餐饮事业部总经理。这是年报里能直接对上的销售管理岗位。", "roles": ["重点客户", "餐饮事业部"], "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] },
+          { "id": "jh-vp", "name": "副总经理 杨晓磊", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "南通佳之味副总经理，2025 年起任公司副总经理。", "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] },
+          { "id": "jh-fin", "name": "财务总监 沈学良", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "财务总监。2025 年税前报酬 50.70 万元。", "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] }
+        ]
+      },
+      {
+        "id": "jh-mfg",
+        "name": "生产与研发",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "粉末油脂是核心产品。公司称已全面实现 0 反非氢化，并量产冷溶、耐酸、零糖和发泡粉末油脂。研发人员 79 人。",
+        "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }],
+        "children": [
+          { "id": "jh-nt", "name": "南通佳之味食品有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "全资子公司，经营植脂末等产品的生产及销售。", "source": [{ "title": "佳禾食品 2024 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223326155.PDF" }] },
+          { "id": "jh-rd", "name": "粉末油脂研发与标准", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "建有健康粉末油脂（国际）联合创新中心、苏州市功能性粉末油脂工程技术研究中心。参与起草《植脂末》《粉末油脂》等标准。", "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] }
+        ]
+      },
+      {
+        "id": "jh-sales",
+        "name": "销售组织",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "年报称直销为主、经销为辅，国内以华东、华南为核心覆盖各大区，国际贸易部门负责境外，并在新加坡设业务中心。2025 年销售人员 124 人，销售费用 1.63 亿元。",
+        "scale": ["直销主营收入 15.99 亿元", "经销主营收入 3.66 亿元", "前五名客户占销售总额 22.03%"],
+        "roles": ["餐饮事业部", "区域销售", "经销商管理", "国际贸易"],
+        "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }],
+        "children": [
+          {
+            "id": "jh-direct",
+            "name": "直销：食品工业与连锁餐饮",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "年报称与食品工业企业，以及茶饮、餐饮品牌在供应和研发上合作。2025 年为千余家客户供货，稳定合作饮品品牌近两百个。客户名称未在年报前五名中逐一列出。",
+            "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }],
+            "children": [
+              { "id": "jh-ka", "name": "餐饮事业部 / 重点客户", "type": "internal", "level": 3, "category": "business", "conf": "official", "plain": "梅华任餐饮事业部总经理，此前担任重点客户部总监。部门编制人数未公开。", "roles": ["重点客户部总监", "餐饮事业部总经理"], "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] },
+              { "id": "jh-region", "name": "区域销售岗位", "type": "internal", "level": 3, "category": "region", "conf": "public", "plain": "根据公开招聘整理，不是年报部门名单。餐饮渠道销售覆盖茶饮、咖啡、烘焙等 B 端客户，并要维护经销商。", "roles": ["餐饮渠道销售代表", "冲调饮品销售经理", "零售销售经理"], "source": [{ "title": "佳禾食品冲调饮品销售经理招聘", "url": "https://www.quanzhi.com/job/6a8a4be5c24b0728e63f12ec" }] }
+            ]
+          },
+          {
+            "id": "jh-dist",
+            "name": "经销商",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "2025 年经销收入同比增长 43.27%，毛利率 14.06%。年报称经销商帮助覆盖大中小型茶饮品牌。2026 年上半年经销渠道收入 1.67 亿元，同比 -6.31%。",
+            "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }, { "title": "佳禾食品 2026 年半年度经营数据公告", "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513829.PDF" }]
+          },
+          {
+            "id": "jh-export",
+            "name": "国际贸易",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "年报称成立国际贸易部门，新加坡业务中心辐射东南亚，并延伸到部分欧洲国家。2025 年境外主营收入 4.56 亿元，毛利率 11.15%。",
+            "roles": ["海外销售经理"],
+            "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }],
+            "children": [
+              { "id": "jh-sg", "name": "新加坡业务中心", "type": "internal", "level": 3, "category": "region", "conf": "official", "plain": "年报披露的境外销售支点。法律主体全称未在本次摘录的年报段落中单列。", "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }] }
+            ]
+          },
+          {
+            "id": "jh-app",
+            "name": "应用支持",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "public",
+            "plain": "年报强调与客户在研发上合作，但没有单列应用技术部门。公开招聘有“应用调试（咖啡/奶茶）”岗位，挂牌 6000–8000 元/月。该节点根据招聘整理。",
+            "roles": ["应用调试（咖啡/奶茶）"],
+            "source": [{ "title": "佳禾食品在招职位汇总", "url": "https://zhaodagong.com/company/%E4%BD%B3%E7%A6%BE%E9%A3%9F%E5%93%81%E5%B7%A5%E4%B8%9A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8" }]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2025 年",
+    "currency": "人民币",
+    "accounting": "中国企业会计准则",
+    "accuracy": "官方年报",
+    "total_revenue": { "display": "22.56 亿元", "yoy": "-2.36%" },
+    "segments": [
+      { "name": "粉末油脂", "value": 105785.16, "display": "10.58 亿元", "share": "毛利率 13.01%" },
+      { "name": "咖啡", "value": 36051.11, "display": "3.61 亿元", "share": "毛利率 13.63%" },
+      { "name": "植物基", "value": 13037.40, "display": "1.30 亿元", "share": "毛利率 13.86%" },
+      { "name": "糖浆", "value": 21482.34, "display": "2.15 亿元", "share": "毛利率 14.67%" },
+      { "name": "其他产品", "value": 20155.09, "display": "2.02 亿元", "share": "毛利率 12.91%" }
+    ],
+    "segments_note": "上表为 2025 年主营业务分产品收入。直销 15.99 亿元，经销 3.66 亿元。2026 年上半年营业收入 11.31 亿元，同比 -4.62%；粉末油脂 5.03 亿元，同比 -8.60%。",
+    "cost_breakdown": [
+      { "item": "营业成本", "amount": "19.62 亿元", "pct_of_revenue": "87.0%", "note": "同比 +1.22%" },
+      { "item": "销售费用", "amount": "1.63 亿元", "pct_of_revenue": "7.2%", "yoy": "+4.45%" },
+      { "item": "归母净利润", "amount": "3079.63 万元", "note": "同比 -63.31%；年报称主要因原材料价格上涨及营销费用增加" }
+    ],
+    "note": "粉末油脂成本中直接材料 7.65 亿元，占该产品成本 83.15%。2026 年上半年归母净利润 2864.68 万元，同比 +130.41%。",
+    "source": [
+      { "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" },
+      { "title": "佳禾食品 2026 年半年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513823.PDF" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": 912, "as_of": "2025-12-31", "accuracy": "官方年报", "note": "母公司 258 人，主要子公司 654 人。" },
+    "china": { "value": "未单列", "accuracy": "未公开", "note": "年报披露的是母公司及主要子公司合计人数。" },
+    "departments": [
+      { "unit": "生产人员", "value": 472, "accuracy": "官方年报" },
+      { "unit": "销售人员", "value": 124, "accuracy": "官方年报" },
+      { "unit": "技术人员", "value": 79, "accuracy": "官方年报" },
+      { "unit": "财务人员", "value": 31, "accuracy": "官方年报" },
+      { "unit": "行政人员", "value": 206, "accuracy": "官方年报" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "未按人均披露到手工资", "accuracy": "未公开", "note": "年报有职工薪酬政策，没有给出销售岗位平均工资。" },
+    "departments": "年报不按销售岗位披露薪资。",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年公开招聘",
+      "bands": [
+        { "role": "冲调饮品销售经理", "cities": "苏州吴江", "range": "6,000–12,000 元/月", "note": "2026-08-23，含提成、绩效" },
+        { "role": "餐饮渠道销售代表", "cities": "杭州", "range": "6,000–12,000 元/月", "note": "招聘汇总页，访问于 2026-12-29" },
+        { "role": "海外销售经理", "cities": "苏州", "range": "13,000–20,000 元/月", "note": "2026-12-15" },
+        { "role": "应用调试（咖啡/奶茶）", "cities": "苏州", "range": "6,000–8,000 元/月", "note": "招聘汇总页，访问于 2026-12-29" },
+        { "role": "销售总经理（海外）", "cities": "苏州吴江", "range": "30,000–50,000 元/月", "note": "猎聘，页面标注约 90 天前更新" }
+      ],
+      "note": "挂牌薪资来自招聘转载，投递前需核对原帖。提成比例未公开。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有找到足够的员工公开评价。销售岗公开招聘写明要区域出差。" },
+    "departments": [
+      { "unit": "餐饮渠道销售", "rating": "反馈不足", "rationale": "岗位要求适应区域出差，工时未公开。" }
+    ],
+    "caveat": "工作强度缺少可靠公开反馈，标为反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["苏州", "南通", "上海", "杭州", "广州", "深圳", "厦门"],
+    "summary": "总部在吴江。城市来自年报基地和 2026 年招聘地点，不是完整网点。",
+    "source": [{ "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }]
+  },
+  "sources": [
+    { "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" },
+    { "title": "佳禾食品 2026 年半年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513823.PDF" }
+  ],
+  "footer": {
+    "reading": "收入、毛利率、直销经销、人数和餐饮事业部负责人来自年报。区域销售和应用岗位来自公开招聘，可能与内部编制不同。前五名客户名称年报未逐一披露。",
+    "sources": [
+      { "title": "佳禾食品 2025 年年度报告", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF" }
+    ],
+    "careers": true
+  }
+}

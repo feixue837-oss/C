@@ -1,11 +1,11 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import AccuracyBadge from "../../components/AccuracyBadge.astro";
-import { loadCompanies, loadWigIndustry } from "../../data/load";
+import { loadCompanies, loadIndustry } from "../../data/load";
 import { companyHref } from "../../lib/paths";
 
 const companies = loadCompanies();
-const wig = loadWigIndustry();
+const wig = loadIndustry("wig") as any;
 const sourceById = Object.fromEntries(wig.sources.map((s) => [s.id, s]));
 
 function srcs(ids: string[] | undefined) {

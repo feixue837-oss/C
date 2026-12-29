@@ -1,0 +1,110 @@
+{
+  "id": "ofi",
+  "name_zh": "ofi 中国可可",
+  "name_en": "ofi Cocoa China",
+  "nav_label": "ofi 中国",
+  "nav_sub": "奥兰 · 可可原料",
+  "sort": 24,
+  "atlas_group": "food",
+  "country_hq": "集团源自 Olam；中国销售主体在上海",
+  "industry": "食品原料：可可粉、可可脂、可可液块，并有咖啡、乳原料、坚果和香辛料",
+  "ownership": "ofi（Olam Food Ingredients）在华业务；中国区财务未公开",
+  "listed": false,
+  "one_liner": "讨论稿里的“奥兰”对应现在的 ofi。本页只看中国可可销售：上海主体、客户解决方案中心，以及公开招聘里能看到的连锁大客户打法。中国收入和完整销售架构未公开。",
+  "careers_url": "https://careers.ofi.com/",
+  "careers_label": "ofi 招聘",
+  "chain": {
+    "industry_id": "food",
+    "position": "进口可可原料并在中国做工业客户销售与应用共创",
+    "stages": ["raw", "formula", "channel", "customer"],
+    "cluster": "上海",
+    "legal_entity": "翱兰食品（上海）有限公司",
+    "legal_note": "工商与海关信息来自第三方企业库，参保人数等不是公司年报。官网确认上海有客户解决方案中心。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索可可、上海、大客户、解决方案中心",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "ofi-root",
+    "name": "ofi 中国食品原料业务",
+    "type": "group",
+    "level": 0,
+    "category": "china",
+    "conf": "public",
+    "plain": "ofi 官网把可可、咖啡、乳原料、坚果和香辛料作为主要配料，并在上海设客户解决方案中心。中国可可收入未公开。",
+    "source": [
+      { "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" },
+      { "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }
+    ],
+    "children": [
+      {
+        "id": "ofi-cocoa",
+        "name": "可可产品",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "官网列出可可粉、可可液块、可可脂和可可豆，品牌包括 deZaan。采购足迹覆盖科特迪瓦、加纳、印尼等地。",
+        "source": [{ "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" }]
+      },
+      {
+        "id": "ofi-cn",
+        "name": "中国销售与应用",
+        "type": "group",
+        "level": 1,
+        "category": "china",
+        "conf": "public",
+        "plain": "公开职业资料显示中国可可商务负责人驻上海。完整团队名单未公开，下面只保留能核对的节点。",
+        "children": [
+          { "id": "ofi-sh", "name": "翱兰食品（上海）有限公司", "type": "company", "level": 2, "category": "china", "conf": "public", "plain": "第三方企业库记载的中国主体，经营范围包括食品销售、进出口和配方技术服务。2025 年参保人数 58 人，这是社保口径，不是官方员工数。", "source": [{ "title": "翱兰食品（上海）有限公司企业库页面", "url": "https://www.mzhaozhao.com/a/company/8fd31bc7a43ab8a98fae9b2d037a3cb4" }] },
+          { "id": "ofi-csc", "name": "上海客户解决方案中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "官网称中心有演示厨房、应用实验室、中试和感官分析，由食品科学家、厨师和品类人员支持客户共创。", "source": [{ "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }] },
+          { "id": "ofi-ka", "name": "连锁大客户销售", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "2026-11-09 上海招聘 Business Development Manager, Seasoning，要求连锁大客户经验，并与质量、运营一起对齐客户需求。该岗位主责香辛料方案，但写明可交叉销售可可等五类原料。薪资未公开。", "roles": ["Business Development Manager", "连锁客户"], "source": [{ "title": "ofi 上海商务拓展招聘", "url": "https://careers.ofi.com/job/Shanghai-Office-Business-Development-Manager%2C-Seasoning-%28Shanghai%2C-China%29/1370112266/" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "ofi 中国可可业务不公开收入、成本和利润。第三方海关统计能看到该上海主体进口可可膏、可可脂和可可粉，但不能还原完整销售额。",
+    "public_figures": [
+      { "metric": "中国区收入", "value": "未公开", "period": "2025–2026", "accuracy": "未公开" },
+      { "metric": "上海主体参保人数", "value": "58 人", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "第三方企业库，不是年报" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": "未公开", "accuracy": "未公开" },
+    "china": { "value": "未公开", "accuracy": "未公开", "note": "第三方企业库写人员规模 50–99 人、2025 年参保 58 人，只作参考。" }
+  },
+  "compensation": {
+    "company_level": { "value": "未公开", "accuracy": "未公开" },
+    "departments": "中国销售薪资未公开。",
+    "china": {
+      "accuracy": "未公开",
+      "bands": [],
+      "note": "2026 年 11 月上海商务拓展岗位未标薪资。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "招聘要求每日拜访连锁客户，没有员工强度评价。" },
+    "departments": [],
+    "caveat": "反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["上海"],
+    "summary": "公开资料能确认上海办公室和解决方案中心。",
+    "source": [{ "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }]
+  },
+  "sources": [
+    { "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" },
+    { "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }
+  ],
+  "footer": {
+    "reading": "产品和应用中心来自 ofi 官网。中国主体名称和参保人数来自第三方企业库，已降级标注。销售负责人姓名出现在职业社交页面，本页不把个人履历写成官方组织架构。",
+    "sources": [
+      { "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" }
+    ],
+    "careers": true
+  }
+}

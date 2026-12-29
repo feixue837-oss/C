@@ -1,0 +1,127 @@
+{
+  "id": "guicha",
+  "name_zh": "贵州贵茶",
+  "name_en": "Guizhou Guicha",
+  "nav_label": "贵州贵茶",
+  "nav_sub": "铜仁抹茶",
+  "sort": 25,
+  "atlas_group": "food",
+  "country_hq": "贵州铜仁江口",
+  "industry": "抹茶原料及深加工",
+  "ownership": "未上市。公开报道同时出现贵州贵茶（集团）有限公司和贵州铜仁贵茶茶业股份有限公司",
+  "listed": false,
+  "one_liner": "铜仁抹茶链主企业。公开口径以 B 端原料供应为主，近年开始做 C 端。销量和产值来自采访，销售分工主要从招聘岗位还原。",
+  "careers_url": "https://www.liepin.com/job/1982943275.shtml",
+  "careers_label": "抹茶原料销售经理招聘",
+  "chain": {
+    "industry_id": "food",
+    "position": "抹茶种植加工与 B 端销售，兼做出口和零售",
+    "stages": ["raw", "process", "formula", "channel", "customer"],
+    "cluster": "贵州铜仁江口",
+    "legal_entity": "公开报道并用两个名称",
+    "legal_note": "中新网采访对象写作贵州铜仁贵茶茶业股份有限公司，贵州日报写作贵州贵茶（集团）有限公司。招聘页也分别使用这两个名称。本次未完成股权关系核对，不把其中一个写成唯一主体。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索抹茶原料、区域销售、大客户",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "gc-root",
+    "name": "贵州贵茶",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "public",
+    "plain": "中新网 2026-01-16 采访：2025 年抹茶销量 2500 吨，出口 1300 吨。贵州日报：综合产值 7.5 亿元，主要作为 B 端原料供应。这些不是审计收入。",
+    "source": [
+      { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" },
+      { "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }
+    ],
+    "children": [
+      {
+        "id": "gc-mfg",
+        "name": "茶园与工厂",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "报道称江口基地有全球较大的单体抹茶精制工厂，年产能超过 4000 吨。企业人士称每批抹茶经过多项农残检测。",
+        "source": [{ "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" }],
+        "children": [
+          { "id": "gc-base", "name": "江口抹茶精制基地", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "地方报道称 2025 年新建磨粉和碾茶精制产线，并建冷链仓储。具体子公司名单未公开。", "source": [{ "title": "中国茶叶流通协会转载：江口抹茶产业集群", "url": "https://www.ctma.com.cn/hangyeyaowen/83161.html" }] }
+        ]
+      },
+      {
+        "id": "gc-sales",
+        "name": "销售组织",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "贵州日报采访销售总监李云，谈的是 C 端网点和零售。B 端销售架构没有官方组织图，下面按招聘岗位还原。",
+        "source": [{ "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }],
+        "children": [
+          { "id": "gc-b2b", "name": "抹茶原料区域销售", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "招聘职责：负责区域餐饮渠道里的饮品、烘焙、工业经销客户和龙头餐饮客户，并为经销商及大客户提供销售支持和应用服务。南昌挂牌 7–9 千/月，北京挂牌 1–1.5 万/月。", "roles": ["抹茶原料销售经理", "抹茶销售代表"], "source": [{ "title": "贵茶抹茶原料销售经理（南昌）", "url": "https://www.liepin.com/job/1982943275.shtml" }, { "title": "贵茶抹茶销售经理（北京）", "url": "https://zhaodagong.com/job/24168164" }] },
+          { "id": "gc-export", "name": "出口与海外客户", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "报道称产品出口到 50 多个国家和地区，并在洛杉矶、巴黎、吉隆坡设销售办事处。海外销售编制未公开。", "source": [{ "title": "贵州日报：再不扩产就要欠货", "url": "https://szb.eyesnews.cn/pc/cont/202603/26/content_176230.html" }] },
+          { "id": "gc-c", "name": "C 端零售", "type": "internal", "level": 2, "category": "china", "conf": "public", "plain": "2025 年 C 端营收同比翻倍，零售网点突破 500 家。这是另一条销售线，本图谱只作对照。", "source": [{ "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "未上市，没有找到审计年报。下面是采访和政务报道中的经营数字。",
+    "public_figures": [
+      { "metric": "抹茶销量", "value": "2500 吨", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "2024 年为 1200 吨" },
+      { "metric": "出口量", "value": "1300 吨", "period": "2025", "accuracy": "公开披露/媒体估算" },
+      { "metric": "综合产值", "value": "7.5 亿元", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "产值不是营业收入" },
+      { "metric": "年产能", "value": "超过 4000 吨", "period": "2025–2026 报道", "accuracy": "公开披露/媒体估算" }
+    ],
+    "source": [
+      { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" },
+      { "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": "未公开", "accuracy": "未公开", "note": "第三方招聘页写 500–999 人，未采用为官方人数。" },
+    "china": { "value": "未公开", "accuracy": "未公开" }
+  },
+  "compensation": {
+    "company_level": { "value": "未公开", "accuracy": "未公开" },
+    "departments": "没有官方薪资披露。",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年公开招聘",
+      "bands": [
+        { "role": "抹茶原料销售经理", "cities": "南昌", "range": "7,000–9,000 元/月", "note": "猎聘" },
+        { "role": "抹茶销售经理", "cities": "北京", "range": "10,000–15,000 元/月", "note": "前程无忧转载" },
+        { "role": "抹茶销售经理", "cities": "南宁、南京", "range": "7,000–9,000 元/月", "note": "招聘汇总页" },
+        { "role": "抹茶零售食品销售经理", "cities": "毕节", "range": "6,000–8,000 元/月", "note": "2026-11-25，偏零售渠道" }
+      ],
+      "note": "提成比例未公开。北京岗位明显高于其他城市。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有找到员工评价。销售岗需要跑区域客户。" },
+    "departments": [],
+    "caveat": "反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["铜仁", "江口", "贵阳", "北京", "南昌", "南京", "南宁"],
+    "summary": "生产在江口。销售城市来自招聘地点，不是完整网点。",
+    "source": [{ "title": "贵茶抹茶原料销售经理（南昌）", "url": "https://www.liepin.com/job/1982943275.shtml" }]
+  },
+  "sources": [
+    { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" },
+    { "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }
+  ],
+  "footer": {
+    "reading": "销量和产值来自 2026 年采访。销售分工主要来自招聘，已标明是推断。两个公司名称并存，主体关系未完全核实。客户集中度未公开。",
+    "sources": [
+      { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" }
+    ],
+    "careers": true
+  }
+}

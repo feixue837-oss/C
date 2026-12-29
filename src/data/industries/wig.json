@@ -1,6 +1,12 @@
 {
   "meta": {
+    "id": "wig",
     "title": "中国假发（发制品）行业供应链图谱",
+    "nav_label": "假发供应链",
+    "home_title": "中国假发供应链",
+    "home_blurb": "可切换人发 / 化纤路线，点选环节、产业集群，并查看瑞贝卡分产品与分地区毛利率。",
+    "companies_heading": "假发行业 · 第一批公司",
+    "companies_lead": "覆盖全产业链、制造出口、跨境品牌、国内品牌和非洲出口。每家公司页都会标明它在供应链中的位置。",
     "preparedFor": "Xue Fei",
     "preparedOn": "2026-12-29",
     "language": "zh-Hans",

@@ -1,6 +1,7 @@
 ---
 import type { Company } from "../data/schema";
-import { companyHref, compareHref, wigHref, withBase } from "../lib/paths";
+import { loadIndustries } from "../data/load";
+import { companyHref, compareHref, industryHref, withBase } from "../lib/paths";
 
 interface Props {
   companies: Company[];
@@ -9,25 +10,31 @@ interface Props {
 
 const { companies, active } = Astro.props;
 const core = companies.filter((c) => (c.atlas_group || "core") === "core");
-const wig = companies.filter((c) => c.atlas_group === "wig");
+const industries = loadIndustries();
 ---
 <nav class="conav" id="coNav" aria-label="公司切换">
   <div class="inner">
     <a class="brand" href={withBase()}>公司图谱</a>
     <a class:list={["cobtn", "cmp", { on: active === "home" }]} href={withBase()}>首页</a>
     <a class:list={["cobtn", "cmp", { on: active === "compare" }]} href={compareHref()}>7 家公司对比</a>
-    <a class:list={["cobtn", "cmp", { on: active === "wig" }]} href={wigHref()}>假发供应链</a>
+    {industries.map((industry) => (
+      <a class:list={["cobtn", "cmp", { on: active === industry.meta.id }]} href={industryHref(industry.meta.id)}>{industry.meta.nav_label}</a>
+    ))}
     {core.map((c) => (
       <a class:list={["cobtn", { on: active === c.id }]} href={companyHref(c.id)}>
         {c.nav_label}
         <small>{c.nav_sub}</small>
       </a>
     ))}
-    {wig.map((c) => (
-      <a class:list={["cobtn", "wig", { on: active === c.id }]} href={companyHref(c.id)}>
-        {c.nav_label}
-        <small>{c.nav_sub}</small>
-      </a>
-    ))}
+    {industries.map((industry) =>
+      companies
+        .filter((c) => c.atlas_group === industry.meta.id)
+        .map((c) => (
+          <a class:list={["cobtn", industry.meta.id, { on: active === c.id }]} href={companyHref(c.id)}>
+            {c.nav_label}
+            <small>{c.nav_sub}</small>
+          </a>
+        )),
+    )}
   </div>
 </nav>

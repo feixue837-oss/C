@@ -13,6 +13,10 @@ export function compareHref(): string {
   return withBase("compare/");
 }
 
+export function industryHref(id: string, hash = ""): string {
+  return withBase(`${id}/`) + hash;
+}
+
 export function wigHref(hash = ""): string {
-  return withBase("wig/") + hash;
+  return industryHref("wig", hash);
 }
