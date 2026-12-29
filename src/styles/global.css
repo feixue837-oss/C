@@ -267,6 +267,7 @@
   .chain-stages { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
   .chain-stages a { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 3px 10px; font-size: 12.5px; color: var(--ink); }
   .cobtn.wig { border-color: #d7c4a3; }
+  .cobtn.food { border-color: #c5d7b8; }
   .wig-metric { font-family: "Songti SC", "STSong", serif; font-size: 26px; font-weight: 700; }
   .route-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; }
   .route-list li { display: flex; gap: 10px; align-items: flex-start; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
@@ -279,7 +280,15 @@
   .cluster-dot { cursor: pointer; }
   .cluster-dot text { font-size: 12px; fill: #333; }
   .cluster-dot.on circle { fill: #1d1d1f; }
+  .compare-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .compare-table th, .compare-table td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  .compare-table th { color: var(--muted); font-weight: 600; }
+  .sales-hero { background: #fbf6e3; border: 1px solid #ecdfae; border-radius: 14px; padding: 14px 16px; margin-bottom: 14px; }
+  .deal-steps { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+  .deal-steps li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .deal-steps span { width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
   @media (max-width: 980px) {
     .cluster-layout { grid-template-columns: 1fr; }
     .bar { grid-template-columns: 92px 1fr; }
+    .compare-table { display: block; overflow-x: auto; }
   }

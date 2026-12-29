@@ -5,8 +5,8 @@ import OrgExplorer from "../components/OrgExplorer.astro";
 import FinancePanel from "../components/FinancePanel.astro";
 import PeoplePanel from "../components/PeoplePanel.astro";
 import SourceList from "../components/SourceList.astro";
-import { loadCompanies, loadWigIndustry } from "../data/load";
-import { wigHref } from "../lib/paths";
+import { loadCompanies, loadIndustry, stageName } from "../data/load";
+import { industryHref } from "../lib/paths";
 
 export function getStaticPaths() {
   return loadCompanies().map((company) => ({
@@ -17,15 +17,15 @@ export function getStaticPaths() {
 
 const { company } = Astro.props;
 const companies = loadCompanies();
-const wig = loadWigIndustry();
-const stageNames = (company.chain?.stages || []).map((id) => wig.stages.find((s) => s.id === id)?.name || id);
+const industry = company.chain?.industry_id ? loadIndustry(company.chain.industry_id) : undefined;
+const stageNames = (company.chain?.stages || []).map((id) => (industry ? stageName(industry, id) : id));
 const title = company.id === "huawei"
   ? "华为组织架构全景图 · 从粗到细"
   : `${company.name_zh} ${company.name_en} · 组织架构图谱`;
 ---
 <BaseLayout title={title} companies={companies} active={company.id}>
   <CompanyHeader company={company} />
-  {company.chain && (
+  {company.chain && industry && (
     <section class="chain-banner">
       <div>
         <strong>在供应链中的位置：</strong>{company.chain.position}
@@ -35,10 +35,10 @@ const title = company.id === "huawei"
       {company.chain.legal_note && <div class="muted">{company.chain.legal_note}</div>}
       <div class="chain-stages">
         {company.chain.stages.map((id, i) => (
-          <a href={wigHref(`#stage-${id}`)}>{stageNames[i]}</a>
+          <a href={industryHref(industry.meta.id, `#stage-${id}`)}>{stageNames[i]}</a>
         ))}
       </div>
-      <a href={wigHref()}>返回假发供应链图谱</a>
+      <a href={industryHref(industry.meta.id)}>返回{industry.meta.nav_label}图谱</a>
     </section>
   )}
   <OrgExplorer company={company} />

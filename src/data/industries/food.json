@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "id": "food",
+    "title": "中国 B2B 食品原料：植脂末、可可粉、抹茶粉",
+    "nav_label": "食品原料",
+    "home_title": "中国食品原料产业链",
+    "home_blurb": "植脂末、可可粉、抹茶粉三条链路可切换对比。先看原料、加工、定制和直销/经销，再进入销售岗位和公司组织架构。",
+    "companies_heading": "食品原料 · 第一批公司",
+    "companies_lead": "植脂末选上市和挂牌企业，可可粉选在华有工厂或销售主体的跨国配料商，抹茶选贵州链主和浙江产地企业。每家公司页都标明销售组织。",
+    "preparedFor": "Xue Fei",
+    "preparedOn": "2026-12-29",
+    "language": "zh-Hans",
+    "notes": [
+      "金额按原文保留。行业规模多来自研究机构转引，已分开标注。",
+      "讨论稿里“植脂末偏标准化、可可粉看国际行情、抹茶更看品质”只作起点，下面用年报和公开报道核对。",
+      "销售岗位评价是基于公开资料的判断，不是统计结论。"
+    ]
+  },
+  "sources": [
+    { "id": "jiahe25", "title": "佳禾食品工业股份有限公司2025年年度报告", "publisher": "上海证券交易所/新浪财经转存", "date": "2026-04-25", "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12197708.PDF", "precision": "官方/年报" },
+    { "id": "jiahe26h1", "title": "佳禾食品工业股份有限公司2026年半年度报告", "publisher": "巨潮资讯", "date": "2026-08-27", "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513823.PDF", "precision": "官方/年报" },
+    { "id": "jiahe26h1data", "title": "佳禾食品2026年半年度经营数据公告", "publisher": "巨潮资讯", "date": "2026-08-27", "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513829.PDF", "precision": "官方/年报" },
+    { "id": "jiaheIr", "title": "佳禾食品2026年半年度业绩说明会投资者关系活动记录表", "publisher": "巨潮资讯", "date": "2026-09-08", "url": "http://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20260908/d30fe3019138d819a28ac055e3091df1.pdf", "precision": "官方/年报" },
+    { "id": "tianjiaoPros", "title": "山东天骄生物技术股份有限公司公开转让说明书（申报稿）", "publisher": "东方财富转存", "date": "2025-09-29", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf", "precision": "官方/年报" },
+    { "id": "tianjiaoNeeq", "title": "天骄生物（875025）新三板公司资料", "publisher": "东方财富新三板", "date": "挂牌日期 2026-01-21", "url": "https://xinsanban.eastmoney.com/F10/CompanyInfo/Introduction/875025", "precision": "官方/年报" },
+    { "id": "tianjiaoEeo", "title": "年入13亿的菏泽“单项冠军”天骄生物冲刺上市", "publisher": "经济观察网", "date": "2026-06-08", "url": "http://www.eeo.com.cn/2026/0608/906906.shtml", "precision": "行业或媒体" },
+    { "id": "chyxxCreamer", "title": "2025年中国植脂末行业竞争格局及发展趋势", "publisher": "智研咨询", "date": "2025-08-03", "url": "https://www.chyxx.com/industry/1231272.html", "precision": "行业或媒体" },
+    { "id": "huaonCreamer", "title": "2023年中国植脂末行业供需现状分析", "publisher": "华经产业研究院", "date": "2024-03-15", "url": "https://www.huaon.com/channel/trend/970434.html", "precision": "行业或媒体" },
+    { "id": "wenhuiAbout", "title": "广东文辉食品有限公司企业介绍", "publisher": "糖酒网企业页", "date": "访问于 2026-12-29", "url": "http://www.tangjiu.cn/z_zcwenhui/about.html", "precision": "行业或媒体" },
+    { "id": "bcfy25", "title": "Barry Callebaut Group Full-Year Results Fiscal Year 2024/25", "publisher": "Barry Callebaut", "date": "2025-11-05", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf", "precision": "官方/年报" },
+    { "id": "bcContact", "title": "Barry Callebaut 中国联系页", "publisher": "Callebaut", "date": "访问于 2026-12-29", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN", "precision": "官方/年报" },
+    { "id": "ofiCocoa", "title": "ofi 可可业务页", "publisher": "ofi", "date": "访问于 2026-12-29", "url": "https://www.ofi.com/zh-cn/cocoa", "precision": "官方/年报" },
+    { "id": "ofiCsc", "title": "ofi Customer Solution Centers", "publisher": "ofi", "date": "访问于 2026-12-29", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers", "precision": "官方/年报" },
+    { "id": "ofiJob", "title": "ofi Business Development Manager, Seasoning（上海）", "publisher": "ofi Careers", "date": "2026-11-09", "url": "https://careers.ofi.com/job/Shanghai-Office-Business-Development-Manager%2C-Seasoning-%28Shanghai%2C-China%29/1370112266/", "precision": "公开招聘/职场参考" },
+    { "id": "cargillCdia", "title": "嘉吉亚太食品系统（北京）有限公司乳品配料介绍", "publisher": "中国乳制品工业协会", "date": "2026-06-19", "url": "https://www.cdia.org.cn/index.php/index/cate/ex_info/id/2736.html", "precision": "行业或媒体" },
+    { "id": "cargillKam", "title": "Cargill Key Account Manager（上海）", "publisher": "嘉吉中国招聘", "date": "2026-11-24", "url": "https://jobs.cargill.com.cn/%e5%b7%a5%e4%bd%9c/%e4%b8%8a%e6%b5%b7/key-account-manager/33869/103765291584", "precision": "公开招聘/职场参考" },
+    { "id": "cargillGz", "title": "嘉吉投资（中国）销售客户经理（广州）", "publisher": "前程无忧，招大工转载", "date": "2026-12-16", "url": "https://zhaodagong.com/job/34657668", "precision": "公开招聘/职场参考" },
+    { "id": "cccfna", "title": "2025年1-11月可可及制品主要进出口国别市场", "publisher": "中国食品土畜进出口商会", "date": "2026-01-19", "url": "https://www.cccfna.org.cn/maoyitongji/hangyetongji/ff8080819a99c60d019c1c4e311c2de2.html", "precision": "官方/年报" },
+    { "id": "huaonCocoa", "title": "2026年中国可可粉行业发展现状及趋势分析", "publisher": "华经产业研究院", "date": "2026-09-15", "url": "https://www.huaon.com/channel/trend/1182110.html", "precision": "行业或媒体" },
+    { "id": "chyxxCocoa", "title": "2026年中国可可粉行业产业链与进出口", "publisher": "智研咨询", "date": "2026-06-10", "url": "https://www.chyxx.com/industry/1266791.html", "precision": "行业或媒体" },
+    { "id": "wbCocoa", "title": "World Bank Pink Sheet 可可月度价格（ICCO）", "publisher": "世界银行商品价格，Global Macro Expert 整理", "date": "2026-11", "url": "https://globalmacro.expert/commodities/agriculture/cocoa/", "precision": "官方/年报" },
+    { "id": "peopleMatcha", "title": "中国抹茶为何香飘全球", "publisher": "人民日报", "date": "2026-06-12", "url": "http://paper.people.com.cn/rmrb/pc/content/202606/12/content_30162614.html", "precision": "行业或媒体" },
+    { "id": "ctmaMatcha", "title": "中国抹茶掀起全球绿色旋风（引《2026中国抹茶产业发展报告》）", "publisher": "中国茶叶流通协会转载《环球》", "date": "2026-10-27", "url": "https://www.ctma.com.cn/hangyeyaowen/85330.html", "precision": "行业或媒体" },
+    { "id": "guichaNews", "title": "2025年贵州铜仁抹茶销量翻倍 出口创新高", "publisher": "中新网", "date": "2026-01-16", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml", "precision": "行业或媒体" },
+    { "id": "guichaDaily", "title": "贵茶集团2025年抹茶销售与C端网点", "publisher": "贵州日报", "date": "2026-05-31", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html", "precision": "行业或媒体" },
+    { "id": "xiangyu", "title": "走进春茶生产一线：武义抹茶抢占新茶饮赛道", "publisher": "浙江在线/茶和天下网", "date": "2026-04-22", "url": "https://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202604/t20260422_31621621.shtml", "precision": "行业或媒体" },
+    { "id": "xiangyuParis", "title": "祝贺！武义抹茶又出息了！", "publisher": "浙江在线", "date": "2026-10-22", "url": "http://tea.zjol.com.cn/wycyxwgw/wycyxwzx/202610/t20261022_31982836.shtml", "precision": "行业或媒体" },
+    { "id": "jiaheJobCatering", "title": "佳禾食品冲调饮品销售经理（苏州吴江）", "publisher": "前程无忧，全职招聘网转载", "date": "2026-08-23", "url": "https://www.quanzhi.com/job/6a8a4be5c24b0728e63f12ec", "precision": "公开招聘/职场参考" },
+    { "id": "jiaheJobOverseas", "title": "佳禾食品海外销售经理（苏州）", "publisher": "前程无忧，招大工转载", "date": "2026-12-15", "url": "https://zhaodagong.com/job/34320050", "precision": "公开招聘/职场参考" },
+    { "id": "jiaheJobApp", "title": "佳禾食品在招职位：应用调试（咖啡/奶茶）", "publisher": "招大工汇总", "date": "访问于 2026-12-29", "url": "https://zhaodagong.com/company/%E4%BD%B3%E7%A6%BE%E9%A3%9F%E5%93%81%E5%B7%A5%E4%B8%9A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8", "precision": "公开招聘/职场参考" },
+    { "id": "tianjiaoJob", "title": "天骄生物销售主管（菏泽）", "publisher": "猎聘，全职招聘网转载", "date": "2026-07-06", "url": "https://www.quanzhi.com/job/6995d298fc45f410491939e3", "precision": "公开招聘/职场参考" },
+    { "id": "guichaJobNc", "title": "贵茶抹茶原料销售经理（南昌）", "publisher": "猎聘", "date": "页面更新 5月28日，按页面语境为 2026 年", "url": "https://www.liepin.com/job/1982943275.shtml", "precision": "公开招聘/职场参考" },
+    { "id": "guichaJobBj", "title": "贵茶抹茶销售经理（北京）", "publisher": "前程无忧，招大工转载", "date": "访问于 2026-12-29", "url": "https://zhaodagong.com/job/24168164", "precision": "公开招聘/职场参考" },
+    { "id": "kerryApp", "title": "凯爱瑞 Beverage Application Specialist（上海）", "publisher": "前程无忧，招大工转载", "date": "2026-12-03", "url": "https://zhaodagong.com/job/29530199", "precision": "公开招聘/职场参考" },
+    { "id": "yiliApp", "title": "伊利食品应用工程师（茶饮，上海）", "publisher": "前程无忧，招大工转载", "date": "2026-12-11", "url": "https://zhaodagong.com/job/32386622", "precision": "公开招聘/职场参考" }
+  ],
+  "chains": {
+    "creamer": [
+      "原料：植物油（常见棕榈系）、糖浆、乳粉及乳化稳定剂",
+      "配料、乳化、喷雾干燥，制成粉末油脂/植脂末",
+      "按茶饮、咖啡、烘焙场景做冷溶、耐酸、发泡、零反配方",
+      "直销给连锁和工厂，经销商覆盖中小客户",
+      "现制茶饮、咖啡、烘焙、固体饮料和乳品工厂",
+      "门店或工厂再生产，到达消费者"
+    ],
+    "cocoa": [
+      "可可豆：西非、东南亚、南美，中国种植规模很小",
+      "发酵干燥后贸易进口；中国更多进口已加工的粉、脂、膏",
+      "焙炒、研磨成可可液块，压榨分离可可脂，饼块粉碎成可可粉；可碱化",
+      "按含脂量、天然/碱化、颜色和风味给工厂或连锁打样",
+      "跨国加工商直销大客户，贸易商和经销商覆盖中小工厂与烘焙店",
+      "巧克力、烘焙、乳品、固体饮料、现制茶饮和咖啡"
+    ],
+    "matcha": [
+      "茶园覆盖遮阴，采摘适制品种鲜叶",
+      "蒸青、干燥做成碾茶，冷库存放",
+      "碾磨成抹茶粉，按色泽、细度、农残和用途分级",
+      "按茶饮、烘焙、工业客户做悬浮、色泽和配方试样",
+      "头部茶企直供连锁和出口，经销商覆盖区域餐饮",
+      "新茶饮、咖啡、烘焙、食品工厂，以及出口市场"
+    ]
+  },
+  "ingredients": [
+    {
+      "id": "creamer",
+      "name": "植脂末",
+      "aka": "粉末油脂、奶精",
+      "oneLiner": "国内生产为主的标准化粉体。量大，但头部茶饮在“去植脂末”，通用货价格竞争明显，冷溶、耐酸、发泡等专用粉才是销售要讲的差异。",
+      "origin": "主要原料是食用植物油、糖浆和乳粉。佳禾 2026 年半年报把棕榈油列为油脂原料，并称上半年棕榈油价格先跌后稳。",
+      "customers": "现制茶饮、咖啡、烘焙、固体饮料、餐饮连锁；平价和下沉门店仍有刚性需求。",
+      "salesNote": "佳禾采取直销为主、经销为辅。连锁客户要定制和稳定供货，经销商负责把货铺到中小品牌。",
+      "marginNote": "佳禾 2025 年粉末油脂毛利率 13.01%，同比减少 7.50 个百分点。直接材料占该产品成本 83.15%。",
+      "correction": "讨论稿说“偏标准化、价格竞争明显”，与佳禾年报一致。需要补充的是：2025–2026 年需求结构在变，通用型下滑，功能性粉在补缺口。"
+    },
+    {
+      "id": "cocoa",
+      "name": "可可粉",
+      "aka": "天然粉、碱化粉",
+      "oneLiner": "中国几乎不产可可豆，供给靠进口。价格跟着国际可可豆和加工利润走，销售要同时讲牌号、碱化程度和供货稳定性。",
+      "origin": "可可豆主产西非。华经称 2025 年中国可可粉进口来源按金额计，马来西亚、新加坡、印尼合计 86.9%。进口的很多是东南亚加工后的粉，不一定是中国工厂直接磨西非豆。",
+      "customers": "巧克力、烘焙、乳品、冰淇淋、固体饮料，以及现制茶饮和咖啡。",
+      "salesNote": "百乐嘉利宝、ofi、嘉吉在华以工业客户和专业用户为主。大客户直销，中小烘焙和工厂常经经销商。",
+      "marginNote": "跨国集团不披露中国可可粉毛利率。百乐嘉利宝称成本加成模式下，原料价格仍可能无法及时转嫁。",
+      "correction": "讨论稿说“原料依赖进口、价格受国际行情影响”成立。需要补充：中国可可粉进口大于国内产量，销售还要处理牌号替代和客户配方锁定。"
+    },
+    {
+      "id": "matcha",
+      "name": "抹茶粉",
+      "aka": "碾茶磨粉",
+      "oneLiner": "国内有产区，浙江产量最大，贵州铜仁出口和链主企业更集中。等级、色泽、农残和批次稳定决定能不能进连锁和出口。",
+      "origin": "人民日报引《2026中国抹茶产业发展报告》：2025 年中国抹茶产量突破 1.2 万吨。浙江 8851 吨，主产杭州、绍兴、金华、宁波。贵州铜仁是另一核心产区。",
+      "customers": "新茶饮、咖啡连锁、烘焙、食品工业，以及出口到日本、欧美和东南亚。",
+      "salesNote": "贵茶公开口径以 B 端原料供应为主。招聘显示区域销售同时维护经销商和龙头餐饮客户，并提供应用服务。",
+      "marginNote": "未找到可核对的行业平均毛利率。人民日报称浙江高端系列抹茶最高约 58 万元/吨，这是个案报价，不是行业均价。",
+      "correction": "讨论稿说“国内有产区、更看品质和稳定性”成立。需要补充：产量大不等于议价强，工业级和茶饮级价差大，出口认证会改变销售门槛。"
+    }
+  ],
+  "compareRows": [
+    { "dim": "原料产地", "creamer": "植物油、糖浆、乳粉，国内可采购", "cocoa": "可可豆依赖进口，粉也大量从东南亚进口", "matcha": "浙江、贵州等国内茶园，遮阴栽培" },
+    { "dim": "加工关键", "creamer": "乳化、喷雾干燥、溶解和耐酸性能", "cocoa": "研磨、压榨、碱化、含脂量和颜色", "matcha": "遮阴、蒸青、碾磨细度、色泽和农残" },
+    { "dim": "定制与应用", "creamer": "冷溶、耐酸、发泡、零糖，要能在门店复做", "cocoa": "天然/碱化、含脂量、颜色和饮品分散性", "matcha": "茶饮级看悬浮和颜色，工业级看成本和批次" },
+    { "dim": "直销与经销", "creamer": "佳禾直销为主、经销为辅；天骄直销生产商和贸易商", "cocoa": "跨国商直销大客户，中小客户走经销", "matcha": "链主直供头部茶饮，区域靠经销商" },
+    { "dim": "价格驱动", "creamer": "棕榈油、糖、乳粉，以及客户招标", "cocoa": "国际可可豆价格和综合可可比率", "matcha": "等级、品种、认证和季节鲜叶" },
+    { "dim": "公开毛利率", "creamer": "佳禾 2025 年粉末油脂 13.01%", "cocoa": "中国业务毛利率未公开", "matcha": "行业毛利率未公开" }
+  ],
+  "stages": [
+    {
+      "id": "raw",
+      "level": "上游",
+      "name": "原料产地",
+      "summary": "三种粉的原料逻辑不同：植脂末买油脂和糖，可可粉买进口豆或进口粉，抹茶买遮阴茶园的鲜叶。",
+      "items": [
+        { "name": "植脂末原料", "detail": "佳禾半年报称油脂、乳制品是基础原材料，并已把部分原料锁价接近 2027 年初。2025 年粉末油脂成本中直接材料占 83.15%。", "precision": "官方/年报", "sources": ["jiahe25", "jiaheIr"] },
+        { "name": "可可原料", "detail": "智研称 2025 年中国可可豆进口 0.90 万吨。食品土畜商会统计 2025 年 1–11 月可可及其制品进口 16.2 亿美元，进口量同比下降 8.7%，进口额同比增长 41.1%，说明量减价增。", "precision": "官方/年报", "sources": ["cccfna"] },
+        { "name": "抹茶原料", "detail": "碾茶来自覆盖遮阴的茶园。武义报道称乡雨联结农户茶园 5000 多亩。铜仁报道称江口茶园 16 万余亩，其中 3.2 万亩抹茶专用。", "precision": "行业或媒体", "sources": ["xiangyuParis", "ctmaMatcha"] }
+      ],
+      "companyLinks": [
+        { "name": "佳禾食品", "slug": "jiahe" },
+        { "name": "天骄生物", "slug": "tianjiao" },
+        { "name": "贵州贵茶", "slug": "guicha" },
+        { "name": "浙江乡雨茶业", "slug": "xiangyu" }
+      ]
+    },
+    {
+      "id": "process",
+      "level": "中游",
+      "name": "加工制造",
+      "summary": "植脂末工厂集中在长三角和华南；可可粉国内产量低于进口；抹茶加工在浙江铺开，贵州有大型单体工厂。",
+      "items": [
+        { "name": "植脂末产能", "detail": "佳禾称自己是国内生产规模较大的粉末油脂生产商之一，2025 年粉末油脂产量 93,830 吨。天骄公开转让说明书列举的同业包括佳禾、文辉、雀巢、超科等。文辉企业介绍称汕头、上海基地年产能力合计约 18 万吨，该数字来自企业宣传，未经年报核对。", "precision": "官方/年报", "sources": ["jiahe25", "tianjiaoPros", "wenhuiAbout"] },
+        { "name": "可可粉加工", "detail": "华经称 2025 年中国可可粉产量 1.25 万吨、进口 6.57 万吨。百乐嘉利宝在苏州设厂。ofi 中国主体公开进口可可膏、可可脂和可可粉。", "precision": "行业或媒体", "sources": ["huaonCocoa", "bcContact", "ofiCocoa"] },
+        { "name": "抹茶加工", "detail": "贵茶称江口基地年产能超过 4000 吨。乡雨介绍碾茶年产能约 300 吨、抹茶年产能约 600 吨。浙江 2025 年产量 8851 吨。", "precision": "行业或媒体", "sources": ["guichaNews", "xiangyu", "peopleMatcha"] }
+      ],
+      "companyLinks": [
+        { "name": "佳禾食品", "slug": "jiahe" },
+        { "name": "天骄生物", "slug": "tianjiao" },
+        { "name": "百乐嘉利宝中国", "slug": "barry" },
+        { "name": "贵州贵茶", "slug": "guicha" },
+        { "name": "浙江乡雨茶业", "slug": "xiangyu" },
+        { "name": "文辉食品" }
+      ]
+    },
+    {
+      "id": "formula",
+      "level": "中游",
+      "name": "配方定制与应用支持",
+      "summary": "这行销售很少只报价。客户要的是能在门店或工厂复现的配方，应用人员负责打样、调试和售后。",
+      "items": [
+        { "name": "植脂末定制", "detail": "佳禾年报称与头部茶饮定制开发，并推广冷溶、耐酸、零糖、发泡粉末油脂。天骄说明书称“配方及工艺支持+定制化生产”，售前调研、打样、小样中样后再量产。", "precision": "官方/年报", "sources": ["jiahe25", "tianjiaoPros"] },
+        { "name": "可可与茶饮应用", "detail": "ofi 官网列出上海客户解决方案中心，提供共创、感官和应用开发。嘉吉称在上海和北京有创新中心与感官实验室。这些是集团能力，不等于每位销售都编制在应用部门。", "precision": "官方/年报", "sources": ["ofiCsc", "cargillCdia"] },
+        { "name": "抹茶应用", "detail": "贵茶招聘要求销售为经销商及大客户提供销售支持和应用服务。乡雨把客户分成食品工业、茶饮品牌和高端买手，分别看认证、色泽悬浮、香气细度。", "precision": "公开招聘/职场参考", "sources": ["guichaJobNc", "xiangyuParis"] }
+      ],
+      "companyLinks": [
+        { "name": "佳禾食品", "slug": "jiahe" },
+        { "name": "天骄生物", "slug": "tianjiao" },
+        { "name": "ofi 中国", "slug": "ofi" },
+        { "name": "贵州贵茶", "slug": "guicha" }
+      ]
+    },
+    {
+      "id": "channel",
+      "level": "下游",
+      "name": "直销与经销",
+      "summary": "大客户通常厂家直销，中小茶饮、烘焙店和区域市场靠经销商。销售岗位也按这两条线拆开。",
+      "items": [
+        { "name": "佳禾直销与经销", "detail": "2025 年直销主营收入 15.99 亿元，毛利率 13.19%；经销 3.66 亿元，毛利率 14.06%。2026 年上半年经营数据另按生产企业、连锁、经销披露。", "precision": "官方/年报", "sources": ["jiahe25", "jiahe26h1data"] },
+        { "name": "天骄直销口径", "detail": "说明书称采用直销，客户分为生产商和贸易商，两类都是买断式销售。贸易商再用自己的渠道卖给终端客户。", "precision": "官方/年报", "sources": ["tianjiaoPros"] },
+        { "name": "抹茶渠道", "detail": "贵茶招聘把餐饮渠道的经销客户和龙头餐饮客户写在同一岗位职责里。C 端网点和零售是另一条线，不是本图谱的重点。", "precision": "公开招聘/职场参考", "sources": ["guichaJobNc", "guichaDaily"] }
+      ],
+      "companyLinks": [
+        { "name": "佳禾食品", "slug": "jiahe" },
+        { "name": "天骄生物", "slug": "tianjiao" },
+        { "name": "贵州贵茶", "slug": "guicha" },
+        { "name": "百乐嘉利宝中国", "slug": "barry" }
+      ]
+    },
+    {
+      "id": "customer",
+      "level": "下游",
+      "name": "下游客户",
+      "summary": "共同客户是现制茶饮和咖啡、烘焙、乳品与饮料工厂。不同粉的用量场景不一样。",
+      "items": [
+        { "name": "茶饮和咖啡", "detail": "佳禾称稳定合作饮品品牌近两百个，并为千余家客户供货。2026 年上半年连锁渠道收入同比下降 6.69%，公司解释为连锁客户菜单升级。", "precision": "官方/年报", "sources": ["jiahe25", "jiahe26h1data", "jiaheIr"] },
+        { "name": "工厂客户", "detail": "天骄前五大客户里既有境外乳品和贸易公司，也有桂林西麦等食品企业。可可粉下游包括巧克力、烘焙、乳品和固体饮料。", "precision": "官方/年报", "sources": ["tianjiaoPros", "huaonCocoa"] },
+        { "name": "抹茶客户", "detail": "人民日报称铜仁抹茶主要用于国际食品工业和高端茶饮，与国内外 300 多家新茶饮企业合作。该数字来自企业或地方口径，未见客户名单。", "precision": "行业或媒体", "sources": ["peopleMatcha"] }
+      ],
+      "companyLinks": [
+        { "name": "佳禾食品", "slug": "jiahe" },
+        { "name": "天骄生物", "slug": "tianjiao" },
+        { "name": "贵州贵茶", "slug": "guicha" },
+        { "name": "浙江乡雨茶业", "slug": "xiangyu" }
+      ]
+    }
+  ],
+  "industryScale": [
+    { "metric": "中国植脂末市场规模", "value": "80–100", "unit": "亿元", "period": "2025 年预计", "detail": "佳禾 2025 年报转引华经产业研究院。另一口径：智研称 2024 年需求 70.53 万吨、规模 74.06 亿元。两套数字不要加总。", "precision": "行业或媒体", "sources": ["jiahe25", "chyxxCreamer"] },
+    { "metric": "佳禾粉末油脂收入", "value": 10.58, "unit": "亿元", "period": "2025", "yoy": "-8.73%", "detail": "销量 94,027 吨，同比 -11.56%。2026 年上半年收入 5.03 亿元，同比 -8.60%。", "precision": "官方/年报", "sources": ["jiahe25", "jiahe26h1"] },
+    { "metric": "中国可可粉市场规模", "value": 29.4, "unit": "亿元", "period": "2025", "detail": "华经、智研同一口径。进口 6.57 万吨，国内产量约 1.25 万吨。2026 年规模预测回落到约 21.4 亿元，与 2025 年高价有关。", "precision": "行业或媒体", "sources": ["huaonCocoa", "chyxxCocoa"] },
+    { "metric": "ICCO 可可豆年均价", "value": 7788, "unit": "美元/吨", "period": "2025", "detail": "世界银行粉单按 ICCO 日价整理。2026 年 1–11 月均价约 4760 美元/吨。11 月约 5335 美元/吨。", "precision": "官方/年报", "sources": ["wbCocoa"] },
+    { "metric": "中国抹茶产量", "value": "突破 1.2 万", "unit": "吨", "period": "2025", "detail": "人民日报引《2026中国抹茶产业发展报告》，称约占全球近 70%。浙江 8851 吨、产值 11.01 亿元。", "precision": "行业或媒体", "sources": ["peopleMatcha", "ctmaMatcha"] },
+    { "metric": "贵茶抹茶销量", "value": 2500, "unit": "吨", "period": "2025", "detail": "出口 1300 吨。综合产值 7.5 亿元。这些是企业接受采访的口径，不是审计收入。", "precision": "行业或媒体", "sources": ["guichaNews", "guichaDaily"] }
+  ],
+  "clusters": [
+    { "id": "wujiang", "name": "江苏苏州吴江", "lat": 30.9, "lng": 120.6, "specialty": "佳禾总部和粉末油脂基地所在地。年报称生产基地位于长三角。", "facts": ["佳禾 2025 年员工 912 人", "国内销售以华东、华南为核心"], "precision": "官方/年报", "sources": ["jiahe25"] },
+    { "id": "nantong", "name": "江苏南通", "lat": 32.0, "lng": 120.9, "specialty": "佳禾子公司南通佳之味生产植脂末等产品。", "facts": ["2024 年报披露南通佳之味为全资子公司"], "precision": "官方/年报", "sources": ["jiahe25"] },
+    { "id": "heze", "name": "山东菏泽", "lat": 35.2, "lng": 115.5, "specialty": "天骄生物总部和粉末油脂生产基地。", "facts": ["2026-01-21 新三板挂牌 875025", "说明书披露植脂末年产能 5 万吨"], "precision": "官方/年报", "sources": ["tianjiaoPros", "tianjiaoNeeq"] },
+    { "id": "shantou", "name": "广东汕头 / 上海嘉定", "lat": 23.4, "lng": 116.7, "specialty": "文辉食品公开的两个植脂末基地。", "facts": ["企业介绍称汕头年产 10 万吨、上海年产 8 万吨", "未上市，财务未公开"], "precision": "行业或媒体", "sources": ["wenhuiAbout"] },
+    { "id": "suzhou", "name": "江苏苏州工业园区", "lat": 31.3, "lng": 120.7, "specialty": "百乐嘉利宝中国工厂、创新中心和巧克力学院。", "facts": ["官网列出苏州工厂和上海办公室", "中国区收入未单独披露"], "precision": "官方/年报", "sources": ["bcContact"] },
+    { "id": "shanghai", "name": "上海", "lat": 31.2, "lng": 121.5, "specialty": "ofi 中国销售主体和客户解决方案中心；多家配料商把大客户和应用团队放在上海。", "facts": ["ofi 官网列上海为客户解决方案中心之一"], "precision": "官方/年报", "sources": ["ofiCsc"] },
+    { "id": "tongren", "name": "贵州铜仁江口", "lat": 27.7, "lng": 108.8, "specialty": "贵茶抹茶精制基地，地方报道称全国抹茶出口领先。", "facts": ["2025 年销量 2500 吨、出口 1300 吨", "产能口径超过 4000 吨"], "precision": "行业或媒体", "sources": ["guichaNews"] },
+    { "id": "zhejiang", "name": "浙江杭州 / 金华武义", "lat": 29.0, "lng": 119.8, "specialty": "浙江是产量最大的抹茶产区。武义有乡雨、华仕达等加工企业。", "facts": ["2025 年浙江抹茶产量 8851 吨", "武义报道称全县抹茶（碾茶）产量超 800 吨"], "precision": "行业或媒体", "sources": ["peopleMatcha", "xiangyu"] }
+  ],
+  "margins": {
+    "jiahe2025": [
+      { "product": "粉末油脂", "grossMargin": 13.01, "revenueYi": 10.58 },
+      { "product": "咖啡", "grossMargin": 13.63, "revenueYi": 3.61 },
+      { "product": "植物基", "grossMargin": 13.86, "revenueYi": 1.30 },
+      { "product": "糖浆", "grossMargin": 14.67, "revenueYi": 2.15 }
+    ],
+    "notes": [
+      { "point": "佳禾 2025 年直销毛利率 13.19%，经销 14.06%。经销毛利率略高，不能直接理解成经销更好做，两边产品结构和费用不同。", "precision": "官方/年报" },
+      { "point": "天骄生物说明书披露综合毛利率 2023 年 21.56%、2024 年 24.36%、2025 年上半年 22.07%，高于佳禾粉末油脂，但产品结构和客户结构不同。", "precision": "官方/年报" },
+      { "point": "可可粉和抹茶粉没有找到可与上市公司年报对等的行业毛利率。", "precision": "未公开" }
+    ]
+  },
+  "dealFlow": [
+    { "step": "找客户与摸需求", "detail": "区域销售拜访连锁总部、工厂或经销商，问清楚应用场景、现用牌号、价格带和认证要求。" },
+    { "step": "寄样与应用测试", "detail": "销售协同应用或研发打样。茶饮客户会看溶解、耐酸、颜色和出品稳定性；工厂客户还要看检测报告。" },
+    { "step": "报价、账期与合同", "detail": "大客户常走招标或年度协议。价格会跟着原料、汇率和竞品走。经销商还要谈区域、返利和窜货。" },
+    { "step": "首单交付", "detail": "跟生产、仓储、物流确认批次和交期。出了质量或交期问题，销售要拉上应用和品控。" },
+    { "step": "复购与扩品", "detail": "这行的收入主要来自返单。客户上新时，销售再推冷溶粉、碱化可可粉或更高规格抹茶。" }
+  ],
+  "salesRoles": [
+    {
+      "role": "大客户 KA",
+      "stage": "customer",
+      "date": "2026-11",
+      "postings": [
+        { "title": "Key Account Manager", "company": "嘉吉（上海）", "pay": "官网未标薪资", "source": "cargillKam" },
+        { "title": "销售客户经理", "company": "嘉吉投资（中国），广州", "pay": "20,000–40,000 元/月", "source": "cargillGz" }
+      ],
+      "payNote": "嘉吉广州这条岗位写的是变性淀粉、磷脂、果胶、调味剂，不是可可粉专项，只作食品配料大客户薪资参照。",
+      "assessment": {
+        "repeat": "高：连锁和工厂一旦锁定配方，会按月返单",
+        "profit": "看客户：头部茶饮压价明显，专用配方较好",
+        "support": "高：通常有应用、品控和供应链一起跟",
+        "transferable": "高：招标、年框和跨部门推进能带到其他配料",
+        "verdict": "判断：适合想做长期客户经营的人。收入上限高于区域铺货，但客户集中，丢一个大客户影响大。"
+      }
+    },
+    {
+      "role": "区域销售",
+      "stage": "channel",
+      "date": "2026-08 至 2026-12",
+      "postings": [
+        { "title": "冲调饮品销售经理", "company": "佳禾食品，苏州", "pay": "6,000–12,000 元/月，含提成", "source": "jiaheJobCatering" },
+        { "title": "抹茶原料销售经理", "company": "贵茶，南昌", "pay": "7,000–9,000 元/月", "source": "guichaJobNc" },
+        { "title": "抹茶销售经理", "company": "贵茶，北京", "pay": "10,000–15,000 元/月", "source": "guichaJobBj" },
+        { "title": "销售主管", "company": "天骄生物，菏泽", "pay": "底薪 3000 元 + 提成，综合 1–1.8 万/月", "source": "tianjiaoJob" }
+      ],
+      "assessment": {
+        "repeat": "中高：区域客户会返单，但中小客户更容易换供应商",
+        "profit": "植脂末通用货偏低；抹茶看等级",
+        "support": "中：岗位描述要求自己能讲应用，复杂问题回公司",
+        "transferable": "中高：渠道拜访和经销商管理可迁移",
+        "verdict": "判断：入行最常见的岗位。底薪不高，收入看提成和客户质量，出差是常态。"
+      }
+    },
+    {
+      "role": "渠道 / 经销商管理",
+      "stage": "channel",
+      "date": "2026-08",
+      "postings": [
+        { "title": "冲调饮品销售经理（含经销商开发与管理）", "company": "佳禾食品，苏州", "pay": "6,000–12,000 元/月", "source": "jiaheJobCatering" }
+      ],
+      "assessment": {
+        "repeat": "中：经销商会持续进货，但要防窜货和库存积压",
+        "profit": "经销价格通常低于直销大客户的综合服务，厂家费用要盯返利",
+        "support": "中：需要市场和销售内勤配合政策",
+        "transferable": "高：快消经销商管理经验通用",
+        "verdict": "判断：适合能管网络、对账和价格体系的人。不是只靠个人陌拜。"
+      }
+    },
+    {
+      "role": "外贸",
+      "stage": "channel",
+      "date": "2026-12",
+      "postings": [
+        { "title": "海外销售经理", "company": "佳禾食品，苏州", "pay": "13,000–20,000 元/月", "source": "jiaheJobOverseas" }
+      ],
+      "assessment": {
+        "repeat": "高：出口订单和海外茶饮客户可以做成年度供应",
+        "profit": "佳禾 2025 年境外主营毛利率 11.15%，低于国内多数大区",
+        "support": "中：要协同单证、认证和海外法规",
+        "transferable": "高：英语、认证和跨境交付可迁移",
+        "verdict": "判断：茶饮出海和抹茶出口都在增加外贸岗位。佳禾境外毛利率不高，销售要同时懂价格和交付。"
+      }
+    },
+    {
+      "role": "应用技术支持",
+      "stage": "formula",
+      "date": "2026-12",
+      "postings": [
+        { "title": "应用调试（咖啡/奶茶）", "company": "佳禾食品，苏州", "pay": "6,000–8,000 元/月", "source": "jiaheJobApp" },
+        { "title": "Beverage Application Specialist", "company": "凯爱瑞，上海", "pay": "10,000–15,000 元/月", "source": "kerryApp" },
+        { "title": "食品应用工程师（茶饮）", "company": "伊利，上海", "pay": "12,000–20,000 元/月", "source": "yiliApp" }
+      ],
+      "payNote": "凯爱瑞、伊利不是本图谱建档公司，只用来对照茶饮应用岗的公开薪资。",
+      "assessment": {
+        "repeat": "高：应用支持决定样品能不能变成返单",
+        "profit": "不直接贡献销售额，但能守住专用配方的溢价",
+        "support": "本身就是支持岗位，要跟销售和研发两头对接",
+        "transferable": "高：配方、打样和客户现场经验稀缺",
+        "verdict": "判断：销售做成单往往靠这个岗位。佳禾该岗挂牌薪资低于一线城市应用岗，投递前要核对原帖。"
+      }
+    }
+  ],
+  "salesCriteria": [
+    "客户会不会持续返单",
+    "这条产品线赚不赚钱、还在不在增长",
+    "有没有应用、品控和交付团队托底",
+    "做几年能留下配方理解、客户关系和渠道方法"
+  ],
+  "travel": [
+    "佳禾餐饮渠道销售岗位写明区域驻地，并要适应区域出差。",
+    "天骄销售主管岗位要求能独立做渠道拓展，工作地点在菏泽。",
+    "贵茶区域销售要跑餐饮、烘焙和工业客户，并给经销商做应用支持。",
+    "嘉吉广州销售客户经理写明要适应频繁出差，覆盖华南。",
+    "公开招聘能确认出差要求，不能确认每月出差天数。具体强度未公开。"
+  ],
+  "risks": [
+    { "risk": "茶饮去植脂末与菜单升级", "detail": "佳禾 2025 年报和 2026 年半年报都写头部茶饮推进鲜奶化和健康化，传统通用植脂末承压。下沉和平价门店仍有需求。", "precision": "官方/年报", "sources": ["jiahe25", "jiahe26h1"] },
+    { "risk": "原料价格", "detail": "植脂末成本里直接材料占比超过八成。可可豆 2024–2025 年大涨后 2026 年回落，销售报价和客户配方会跟着改。", "precision": "官方/年报", "sources": ["jiahe25", "wbCocoa"] },
+    { "risk": "进口与汇率", "detail": "可可粉供给依赖进口。2025 年 1–11 月可可及其制品进口量下降、进口额上升。", "precision": "官方/年报", "sources": ["cccfna"] },
+    { "risk": "客户集中与招标", "detail": "佳禾 2025 年前五名客户占销售总额 22.03%。天骄 2024 年前五名客户占 15.31%。大客户流失会直接打到销量。", "precision": "官方/年报", "sources": ["jiahe25", "tianjiaoPros"] },
+    { "risk": "抹茶品质与扩产", "detail": "产量上升后，工业级抹茶更容易陷入价格竞争。出口和连锁客户看农残、认证和批次稳定。扩产节奏快于订单时，销售会面对库存压力。行业库存数据未公开。", "precision": "行业或媒体", "sources": ["peopleMatcha", "xiangyuParis"] }
+  ],
+  "gaps": [
+    "文辉食品无上市年报，产能来自企业介绍，销售组织和利润未公开",
+    "百乐嘉利宝、ofi、嘉吉都不披露中国区或可可粉单项收入和毛利率",
+    "贵州贵茶、浙江乡雨没有公开审计财报，产值和销量来自采访",
+    "可可粉、抹茶粉的行业平均成交价和销售提成比例未找到可靠公开数据",
+    "嘉吉公开薪资岗位多数不是可可粉专项，不能直接当成可可销售工资",
+    "讨论稿中的候选公司已核对：佳禾、百乐嘉利宝、ofi、贵茶可建档；文辉资料不足，改用有公开转让说明书的天骄生物；嘉吉放在产业链页，不单开公司页"
+  ],
+  "atlasCompanies": [
+    { "slug": "jiahe", "name": "佳禾食品", "role": "上市粉末油脂龙头，直销为主" },
+    { "slug": "tianjiao", "name": "天骄生物", "role": "新三板粉末油脂企业，直销生产商和贸易商" },
+    { "slug": "barry", "name": "百乐嘉利宝中国", "role": "苏州工厂，可可与巧克力工业客户" },
+    { "slug": "ofi", "name": "ofi 中国可可", "role": "上海销售与应用支持，进口可可原料" },
+    { "slug": "guicha", "name": "贵州贵茶", "role": "铜仁抹茶链主，B 端原料为主" },
+    { "slug": "xiangyu", "name": "浙江乡雨茶业", "role": "武义抹茶加工，对接茶饮和出口" }
+  ]
+}
