@@ -1,0 +1,143 @@
+{
+  "id": "longqi",
+  "name_zh": "许昌龙祁 / UNice",
+  "name_en": "Longqi / UNice",
+  "nav_label": "龙祁 UNice",
+  "nav_sub": "跨境品牌",
+  "sort": 13,
+  "atlas_group": "wig",
+  "country_hq": "河南许昌",
+  "industry": "真人发假发跨境电商",
+  "ownership": "未上市；许昌龙祁电子商务有限公司",
+  "listed": false,
+  "one_liner": "UNice 的运营主体是许昌龙祁电子商务有限公司。官网列出 UNice 等品牌子公司。销售额和人数来自招聘介绍与媒体，不是审计报告。",
+  "careers_url": "https://www.lqhair.net/en",
+  "careers_label": "龙祁官网",
+  "chain": {
+    "industry_id": "wig",
+    "position": "下游跨境电商品牌：独立站、亚马逊等平台，并有海外仓和线下店",
+    "stages": ["crossborder", "processing"],
+    "cluster": "河南许昌",
+    "legal_entity": "许昌龙祁电子商务有限公司",
+    "legal_note": "龙祁官网写明独立站包括 UNice hair company 等子公司。英国商标 UNice.com 的登记申请人是 Xuchang Unice Hair Products Co., Ltd（许昌优妮丝发制品有限公司）。招聘介绍称优妮丝由龙祁全资控股。品牌经营主体与商标申请人不是同一家公司名称。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索独立站、亚马逊、UNice",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "lq-root",
+    "name": "许昌龙祁电子商务有限公司",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "public",
+    "plain": "2011 年成立，创始人相关报道指向化云龙。官网称从事假发等产品的市场研究与销售，并设有美国子公司、海外仓和线下店。",
+    "source": [{ "title": "许昌龙祁电子商务有限公司官网", "url": "https://www.lqhair.net/en" }],
+    "children": [
+      {
+        "id": "lq-brands",
+        "name": "品牌子公司",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "官网列出的独立站公司。各子公司收入未公开。",
+        "source": [{ "title": "许昌龙祁电子商务有限公司官网", "url": "https://www.lqhair.net/en" }],
+        "children": [
+          { "id": "lq-unice", "name": "UNice hair company", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "官网列为龙祁旗下独立站公司。媒体称 UNice 年销售额突破 12 亿元，该数字是媒体口径。", "source": [{ "title": "许昌龙祁电子商务有限公司官网", "url": "https://www.lqhair.net/en" }, { "title": "雨果跨境：UNice 年销 12 亿", "url": "https://www.cifnews.com/article/188337" }] },
+          { "id": "lq-nadula", "name": "Nadula hair company", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "官网列名。经营数字未公开。", "source": [{ "title": "许昌龙祁电子商务有限公司官网", "url": "https://www.lqhair.net/en" }] },
+          { "id": "lq-other-brands", "name": "Beautyforever、Julia、Hurela、Jurllyshe、Sunber、Klaiyi", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "官网一并列出的品牌公司。各自收入和人数未公开。", "source": [{ "title": "许昌龙祁电子商务有限公司官网", "url": "https://www.lqhair.net/en" }] },
+          { "id": "lq-unice-tm", "name": "许昌优妮丝发制品有限公司", "type": "company", "level": 2, "category": "business", "conf": "public", "plain": "英国商标 UNice.com 登记申请人为该公司。智联招聘介绍称其为龙祁全资控股，并自主运营 UNICE 品牌。", "source": [{ "title": "Trademarkia：UNice.com", "url": "https://www.trademarkia.com/unice-com-UK00915716971" }, { "title": "智联招聘：许昌优妮丝发制品有限公司", "url": "https://www.zhaopin.com/companydetail/9141KV6P5HFCA2LM0F.htm" }] }
+        ]
+      },
+      {
+        "id": "lq-sites",
+        "name": "国内与海外据点",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "public",
+        "plain": "招聘介绍称总部许昌，郑州、深圳、美国、法国有分公司，美国有海外仓，国内外约 20 家线下店。许昌设有假发研发生产基地。",
+        "source": [{ "title": "猎聘：龙祁独立站运营", "url": "https://zhaodagong.com/job/10600361" }],
+        "children": [
+          { "id": "lq-xc", "name": "许昌总部与生产基地", "type": "internal", "level": 2, "category": "china", "conf": "public", "plain": "办公地址在许昌魏都区壹品蓝湾。生产基地的产线编制未公开。", "source": [{ "title": "猎聘：龙祁独立站运营", "url": "https://zhaodagong.com/job/10600361" }] },
+          { "id": "lq-zz", "name": "郑州分公司", "type": "company", "level": 2, "category": "china", "conf": "public", "plain": "招聘岗位可由郑州分公司发布。", "source": [{ "title": "智联招聘：独立站运营管培生", "url": "https://www.zhaopin.com/jobdetail/CC518218680J40340202910.htm" }] },
+          { "id": "lq-us", "name": "美国子公司、海外仓与线下店", "type": "company", "level": 2, "category": "region", "conf": "public", "plain": "招聘介绍提及，子公司法定名称未在官网英文页展开。", "source": [{ "title": "猎聘：龙祁独立站运营", "url": "https://zhaodagong.com/job/10600361" }] }
+        ]
+      },
+      {
+        "id": "lq-sales",
+        "name": "销售与运营",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "渠道包括自建独立站、亚马逊、速卖通、天猫。招聘页出现“自营站”“营销部”。完整部门树未公开，下面按招聘岗位归纳。",
+        "roles": ["独立站运营", "亚马逊运营", "SEM", "TikTok 运营"],
+        "source": [{ "title": "猎聘：龙祁独立站运营", "url": "https://zhaodagong.com/job/10600361" }],
+        "children": [
+          { "id": "lq-dtc", "name": "自营站 / 独立站", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "独立站运营负责站点数据、转化和页面优化。招聘页写所属部门为自营站。员工职级介绍为 P2 到 P6，分业务和管理两条路径。根据招聘页整理。", "roles": ["独立站运营", "独立站管培生", "运营副总（独立站）"], "source": [{ "title": "猎聘：龙祁独立站运营", "url": "https://zhaodagong.com/job/10600361" }] },
+          { "id": "lq-amz", "name": "亚马逊运营", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "负责账号、Listing、广告、库存和客服。根据招聘页整理。", "roles": ["亚马逊运营", "资深亚马逊运营"], "source": [{ "title": "智联招聘转载：亚马逊运营", "url": "https://zhaodagong.com/job/15969558" }] },
+          { "id": "lq-mkt", "name": "营销部", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "猎聘 SEM 岗位写所属部门为营销部，负责 Google/Bing 搜索营销。", "roles": ["SEM"], "source": [{ "title": "猎聘：许昌 SEM", "url": "https://m.liepin.com/job/1972242753.shtml" }] },
+          { "id": "lq-work", "name": "工作时间", "type": "internal", "level": 2, "category": "function", "conf": "public", "plain": "招聘页写郑州、许昌每周工作 5.5 天，周六下午和周日休息。这是招聘说明，不是考勤统计。", "source": [{ "title": "猎聘：龙祁独立站运营", "url": "https://zhaodagong.com/job/10600361" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "非上市公司，没有找到审计报告。媒体给出的销售额不能当作经审计收入。",
+    "public_figures": [
+      { "metric": "UNice 年销售额", "value": "突破 12 亿元人民币", "period": "媒体报道，2024 或其后", "accuracy": "公开披露/媒体估算", "note": "雨果跨境、白鲸跨境等转述，统计主体是品牌还是集团未在报道中拆开" },
+      { "metric": "公司销售额", "value": "一年 10 亿+ 人民币", "period": "2026 年 4 月校园宣讲", "accuracy": "公开披露/媒体估算", "note": "河南科技大学就业网宣讲介绍" },
+      { "metric": "招聘介绍销售额", "value": "上年度十几亿", "period": "较早的智联招聘介绍", "accuracy": "公开披露/媒体估算", "note": "与“1000+ 员工”的较新招聘介绍并存，年份未标明" }
+    ],
+    "source": [
+      { "title": "雨果跨境：排名超过安克、年销 12 亿", "url": "https://www.cifnews.com/article/188337" },
+      { "title": "河南科技大学就业网：龙祁宣讲会", "url": "https://haust.goworkla.cn/module/campustalkdetail/id-69d5c4717904d27484a7f3bf/nid-1277" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": "全球 1000+ 人", "accuracy": "公开披露/媒体估算", "note": "2026 年招聘介绍和校园宣讲口径。较早招聘介绍写六百多人，口径已变化。" },
+    "china": { "value": "未公开", "accuracy": "未公开", "note": "海内外拆分未公开。" }
+  },
+  "compensation": {
+    "company_level": { "accuracy": "未公开" },
+    "departments": "未公开",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年公开招聘",
+      "bands": [
+        { "role": "独立站运营", "cities": "许昌", "range": "6–12K/月", "note": "猎聘，1–3 年经验" },
+        { "role": "独立站管培生", "cities": "许昌", "range": "5–10K/月", "note": "猎聘" },
+        { "role": "亚马逊运营", "cities": "许昌", "range": "7–14K/月", "note": "智联招聘转载" },
+        { "role": "资深亚马逊运营", "cities": "许昌", "range": "7–12K/月", "note": "招聘转载，更新时间页面显示 03-26" },
+        { "role": "SEM", "cities": "许昌", "range": "4–9K/月", "note": "猎聘" }
+      ],
+      "note": "挂牌区间来自招聘页，提成和绩效规则未逐条公开。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "招聘页写每周 5.5 天，但这不是员工评价。没有找到足够的公开工时反馈。" },
+    "departments": [
+      { "unit": "独立站与亚马逊运营", "rating": "反馈不足", "rationale": "亚马逊招聘描述提到旺季快节奏，属于岗位说明，不是员工反馈。" }
+    ],
+    "caveat": "缺少可靠员工反馈，标为反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["许昌", "郑州", "深圳"],
+    "summary": "深圳分公司来自招聘介绍。",
+    "source": [{ "title": "许昌龙祁电子商务有限公司官网", "url": "https://www.lqhair.net/en" }]
+  },
+  "footer": {
+    "reading": "品牌与子公司名单以龙祁官网为准。UNice 商标申请人与运营公司名称不同，页面分开写明。销售额、人数来自招聘和媒体，精确度标为公开披露/媒体估算。销售部门按招聘岗位归纳，标注公开资料。",
+    "sources": [
+      { "title": "许昌龙祁电子商务有限公司官网", "url": "https://www.lqhair.net/en" },
+      { "title": "Trademarkia：UNice.com", "url": "https://www.trademarkia.com/unice-com-UK00915716971" }
+    ],
+    "careers": true
+  }
+}

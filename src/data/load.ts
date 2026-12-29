@@ -1,5 +1,6 @@
 import { assertCompany, type Company } from "./schema";
 import site from "./site.json";
+import wig from "./industries/wig.json";
 
 const modules = import.meta.glob<{ default: unknown }>("./companies/*.json", { eager: true });
 
@@ -27,4 +28,20 @@ export function loadCompany(slug: string): Company | undefined {
 
 export function loadSite() {
   return site;
+}
+
+export function companyGroup(company: Company): string {
+  return company.atlas_group || "core";
+}
+
+export function loadCoreCompanies(): Company[] {
+  return loadCompanies().filter((c) => companyGroup(c) === "core");
+}
+
+export function loadGroupCompanies(group: string): Company[] {
+  return loadCompanies().filter((c) => companyGroup(c) === group);
+}
+
+export function loadWigIndustry() {
+  return wig;
 }

@@ -1,4 +1,4 @@
-# 7 家公司组织架构图谱
+# 公司组织架构图谱
 
 这是一个用 [Astro](https://astro.build/) 构建的静态站点，把华为和 6 家外企的组织架构、财务、人数、薪资与工作强度拆成独立数据文件和可复用页面。站点按 GitHub Pages 项目页配置，发布地址为：
 
@@ -10,8 +10,9 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `/C/` | 落地页：7 家公司横向对比 |
-| `/C/compare/` | 7 家公司并排对比表 |
+| `/C/` | 首页：进入原 7 家公司，或进入假发供应链 |
+| `/C/compare/` | 原 7 家公司并排对比表 |
+| `/C/wig/` | 中国假发供应链图谱，可下钻到已建档公司 |
 | `/C/huawei/` | 华为 Huawei |
 | `/C/kuoni-tumlare/` | Kuoni Tumlare |
 | `/C/ricoh/` | Ricoh 理光 |
@@ -48,7 +49,8 @@ npm run preview
 
 1. 在 `src/data/companies/` 下新增一个 JSON 文件，文件名就是路由 slug，例如 `src/data/companies/example-co.json`。
 2. 保证 JSON 里的 `id` 与文件名一致，并填写共享字段：`name_zh`、`name_en`、`nav_label`、`nav_sub`、`sort`、`org_tree`、`financials`、`headcount`、`compensation`、`work_intensity`、`careers_url`。
-3. 字段约定见 `src/data/schema.ts`。构建时会自动生成 `/C/example-co/`，顶部导航和对比表也会读到这家公司。
+3. 字段约定见 `src/data/schema.ts`。构建时会自动生成 `/C/example-co/`，顶部导航也会读到这家公司。原 7 家对比表只读取未设置 `atlas_group` 的公司。
+4. 若这家公司属于某个行业，设置 `"atlas_group": "wig"`，并填写 `chain`（所在环节、产业集群、法律主体）。供应链数据放在 `src/data/industries/`。新增另一个行业时，复制这一模式：一份行业 JSON、若干公司 JSON，以及一个行业页面。
 
 不需要改页面组件。数字请继续带来源和精确度标注（`官方年报`、`官方年报推算`、`公开披露/媒体估算`、`公开招聘/职场参考`、`职场公开反馈`、`未公开`、`反馈不足`）；无法核实的内容标为“未公开”，不要推测。
 
@@ -61,6 +63,15 @@ npm run preview
 - `src/data/companies/karla-otto.json`
 - `src/data/companies/wiley.json`
 - `src/data/companies/dnv.json`
+
+假发行业第一批公司：
+
+- `src/data/companies/rebecca.json`：瑞贝卡，全产业链上市龙头
+- `src/data/companies/seaforest.json`：青岛海森林，制造出口与上市辅导
+- `src/data/companies/longqi.json`：许昌龙祁 / UNice，跨境品牌
+- `src/data/companies/skytree.json`：天空树，国内假发片品牌
+- `src/data/companies/yuantai.json`：邵阳元泰，非洲出口
+- `src/data/industries/wig.json`：供应链图谱数据
 
 外企原始调研口径仍来自 2026-12-24 的结构化数据集；华为数字来自 2025 年年报及原页面已核实口径。
 

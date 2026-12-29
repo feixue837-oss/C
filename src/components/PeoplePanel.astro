@@ -124,7 +124,7 @@ const nodeHC = c.node_headcount || {};
           <div class="hcrow"><div class="hn">{u.unit}</div><div><div class="hv">{typeof u.value === "number" ? fmtNum(u.value) + " 人" : u.value} <AccuracyBadge label={u.accuracy} /></div>{u.note && <div class="hs">{u.note}</div>}</div></div>
         ))}
         {(hc.departments || []).map((d: any) => (
-          <div class="hcrow"><div class="hn">部门：{d.unit}</div><div><div class="hv">{d.value == null ? "未公开" : fmtNum(d.value) + " 人" + (d.share ? "（" + d.share + "）" : "")} <AccuracyBadge label={d.accuracy} /></div>{d.note && <div class="hs">{d.note}</div>}</div></div>
+          <div class="hcrow"><div class="hn">部门：{d.unit}</div><div><div class="hv">{d.value == null ? "未公开" : (typeof d.value === "number" ? fmtNum(d.value) + " 人" : d.value) + (d.share ? "（" + d.share + "）" : "")} <AccuracyBadge label={d.accuracy} /></div>{d.note && <div class="hs">{d.note}</div>}</div></div>
         ))}
         {hc.gender && (
           <div class="hcrow"><div class="hn">性别构成</div><div><div class="hv">{hc.gender.value} <AccuracyBadge label={hc.gender.accuracy} /></div>{hc.gender.latest_range && <div class="hs">{hc.gender.latest_range}</div>}</div></div>

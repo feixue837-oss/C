@@ -31,7 +31,7 @@ const footprint = (c.china_footprint || {}) as { summary?: string };
       <div class="fact"><span class="k">总部 / 背景</span>{c.country_hq}</div>
       <div class="fact"><span class="k">行业</span>{c.industry}</div>
       <div class="fact"><span class="k">上市 / 所有权</span>{c.ownership}</div>
-      <div class="fact"><span class="k">官方招聘入口</span><a href={c.careers_url} target="_blank" rel="noopener">{c.careers_url}</a></div>
+      <div class="fact"><span class="k">招聘入口</span><a href={c.careers_url} target="_blank" rel="noopener">{c.careers_label || c.careers_url}</a></div>
       <div class="fact">
         <span class="k">中国城市分布</span>{citiesOf(c)}
         {footprint.summary && <span class="sub2" style="display:block;color:var(--muted);font-size:12px">{footprint.summary}</span>}

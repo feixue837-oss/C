@@ -1,0 +1,301 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AccuracyBadge from "../../components/AccuracyBadge.astro";
+import { loadCompanies, loadWigIndustry } from "../../data/load";
+import { companyHref } from "../../lib/paths";
+
+const companies = loadCompanies();
+const wig = loadWigIndustry();
+const sourceById = Object.fromEntries(wig.sources.map((s) => [s.id, s]));
+
+function srcs(ids: string[] | undefined) {
+  return (ids || []).map((id) => sourceById[id]).filter(Boolean);
+}
+
+const maxProduct = Math.max(...wig.margins.rebecca2025ByProduct.map((p) => p.grossMargin));
+const maxRegion = Math.max(...wig.margins.rebecca2025ByRegion.map((p) => p.grossMargin));
+---
+<BaseLayout title={`${wig.meta.title} · 公司图谱`} companies={companies} active="wig">
+  <header class="hero">
+    <div class="eyebrow">行业供应链 · 可下钻到公司</div>
+    <h1>{wig.meta.title}</h1>
+    <p class="sub">先选人发或化纤路线，再点环节看工序、公司和来源。产业集群画在本地示意图上，不依赖外部地图。已建档的公司可以进入组织架构页。</p>
+    <p class="kpi-note">{wig.meta.notes.join(" ")} 销售岗位评价是基于公开资料的判断，不是统计结论。调研日期 {wig.meta.preparedOn}。</p>
+  </header>
+
+  <section class="panel">
+    <h2>行业规模</h2>
+    <div class="cards">
+      {wig.industryScale.map((m) => (
+        <div class="card">
+          <h3>{m.metric}</h3>
+          <div class="wig-metric">{m.value == null ? "未公开" : `${m.value}${m.unit ? ` ${m.unit}` : ""}`}</div>
+          <p class="note">{m.period}{m.yoy ? ` · ${m.yoy}` : ""}</p>
+          <p>{m.detail}</p>
+          <AccuracyBadge label={m.precision} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel" id="chain">
+    <h2>两条供应链</h2>
+    <div class="seg" id="routeSeg">
+      <button type="button" class="on" data-route="humanHair">人发路线</button>
+      <button type="button" data-route="synthetic">化纤路线</button>
+    </div>
+    <ol class="route-list" id="routeList"></ol>
+  </section>
+
+  <section class="panel">
+    <h2>环节详情</h2>
+    <p class="lead">点选一个环节，查看说明、代表公司和来源。有组织架构页的公司可以直接进入。</p>
+    <div class="stage-pills" id="stagePills">
+      {wig.stages.map((s, i) => (
+        <button type="button" class:list={["pill", { on: i === 0 }]} data-stage={s.id}>{s.level} · {s.name}</button>
+      ))}
+    </div>
+    {wig.stages.map((s, i) => (
+      <article class="card stage-card" id={`stage-${s.id}`} data-stage-panel={s.id} hidden={i !== 0}>
+        <h3>{s.name}</h3>
+        <p class="lead">{s.summary}</p>
+        <ul class="scale">
+          {s.items.map((item) => (
+            <li>
+              <strong>{item.name}</strong>：{item.detail}
+              {" "}<AccuracyBadge label={item.precision} />
+              <div class="src-inline">
+                {srcs(item.sources).map((src) => (
+                  <a href={src.url} target="_blank" rel="noopener">{src.title}</a>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ul>
+        <h3 style="margin-top:14px">相关公司</h3>
+        {(s.companyLinks || []).length === 0 ? (
+          <p class="note">这一环节暂未列出可核对的代表公司。</p>
+        ) : (
+          <div class="home-list">
+            {s.companyLinks.map((co) => (
+              co.slug ? (
+                <a class="home-item" href={companyHref(co.slug)}>
+                  <strong>{co.name}</strong>
+                  <span>查看组织架构</span>
+                </a>
+              ) : (
+                <div class="home-item muted-item">
+                  <strong>{co.name}</strong>
+                  <span>尚未建立组织架构页</span>
+                </div>
+              )
+            ))}
+          </div>
+        )}
+      </article>
+    ))}
+  </section>
+
+  <section class="panel">
+    <h2>产业集群</h2>
+    <p class="lead">示意图按经纬度放置，只用于对照位置，不是精确地图。</p>
+    <div class="cluster-layout">
+      <svg class="china-map" viewBox="0 0 640 520" role="img" aria-label="中国假发产业集群示意图">
+        <rect x="0" y="0" width="640" height="520" fill="#f4f1ea"></rect>
+        <path d="M168 78 L250 52 L338 70 L430 58 L512 96 L548 168 L530 230 L562 292 L520 348 L468 392 L430 448 L360 470 L292 438 L248 470 L196 430 L150 372 L118 318 L96 250 L112 188 L132 132 Z" fill="#fff" stroke="#cfc6b6" stroke-width="2"></path>
+        {wig.clusters.map((c) => {
+          const x = ((c.lng - 108) / 16) * 360 + 150;
+          const y = ((38.5 - c.lat) / 16) * 300 + 90;
+          const short: Record<string, string> = {
+            xuchang: "许昌",
+            ligezhuang: "李哥庄",
+            juancheng: "鄄城",
+            shaoyang: "邵阳",
+            taihe: "太和",
+            guangzhou: "广州",
+          };
+          return (
+            <g class="cluster-dot" data-cluster={c.id} transform={`translate(${x} ${y})`}>
+              <circle r="8" fill="#b3261e"></circle>
+              <text x="12" y="4">{short[c.id] || c.name}</text>
+            </g>
+          );
+        })}
+      </svg>
+      <div>
+        {wig.clusters.map((c, i) => (
+          <article class="card cluster-card" data-cluster-panel={c.id} hidden={i !== 0}>
+            <h3>{c.name}</h3>
+            <p>{c.specialty}</p>
+            <ul class="scale">{c.facts.map((f) => <li>{f}</li>)}</ul>
+            <AccuracyBadge label={c.precision} />
+            <div class="src-inline">
+              {srcs(c.sources).map((src) => (
+                <a href={src.url} target="_blank" rel="noopener">{src.title}</a>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>瑞贝卡 2025 年毛利率</h2>
+    <p class="lead">数字来自瑞贝卡 2025 年年度报告。人发产品毛利率高于化纤产品，国内销售毛利率高于境外市场。</p>
+    <div class="cards">
+      <div class="card">
+        <h3>分产品毛利率</h3>
+        <div class="bars">
+          {wig.margins.rebecca2025ByProduct.map((p) => (
+            <div class="bar">
+              <div class="bl">{p.product}</div>
+              <div class="bt"><div class="bf" style={`width:${(p.grossMargin / maxProduct) * 100}%;background:#b3261e`}></div></div>
+              <div class="bv">{p.grossMargin}%<small>{(p.revenueWan / 10000).toFixed(2)} 亿元</small></div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div class="card">
+        <h3>分地区毛利率</h3>
+        <div class="bars">
+          {wig.margins.rebecca2025ByRegion.map((p) => (
+            <div class="bar">
+              <div class="bl">{p.region}</div>
+              <div class="bt"><div class="bf" style={`width:${(p.grossMargin / maxRegion) * 100}%;background:#3d6ea8`}></div></div>
+              <div class="bv">{p.grossMargin}%<small>{(p.revenueWan / 10000).toFixed(2)} 亿元</small></div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div class="card full">
+        <h3>发制品营业成本构成</h3>
+        <p>直接材料 {wig.margins.rebecca2025CostStructure.directMaterial}% · 直接人工 {wig.margins.rebecca2025CostStructure.directLabor}% · 制造费用 {wig.margins.rebecca2025CostStructure.manufacturingOverhead}%</p>
+        <p class="note">主营业务毛利率 {wig.margins.rebecca2025MainBusinessGrossMarginComputed.value}%（{wig.margins.rebecca2025MainBusinessGrossMarginComputed.precision}：{wig.margins.rebecca2025MainBusinessGrossMarginComputed.note}）。2026 年上半年毛利率 {wig.margins.rebecca2026H1GrossMarginComputed.value}%（{wig.margins.rebecca2026H1GrossMarginComputed.precision}：{wig.margins.rebecca2026H1GrossMarginComputed.note}）。</p>
+        <ul class="scale">
+          {wig.margins.valueChainNotes.map((n) => (
+            <li>{n.point} <AccuracyBadge label={n.precision} /></li>
+          ))}
+        </ul>
+        <p class="note">{wig.margins.gaps.join("；")}</p>
+        <p><a href={companyHref("rebecca")}>查看瑞贝卡组织架构与财务 →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>销售岗位</h2>
+    <p class="lead">评价维度：{wig.salesCriteria.join("；")}。</p>
+    <div class="cards">
+      {wig.salesRoles.map((role) => (
+        <div class="card">
+          <h3>{role.role}</h3>
+          <p class="note">对应环节：{wig.stages.find((s) => s.id === role.stage)?.name || role.stage}{role.date ? ` · ${role.date}` : ""}</p>
+          {role.postings.length === 0 ? (
+            <p>{role.payNote || "未找到公开招聘薪资"}</p>
+          ) : (
+            <ul class="scale">
+              {role.postings.map((p) => (
+                <li>{p.title} · {p.company} · {p.pay}</li>
+              ))}
+            </ul>
+          )}
+          <p><strong>判断：</strong>{role.assessment.verdict}</p>
+          <p class="note">复购 {role.assessment.repeat}；利润 {role.assessment.profit}；支持 {role.assessment.support}；可迁移 {role.assessment.transferable}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>风险与缺口</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>风险</h3>
+        <ul class="scale">
+          {wig.risks.map((r) => (
+            <li><strong>{r.risk}</strong>：{r.detail} <AccuracyBadge label={r.precision} /></li>
+          ))}
+        </ul>
+      </div>
+      <div class="card">
+        <h3>仍未找到的数据</h3>
+        <ul class="scale">{wig.gaps.map((g) => <li>{g}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>已建档公司</h2>
+    <div class="home-list">
+      {wig.atlasCompanies.map((c) => (
+        <a class="home-item" href={companyHref(c.slug)}>
+          <strong>{c.name}</strong>
+          <span>{c.role}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>来源</h2>
+    <ul class="src">
+      {wig.sources.map((s) => (
+        <li>
+          <AccuracyBadge label={s.precision} />
+          {" "}
+          <a href={s.url} target="_blank" rel="noopener">{s.title}</a>
+          <span class="note"> · {s.publisher} · {s.date}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <script type="application/json" id="wig-routes" set:html={JSON.stringify(wig.chains).replace(/</g, "\\u003c")} />
+  <script>
+    const routes = JSON.parse(document.getElementById("wig-routes")?.textContent || "{}");
+    const list = document.getElementById("routeList");
+    const routeSeg = document.getElementById("routeSeg");
+    function drawRoute(key) {
+      if (!list) return;
+      const steps = routes[key] || [];
+      list.innerHTML = steps.map((step, i) => `<li><span>${i + 1}</span>${step}</li>`).join("");
+    }
+    routeSeg?.querySelectorAll("button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        routeSeg.querySelectorAll("button").forEach((b) => b.classList.remove("on"));
+        btn.classList.add("on");
+        drawRoute(btn.dataset.route || "humanHair");
+      });
+    });
+    drawRoute("humanHair");
+
+    const pills = document.getElementById("stagePills");
+    function showStage(id: string) {
+      document.querySelectorAll("[data-stage-panel]").forEach((el) => {
+        el.hidden = el.dataset.stagePanel !== id;
+      });
+      pills?.querySelectorAll("button").forEach((b) => {
+        b.classList.toggle("on", b.dataset.stage === id);
+      });
+    }
+    pills?.querySelectorAll("button").forEach((btn) => {
+      btn.addEventListener("click", () => showStage(btn.dataset.stage || ""));
+    });
+    const hash = location.hash.replace("#stage-", "");
+    if (hash) showStage(hash);
+
+    function showCluster(id: string) {
+      document.querySelectorAll("[data-cluster-panel]").forEach((el) => {
+        el.hidden = el.dataset.clusterPanel !== id;
+      });
+      document.querySelectorAll(".cluster-dot").forEach((el) => {
+        el.classList.toggle("on", el.dataset.cluster === id);
+      });
+    }
+    document.querySelectorAll(".cluster-dot").forEach((dot) => {
+      dot.addEventListener("click", () => showCluster(dot.dataset.cluster || ""));
+    });
+    showCluster("xuchang");
+  </script>
+</BaseLayout>
