@@ -1,0 +1,74 @@
+---
+import type { Company } from "../data/schema";
+import { categoryFilters } from "../lib/format";
+
+interface Props { company: Company }
+const { company: c } = Astro.props;
+const filters = categoryFilters(c);
+const payload = {
+  id: c.id,
+  name_en: c.name_en,
+  name_zh: c.name_zh,
+  filter_mode: c.filter_mode,
+  org_tree: c.org_tree,
+  node_headcount: c.node_headcount || {},
+  node_intensity: c.node_intensity || {},
+  pay_root: c.pay_root || "",
+  pay_campus: c.pay_campus || "",
+  compensation: c.compensation,
+  header_layout: c.header_layout,
+};
+---
+<nav class="viewtabs" id="viewTabs" aria-label="视图切换">
+  <button data-view="org" class="on" type="button">组织架构</button>
+  <button data-view="fin" type="button">收入与成本费用</button>
+  <button data-view="people" type="button">人数 · 薪资 · 强度</button>
+</nav>
+
+<div class="toolbar" id="orgToolbar">
+  <div class="row">
+    <div class="ctl"><span class="lbl">展开深度</span>
+      <div class="seg" id="depthSeg">
+        <button data-depth="1" type="button">第 1 层（最粗）</button>
+        <button data-depth="2" class="on" type="button">第 2 层（中层）</button>
+        <button data-depth="3" type="button">第 3 层（全部展开）</button>
+      </div>
+    </div>
+    <div class="ctl"><span class="lbl">筛选</span>
+      <div class="pills" id="filterPills">
+        {filters.map((f, i) => (
+          <button class:list={["pill", { on: i === 0 }]} data-filter={f.id} type="button">{f.label}</button>
+        ))}
+      </div>
+    </div>
+    <div class="search">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input id="q" type="search" placeholder={c.search_placeholder || "搜索名称、解释、细分部门或岗位"} autocomplete="off" />
+    </div>
+    <div class="status" id="status"></div>
+  </div>
+</div>
+
+<main class="layout" id="orgLayout">
+  <section class="tree" aria-label="组织架构树">
+    <div class="legend">
+      <span><span class="tag parent">集团母体</span></span>
+      <span><span class="tag internal">内部体系</span></span>
+      <span><span class="tag company">独立公司</span></span>
+      {c.filter_mode === "huawei" && <span><span class="tag mixed">兼有</span> 同时包含内部体系与独立公司</span>}
+      <span><span class="conf">公开资料</span> 非官方组织图{c.filter_mode === "huawei" ? "，来自媒体或行业资料" : ""}</span>
+      <span>点 ▸ 展开分支，点名称看详情</span>
+    </div>
+    <ul class="nodes" id="tree"></ul>
+    <div class="empty" id="empty" hidden>没有匹配的节点，换个关键词或筛选条件试试。</div>
+  </section>
+  <aside class="drawer" id="drawer" aria-live="polite">
+    <button class="close" id="closeDrawer" type="button">关闭</button>
+  </aside>
+</main>
+
+<script type="application/json" id="company-data" set:html={JSON.stringify(payload).replace(/</g, "\\u003c")} />
+<script>
+  import { bootOrgExplorer } from "../scripts/org-explorer";
+  bootOrgExplorer();
+</script>

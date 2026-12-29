@@ -1,0 +1,61 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { loadCompanies, loadCoreCompanies, loadGroupCompanies, loadSite, loadWigIndustry } from "../data/load";
+import { companyHref, compareHref, wigHref } from "../lib/paths";
+
+const companies = loadCompanies();
+const core = loadCoreCompanies();
+const wigCos = loadGroupCompanies("wig");
+const site = loadSite();
+const wig = loadWigIndustry();
+---
+<BaseLayout title="公司组织架构图谱" companies={companies} active="home">
+  <header class="hero">
+    <div class="eyebrow">公开资料整理 · 简体中文</div>
+    <h1>公司组织架构图谱</h1>
+    <p class="sub">从公司组织架构，也可以从一条产业链往下看。原有 7 家公司保持不变；假发行业先放入供应链图谱和第一批 5 家公司。数字都带来源和精确度，找不到的标为未公开。</p>
+  </header>
+
+  <section class="panel">
+    <h2>从这里进入</h2>
+    <div class="cards home-cards">
+      <a class="card home-card" href={compareHref()}>
+        <h3>原 7 家公司</h3>
+        <p>华为、Kuoni Tumlare、理光、爱彼迎、Karla Otto、威立、DNV。横向对比营收、人数、薪资与工作强度，再进入各家组织架构。</p>
+        <span class="home-go">打开 7 家公司对比 →</span>
+      </a>
+      <a class="card home-card" href={wigHref()}>
+        <h3>中国假发供应链</h3>
+        <p>{wig.meta.title}。可切换人发 / 化纤路线，点选环节、产业集群，并查看瑞贝卡分产品与分地区毛利率。</p>
+        <span class="home-go">打开供应链图谱 →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>原 7 家公司</h2>
+    <p class="lead">调研口径 {site.researched_on}。点击进入该公司的组织架构、收入与人数页。</p>
+    <div class="home-list">
+      {core.map((c) => (
+        <a class="home-item" href={companyHref(c.id)}>
+          <strong>{c.name_zh}</strong>
+          <span>{c.nav_sub}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>假发行业 · 第一批公司</h2>
+    <p class="lead">覆盖全产业链、制造出口、跨境品牌、国内品牌和非洲出口。每家公司页都会标明它在供应链中的位置。</p>
+    <div class="home-list">
+      {wigCos.map((c) => (
+        <a class="home-item" href={companyHref(c.id)}>
+          <strong>{c.name_zh}</strong>
+          <span>{c.chain?.position || c.nav_sub}</span>
+        </a>
+      ))}
+    </div>
+    <p class="lead" style="margin-top:12px"><a href={wigHref()}>回到供应链图谱，按环节查看这些公司 →</a></p>
+  </section>
+</BaseLayout>

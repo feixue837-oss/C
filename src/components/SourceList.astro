@@ -1,0 +1,17 @@
+---
+import { sourceList } from "../lib/format";
+
+interface Props {
+  items?: unknown;
+}
+const items = sourceList(Astro.props.items);
+---
+{items.length > 0 && (
+  <ul class="src">
+    {items.map((s) => (
+      <li>
+        {s.url ? <a href={s.url} target="_blank" rel="noopener">{s.title || s.url}</a> : (s.title || "")}
+      </li>
+    ))}
+  </ul>
+)}

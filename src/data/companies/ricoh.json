@@ -1,0 +1,985 @@
+{
+  "id": "ricoh",
+  "name_zh": "理光",
+  "name_en": "Ricoh",
+  "country_hq": "日本东京",
+  "industry": "办公设备、数字服务、商业/工业印刷、光学与影像",
+  "ownership": "上市公司，东京证券交易所 7752",
+  "listed": true,
+  "one_liner": "从复印机起家的日本公司，现在主要卖办公设备，同时向企业提供 IT 服务、流程自动化等数字化办公服务。",
+  "user_notes": [
+    {
+      "note": "北京朝阳区有办公地，其他城市也有在招岗位",
+      "verified": "智联招聘显示北京分公司地址在朝阳区光华东里 8 号院中海广场；猎聘北京岗位在朝阳区"
+    },
+    {
+      "note": "年假 15 天起，交通、通讯、餐饮补贴，年度旅游",
+      "verified": "理光中国招聘页提到“带薪超长福利年假”和“年度旅游”，但没有写具体天数；智联岗位福利写有交通补助。15 天起未在官方页面核实"
+    },
+    {
+      "note": "对学历要求低，大专也有很多岗位",
+      "verified": "猎聘北京多个销售岗位（渠道销售、大客户销售、外资大客户销售）学历要求为大专"
+    }
+  ],
+  "org_tree": {
+    "id": "ricoh-root",
+    "name": "理光集团",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "理光株式会社及合并子公司，业务遍及约 200 个国家和地区。",
+    "scale": [
+      "FY2025（截至 2026-03-31）销售额 2.6083 万亿日元",
+      "合并员工 75,635 人（2026-03-31）"
+    ],
+    "source": [
+      {
+        "title": "Ricoh Company Data",
+        "url": "https://www.ricoh.com/about/facts"
+      }
+    ],
+    "children": [
+      {
+        "id": "ricoh-biz",
+        "name": "业务板块（FY2025 报告口径）",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "FY2025 按五个板块披露。FY2026 起板块调整：办公打印销售并入数字产品，办公服务改名 Workplace Services。",
+        "source": [
+          {
+            "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+            "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+          }
+        ],
+        "children": [
+          {
+            "id": "ricoh-ds",
+            "name": "理光数字服务（RICOH Digital Services）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "最大板块，卖办公打印设备并提供办公服务，包括 IT 服务、应用服务、业务流程服务等。",
+            "scale": [
+              "FY2025 销售额 1.9885 万亿日元（含分部间销售）",
+              "营业利润 279 亿日元"
+            ],
+            "roles": [
+              "销售",
+              "IT 服务工程师",
+              "解决方案销售"
+            ],
+            "source": [
+              {
+                "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+              }
+            ],
+            "children": [
+              {
+                "id": "ricoh-ds-op",
+                "name": "办公打印（销售）",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "多功能一体机、打印机及耗材、维护服务的销售。FY2026 起转入数字产品板块。",
+                "roles": [
+                  "渠道销售",
+                  "大客户销售"
+                ],
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              },
+              {
+                "id": "ricoh-ds-os",
+                "name": "办公服务（Office Services）",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "IT 服务、应用服务、业务流程服务和工作场所体验等，FY2025 销售额 1.0093 万亿日元，同比 +9%。",
+                "roles": [
+                  "IT 服务",
+                  "流程自动化顾问"
+                ],
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ricoh-dp",
+            "name": "理光数字产品（RICOH Digital Products）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "负责办公打印设备的开发和制造，也做 OEM 和扫描仪、电子部件。",
+            "scale": [
+              "FY2025 销售额 5,871 亿日元（含分部间销售）",
+              "营业利润 315 亿日元"
+            ],
+            "roles": [
+              "研发工程师",
+              "生产技术",
+              "品质管理"
+            ],
+            "source": [
+              {
+                "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+              },
+              {
+                "title": "Ricoh Company Data",
+                "url": "https://www.ricoh.com/about/facts"
+              }
+            ],
+            "children": [
+              {
+                "id": "ricoh-dp-mfg",
+                "name": "办公打印开发与制造",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "设计和生产多功能一体机、打印机。",
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              },
+              {
+                "id": "ricoh-dp-etria",
+                "name": "ETRIA（与东芝泰格、冲电气的合资生产平台）",
+                "type": "company",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "整合多家品牌的打印引擎开发与生产，FY2025 开始产生协同效益。",
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ricoh-gc",
+            "name": "理光图形通信（RICOH Graphic Communications）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "面向印刷厂和企业的商业印刷与工业印刷设备。",
+            "scale": [
+              "FY2025 销售额 2,840 亿日元",
+              "营业利润 186 亿日元"
+            ],
+            "roles": [
+              "印刷解决方案销售",
+              "技术支持"
+            ],
+            "source": [
+              {
+                "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+              }
+            ],
+            "children": [
+              {
+                "id": "ricoh-gc-cp",
+                "name": "商业印刷",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "生产型数字印刷机及耗材服务，FY2025 销售额 2,449 亿日元。",
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              },
+              {
+                "id": "ricoh-gc-ip",
+                "name": "工业印刷",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "喷墨打印头和工业喷墨系统，FY2025 销售额 390 亿日元。",
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ricoh-is",
+            "name": "理光工业解决方案（RICOH Industrial Solutions）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "热敏纸等热敏材料和工业产品。",
+            "scale": [
+              "FY2025 销售额 1,066 亿日元",
+              "营业利润 24 亿日元"
+            ],
+            "source": [
+              {
+                "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+              }
+            ],
+            "children": [
+              {
+                "id": "ricoh-is-thermal",
+                "name": "热敏材料",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "热敏纸、标签等，FY2025 销售额 840 亿日元。",
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              },
+              {
+                "id": "ricoh-is-ind",
+                "name": "工业产品",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "工业光学部件、精密机械部件等，FY2025 销售额 226 亿日元。",
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  },
+                  {
+                    "title": "Ricoh Company Data",
+                    "url": "https://www.ricoh.com/about/facts"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ricoh-other",
+            "name": "其他（相机、新业务）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "数码相机、360° 相机（Smart Vision）、环境与医疗健康等新业务。",
+            "scale": [
+              "FY2025 销售额 616 亿日元",
+              "营业利润 -33 亿日元"
+            ],
+            "source": [
+              {
+                "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+              },
+              {
+                "title": "Ricoh Company Data",
+                "url": "https://www.ricoh.com/about/facts"
+              }
+            ],
+            "children": [
+              {
+                "id": "ricoh-other-cam",
+                "name": "数码相机与 Smart Vision",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "official",
+                "plain": "理光品牌数码相机和 360° 相机及服务。",
+                "source": [
+                  {
+                    "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+                    "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ricoh-region",
+        "name": "区域组织",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "按地区统计的销售和员工。中国包含在“亚太及其他”中，没有单独披露。",
+        "source": [
+          {
+            "title": "Ricoh at a Glance（区域销售与员工）",
+            "url": "https://www.ricoh.com/about/at-a-glance"
+          }
+        ],
+        "children": [
+          {
+            "id": "ricoh-jp",
+            "name": "日本",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "本土市场，区域总部为理光日本。",
+            "scale": [
+              "销售额 1.0516 万亿日元",
+              "员工 28,903 人"
+            ],
+            "source": [
+              {
+                "title": "Ricoh at a Glance（区域销售与员工）",
+                "url": "https://www.ricoh.com/about/at-a-glance"
+              }
+            ]
+          },
+          {
+            "id": "ricoh-am",
+            "name": "美洲",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "北美和拉美。",
+            "scale": [
+              "销售额 6,546 亿日元",
+              "员工 15,972 人"
+            ],
+            "source": [
+              {
+                "title": "Ricoh at a Glance（区域销售与员工）",
+                "url": "https://www.ricoh.com/about/at-a-glance"
+              }
+            ]
+          },
+          {
+            "id": "ricoh-emea",
+            "name": "欧洲、中东和非洲",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "区域总部为 Ricoh Europe。",
+            "scale": [
+              "销售额 6,726 亿日元",
+              "员工 15,434 人"
+            ],
+            "source": [
+              {
+                "title": "Ricoh at a Glance（区域销售与员工）",
+                "url": "https://www.ricoh.com/about/at-a-glance"
+              }
+            ]
+          },
+          {
+            "id": "ricoh-ap",
+            "name": "亚太及其他（含中国）",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "区域总部为 Ricoh Asia Pacific（新加坡）。",
+            "scale": [
+              "销售额 2,293 亿日元",
+              "员工 15,326 人"
+            ],
+            "source": [
+              {
+                "title": "Ricoh at a Glance（区域销售与员工）",
+                "url": "https://www.ricoh.com/about/at-a-glance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ricoh-cn",
+        "name": "中国区",
+        "type": "group",
+        "level": 1,
+        "category": "china",
+        "conf": "official",
+        "plain": "1991 年进入中国，之后陆续成立 13 家兄弟公司：4 家研发、5 家生产、4 家销售。",
+        "scale": [
+          "理光集团在中国共有 7,000 多名员工（理光中国 2024 年 2 月发布）"
+        ],
+        "source": [
+          {
+            "title": "理光中国：《理光在中国》13 家兄弟公司（2024-02，中国员工 7000 多名）",
+            "url": "https://www.ricoh.com.cn/news/138"
+          }
+        ],
+        "children": [
+          {
+            "id": "ricoh-cn-sales",
+            "name": "销售公司（4 家）",
+            "type": "company",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "以理光（中国）投资有限公司为核心，统筹中国大陆销售，总部在上海，北京分公司在朝阳区。",
+            "roles": [
+              "渠道销售",
+              "大客户销售",
+              "客户经理",
+              "售后服务"
+            ],
+            "source": [
+              {
+                "title": "理光中国：《理光在中国》13 家兄弟公司（2024-02，中国员工 7000 多名）",
+                "url": "https://www.ricoh.com.cn/news/138"
+              },
+              {
+                "title": "理光中国：加入我们",
+                "url": "https://www.ricoh.com.cn/about/joinus/"
+              }
+            ],
+            "children": [
+              {
+                "id": "ricoh-cn-bj",
+                "name": "理光（中国）投资有限公司北京分公司",
+                "type": "company",
+                "level": 3,
+                "category": "china",
+                "conf": "public",
+                "plain": "北京朝阳区光华东里 8 号院中海广场，多个销售岗位在此招聘。",
+                "source": [
+                  {
+                    "title": "猎聘：理光中国招聘信息（北京岗位薪资）",
+                    "url": "https://www.liepin.com/company-jobs/8449628/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ricoh-cn-mfg",
+            "name": "生产公司（5 家）",
+            "type": "company",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "在中国的制造基地，生产办公设备和相关产品。",
+            "roles": [
+              "生产技术",
+              "品质",
+              "供应链"
+            ],
+            "source": [
+              {
+                "title": "理光中国：《理光在中国》13 家兄弟公司（2024-02，中国员工 7000 多名）",
+                "url": "https://www.ricoh.com.cn/news/138"
+              }
+            ]
+          },
+          {
+            "id": "ricoh-cn-rd",
+            "name": "研发公司（4 家）",
+            "type": "company",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "包括理光软件研究所（北京）有限公司（理光中国研究院），是理光集团全球人工智能研发中心。",
+            "roles": [
+              "算法工程师",
+              "软件研发",
+              "交互设计"
+            ],
+            "source": [
+              {
+                "title": "理光中国：《理光在中国》13 家兄弟公司（2024-02，中国员工 7000 多名）",
+                "url": "https://www.ricoh.com.cn/news/138"
+              },
+              {
+                "title": "理光中国：理光软件研究所（北京）有限公司概况",
+                "url": "https://www.ricoh.com.cn/about/situation/2"
+              }
+            ],
+            "children": [
+              {
+                "id": "ricoh-cn-srcb",
+                "name": "理光软件研究所（北京）有限公司",
+                "type": "company",
+                "level": 3,
+                "category": "china",
+                "conf": "official",
+                "plain": "位于北京朝阳区，做人工智能、计算机视觉、自然语言处理等研发。",
+                "scale": [
+                  "在职员工 51 人（理光中国官网，未注明日期）"
+                ],
+                "source": [
+                  {
+                    "title": "理光中国：理光软件研究所（北京）有限公司概况",
+                    "url": "https://www.ricoh.com.cn/about/situation/2"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "FY2025（2025-04-01 至 2026-03-31）",
+    "currency": "JPY",
+    "accounting": "IFRS",
+    "total_revenue": {
+      "value": 2608314,
+      "unit": "百万日元",
+      "display": "2.6083 万亿日元",
+      "yoy": "+3.2%"
+    },
+    "segments_note": "分部销售额含分部间销售，抵销前合计 3.0278 万亿日元，抵销 -4,197 亿日元。占比按抵销前分部合计计算。",
+    "segments": [
+      {
+        "name": "理光数字服务",
+        "sales_billion_jpy": 1988.5,
+        "share_of_segment_total": "65.7%",
+        "operating_profit_billion_jpy": 27.9,
+        "detail": "其中办公服务 1.0093 万亿日元"
+      },
+      {
+        "name": "理光数字产品",
+        "sales_billion_jpy": 587.1,
+        "share_of_segment_total": "19.4%",
+        "operating_profit_billion_jpy": 31.5
+      },
+      {
+        "name": "理光图形通信",
+        "sales_billion_jpy": 284,
+        "share_of_segment_total": "9.4%",
+        "operating_profit_billion_jpy": 18.6
+      },
+      {
+        "name": "理光工业解决方案",
+        "sales_billion_jpy": 106.6,
+        "share_of_segment_total": "3.5%",
+        "operating_profit_billion_jpy": 2.4
+      },
+      {
+        "name": "其他（相机、新业务）",
+        "sales_billion_jpy": 61.6,
+        "share_of_segment_total": "2.0%",
+        "operating_profit_billion_jpy": -3.3
+      }
+    ],
+    "cost_breakdown": [
+      {
+        "item": "销售成本（销售额 − 毛利，推算）",
+        "amount_billion_jpy": 1719.2,
+        "pct_of_revenue": "65.9%"
+      },
+      {
+        "item": "毛利",
+        "amount_billion_jpy": 889.1,
+        "pct_of_revenue": "34.1%"
+      },
+      {
+        "item": "销售及管理费用",
+        "amount_billion_jpy": 798.4,
+        "pct_of_revenue": "30.6%"
+      },
+      {
+        "item": "研发支出（公司披露的研发费用口径）",
+        "amount_billion_jpy": 77.4,
+        "pct_of_revenue": "3.0%",
+        "note": "FY2024 为 950 亿日元"
+      },
+      {
+        "item": "营业利润",
+        "amount_billion_jpy": 90.7,
+        "pct_of_revenue": "3.5%",
+        "yoy": "+42.1%"
+      },
+      {
+        "item": "本期利润",
+        "amount_billion_jpy": 57.1,
+        "pct_of_revenue": "2.2%"
+      },
+      {
+        "item": "归属于母公司股东的利润",
+        "amount_billion_jpy": 55.7,
+        "pct_of_revenue": "2.1%"
+      }
+    ],
+    "accuracy": "官方年报",
+    "source": [
+      {
+        "title": "Ricoh Financial Highlights for the Year Ended March 31, 2026",
+        "url": "https://www.ricoh.com/IR/library/financial-results/fy2025/q4-report"
+      },
+      {
+        "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+        "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+      }
+    ]
+  },
+  "headcount": {
+    "company_wide": {
+      "value": 75635,
+      "as_of": "2026-03-31",
+      "accuracy": "官方年报",
+      "note": "合并口径",
+      "source": [
+        {
+          "title": "Ricoh Company Data",
+          "url": "https://www.ricoh.com/about/facts"
+        }
+      ]
+    },
+    "regions": [
+      {
+        "unit": "日本",
+        "value": 28903,
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "美洲",
+        "value": 15972,
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "欧洲、中东和非洲",
+        "value": 15434,
+        "accuracy": "官方年报"
+      },
+      {
+        "unit": "亚太及其他",
+        "value": 15326,
+        "accuracy": "官方年报"
+      }
+    ],
+    "departments": [
+      {
+        "unit": "各业务板块",
+        "value": null,
+        "accuracy": "未公开",
+        "note": "理光不按业务板块披露员工人数"
+      }
+    ],
+    "china": {
+      "value": "7,000 多名",
+      "as_of": "2024 年 2 月",
+      "accuracy": "官方年报",
+      "note": "理光中国官网新闻，标签指官方披露；不是最新年度数据",
+      "source": [
+        {
+          "title": "理光中国：《理光在中国》13 家兄弟公司（2024-02，中国员工 7000 多名）",
+          "url": "https://www.ricoh.com.cn/news/138"
+        }
+      ]
+    },
+    "china_units": [
+      {
+        "unit": "理光软件研究所（北京）有限公司",
+        "value": 51,
+        "accuracy": "官方年报",
+        "note": "理光中国官网，未注明统计日期",
+        "source": [
+          {
+            "title": "理光中国：理光软件研究所（北京）有限公司概况",
+            "url": "https://www.ricoh.com.cn/about/situation/2"
+          }
+        ]
+      }
+    ]
+  },
+  "compensation": {
+    "company_level": {
+      "value": null,
+      "accuracy": "未公开",
+      "note": "本次查阅的 FY2025 业绩资料未列出员工费用总额，无法推算人均雇员费用"
+    },
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "CNY，月薪",
+      "as_of": "猎聘理光中国招聘页（2026-12 检索）",
+      "bands": [
+        {
+          "role": "客户经理",
+          "cities": "北京-朝阳区",
+          "range": "20–40k/月",
+          "requirement": "本科"
+        },
+        {
+          "role": "外资大客户销售",
+          "cities": "北京-东城区",
+          "range": "15–20k/月",
+          "requirement": "大专"
+        },
+        {
+          "role": "大客户销售",
+          "cities": "北京-朝阳区",
+          "range": "10–20k/月",
+          "requirement": "大专"
+        },
+        {
+          "role": "大客户销售",
+          "cities": "北京",
+          "range": "10–15k/月",
+          "requirement": "本科"
+        },
+        {
+          "role": "渠道销售（打印机）",
+          "cities": "北京-朝阳区",
+          "range": "9–10k/月·20 薪",
+          "requirement": "大专"
+        },
+        {
+          "role": "渠道销售-打印机（吉林地区）",
+          "cities": "北京-朝阳区",
+          "range": "8–10k/月·20 薪",
+          "requirement": "大专"
+        }
+      ],
+      "note": "样本以北京销售岗为主，研发、生产、售后岗位薪资未取得可靠公开区间。",
+      "source": [
+        {
+          "title": "猎聘：理光中国招聘信息（北京岗位薪资）",
+          "url": "https://www.liepin.com/company-jobs/8449628/"
+        }
+      ]
+    },
+    "departments": "部门级薪资未公开。"
+  },
+  "work_intensity": {
+    "overall": {
+      "rating": "中",
+      "basis": "职场公开反馈",
+      "rationale": "Indeed 工作生活平衡 3.5/5（5,496 条评价）；Glassdoor 工作生活平衡 3.7/5。整体属于中等。",
+      "source": [
+        {
+          "title": "Indeed：Ricoh Employee Reviews",
+          "url": "https://www.indeed.com/cmp/Ricoh/reviews"
+        },
+        {
+          "title": "Glassdoor：Ricoh work life balance reviews",
+          "url": "https://www.glassdoor.com/Reviews/Ricoh-work-life-balance-Reviews-EI_IE21210.0,5_KH6,23.htm"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "销售（渠道/大客户）",
+        "rating": "中高",
+        "basis": "职场公开反馈",
+        "rationale": "有月度业绩目标；智联岗位描述要求“能在压力下充满激情的工作”，并需拜访客户。"
+      },
+      {
+        "unit": "售后服务与技术支持",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "按客户报修上门，节奏受客户需求影响，缺少单独公开评价。"
+      },
+      {
+        "unit": "研发（含北京研发）",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "以外企研发节奏为主，没有中国研发团队的公开强度评价。"
+      },
+      {
+        "unit": "生产制造",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "工厂按排产计划运转，可能有倒班；没有公开的强度数据。"
+      },
+      {
+        "unit": "职能支持",
+        "rating": "偏低",
+        "basis": "职场公开反馈",
+        "rationale": "后台岗位通常按正常工时，理光中国宣传带薪福利年假；属于定性判断。"
+      }
+    ],
+    "caveat": "部门评级为定性判断。"
+  },
+  "china_footprint": {
+    "summary": "13 家兄弟公司（4 研发、5 生产、4 销售），7,000 多名员工（2024 年 2 月）",
+    "offices": [
+      "上海：理光（中国）投资有限公司，淮海中路兰生大厦",
+      "北京朝阳区：北京分公司、理光软件研究所（北京）"
+    ],
+    "source": [
+      {
+        "title": "理光中国：《理光在中国》13 家兄弟公司（2024-02，中国员工 7000 多名）",
+        "url": "https://www.ricoh.com.cn/news/138"
+      },
+      {
+        "title": "理光中国：加入我们",
+        "url": "https://www.ricoh.com.cn/about/joinus/"
+      }
+    ]
+  },
+  "benefits": [
+    "带薪超长福利年假、年度旅游（理光中国招聘页）",
+    "定期年度体检、团体医疗保险、补充医疗保险（理光中国招聘页、智联岗位）",
+    "交通补助、绩效奖金（智联北京大客户销售岗位）"
+  ],
+  "careers_url": "https://www.ricoh.com.cn/about/joinus/",
+  "sources": [
+    {
+      "title": "Ricoh Financial Highlights for the Year Ended March 31, 2026",
+      "url": "https://www.ricoh.com/IR/library/financial-results/fy2025/q4-report"
+    },
+    {
+      "title": "Ricoh Consolidated Results for the Year Ended March 31, 2026（业绩说明资料）",
+      "url": "https://www.ricoh.com/-/media/Ricoh/Sites/com/IR/data/pre/pdf/r07q4_4.pdf"
+    },
+    {
+      "title": "Ricoh Company Data",
+      "url": "https://www.ricoh.com/about/facts"
+    },
+    {
+      "title": "Ricoh at a Glance（区域销售与员工）",
+      "url": "https://www.ricoh.com/about/at-a-glance"
+    },
+    {
+      "title": "理光中国：《理光在中国》13 家兄弟公司（2024-02，中国员工 7000 多名）",
+      "url": "https://www.ricoh.com.cn/news/138"
+    },
+    {
+      "title": "理光中国：理光软件研究所（北京）有限公司概况",
+      "url": "https://www.ricoh.com.cn/about/situation/2"
+    },
+    {
+      "title": "理光中国：加入我们",
+      "url": "https://www.ricoh.com.cn/about/joinus/"
+    },
+    {
+      "title": "猎聘：理光中国招聘信息（北京岗位薪资）",
+      "url": "https://www.liepin.com/company-jobs/8449628/"
+    },
+    {
+      "title": "Glassdoor：Ricoh work life balance reviews",
+      "url": "https://www.glassdoor.com/Reviews/Ricoh-work-life-balance-Reviews-EI_IE21210.0,5_KH6,23.htm"
+    },
+    {
+      "title": "Indeed：Ricoh Employee Reviews",
+      "url": "https://www.indeed.com/cmp/Ricoh/reviews"
+    }
+  ],
+  "nav_label": "3. Ricoh 理光",
+  "nav_sub": "日本影像/办公",
+  "sort": 3,
+  "filter_mode": "category",
+  "search_placeholder": "搜索名称、解释、细分部门或岗位",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "node_headcount": {
+    "ricoh-root": {
+      "v": "75,635 人",
+      "acc": "官方年报",
+      "src": "Ricoh Company Data：合并口径，截至 2026-03-31。"
+    },
+    "ricoh-jp": {
+      "v": "28,903 人",
+      "acc": "官方年报",
+      "src": "理光官方公司数据，按地区统计。"
+    },
+    "ricoh-am": {
+      "v": "15,972 人",
+      "acc": "官方年报",
+      "src": "理光官方公司数据，按地区统计。"
+    },
+    "ricoh-emea": {
+      "v": "15,434 人",
+      "acc": "官方年报",
+      "src": "理光官方公司数据，按地区统计。"
+    },
+    "ricoh-ap": {
+      "v": "15,326 人",
+      "acc": "官方年报",
+      "src": "理光官方公司数据，亚太及其他地区。"
+    },
+    "ricoh-cn": {
+      "v": "7,000 多名",
+      "acc": "官方年报",
+      "src": "理光中国官网《理光在中国》（2024-02）：13 家兄弟公司，7,000 多名员工。"
+    },
+    "ricoh-cn-srcb": {
+      "v": "51 人",
+      "acc": "官方年报",
+      "src": "理光中国官网：理光软件研究所（北京）有限公司概况，未注明统计日期。"
+    }
+  },
+  "node_intensity": {
+    "ricoh-root": {
+      "r": "中",
+      "why": "Indeed 工作生活平衡 3.5/5（5,496 条评价）；Glassdoor 工作生活平衡 3.7/5。整体属于中等。",
+      "unit": "全公司"
+    },
+    "ricoh-cn-sales": {
+      "r": "中高",
+      "why": "有月度业绩目标；智联岗位描述要求“能在压力下充满激情的工作”，并需拜访客户。",
+      "unit": "销售（渠道/大客户）"
+    },
+    "ricoh-ds-op": {
+      "r": "中高",
+      "why": "有月度业绩目标；智联岗位描述要求“能在压力下充满激情的工作”，并需拜访客户。",
+      "unit": "销售（渠道/大客户）"
+    },
+    "ricoh-cn-rd": {
+      "r": "中",
+      "why": "以外企研发节奏为主，没有中国研发团队的公开强度评价。",
+      "unit": "研发（含北京研发）"
+    },
+    "ricoh-cn-srcb": {
+      "r": "中",
+      "why": "以外企研发节奏为主，没有中国研发团队的公开强度评价。",
+      "unit": "研发（含北京研发）"
+    },
+    "ricoh-dp": {
+      "r": "中",
+      "why": "工厂按排产计划运转，可能有倒班；没有公开的强度数据。",
+      "unit": "生产制造"
+    },
+    "ricoh-dp-mfg": {
+      "r": "中",
+      "why": "工厂按排产计划运转，可能有倒班；没有公开的强度数据。",
+      "unit": "生产制造"
+    },
+    "ricoh-cn-mfg": {
+      "r": "中",
+      "why": "工厂按排产计划运转，可能有倒班；没有公开的强度数据。",
+      "unit": "生产制造"
+    }
+  },
+  "footer": {
+    "reading": "组织架构根据官网、年报、招聘信息与公开报道整理，标注“公开资料”的节点可能与内部实际编制有出入。工作强度为职场公开反馈的定性评估，不是官方数据。",
+    "careers": true
+  }
+}

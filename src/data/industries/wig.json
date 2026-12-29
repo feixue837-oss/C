@@ -1,0 +1,1678 @@
+{
+  "meta": {
+    "title": "中国假发（发制品）行业供应链图谱",
+    "preparedFor": "Xue Fei",
+    "preparedOn": "2026-12-29",
+    "language": "zh-Hans",
+    "precisionLabels": {
+      "官方/年报": "政府、海关统计或上市公司定期报告原文",
+      "行业或媒体": "媒体报道、行业协会、招聘平台、百科等二手来源",
+      "估算": "由公开数字推算，或业内人士估计",
+      "未公开": "没有找到可靠公开数据"
+    },
+    "notes": [
+      "金额单位按原文保留（人民币亿元/万元，或美元）。",
+      "全国口径的发制品出口总额未找到可靠来源，未填。",
+      "销售岗位评价为基于公开资料的判断，不是统计结论。"
+    ]
+  },
+  "sources": [
+    {
+      "id": "rebecca25",
+      "title": "河南瑞贝卡发制品股份有限公司2025年年度报告",
+      "publisher": "巨潮资讯/东方财富转存",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821697387_1.pdf",
+      "precision": "官方/年报"
+    },
+    {
+      "id": "rebecca26h1",
+      "title": "河南瑞贝卡发制品股份有限公司2026年半年度报告",
+      "publisher": "新浪财经公告",
+      "date": "2026-08-28",
+      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-8/2026-08-28/12561545.PDF",
+      "precision": "官方/年报"
+    },
+    {
+      "id": "xuchangCustoms25",
+      "title": "2025年许昌市外贸进出口265.4亿元（引许昌海关）",
+      "publisher": "每日经济（转河南省政府网站）",
+      "date": "2026-02-09",
+      "url": "https://cn.dailyeconomic.com/ha/2026/02/09/7335.html",
+      "precision": "官方/年报"
+    },
+    {
+      "id": "xuchangH1_26",
+      "title": "上半年全市进出口144.8亿元",
+      "publisher": "许昌日报/许昌网",
+      "date": "2026-07-29",
+      "url": "http://www.21xc.com/content/202607/29/c543860.html",
+      "precision": "官方/年报"
+    },
+    {
+      "id": "mogoec",
+      "title": "许昌假发出海观察：规模增长之后，卖家拼什么？（引许昌市2025年统计公报）",
+      "publisher": "墨攻跨境",
+      "date": "2026-10-20",
+      "url": "https://www.mogoec.com/archives/2728",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "golucky",
+      "title": "许昌假发出口172亿背后：全球60%市场份额为何最大企业瑞贝卡却亏损？",
+      "publisher": "欧洲跨境之路/喜运达",
+      "date": "2026-10-19",
+      "url": "https://www.goluckyvip.com/news/1156751.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "thepaper",
+      "title": "年销500亿，许昌假发产业带的神奇密码",
+      "publisher": "澎湃新闻·吴晓波频道",
+      "date": "2025-10-14",
+      "url": "https://www.thepaper.cn/newsDetail_forward_31769163",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "baike",
+      "title": "许昌假发产业",
+      "publisher": "百度百科",
+      "date": "访问于2026-12-29",
+      "url": "https://baike.baidu.com/item/%E8%AE%B8%E6%98%8C%E5%81%87%E5%8F%91%E4%BA%A7%E4%B8%9A/69121038",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "zxw",
+      "title": "成本一千，售价一两万 “头顶”大生意，被这座城市拿捏了（中新经纬）",
+      "publisher": "商界观察转载",
+      "date": "2024-08-22",
+      "url": "https://www.tojoyun.com/news/shangjieguancha/66c6f3e4e729c3340f8f213f",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "ligezhuang",
+      "title": "数字浪潮赋能“头顶时尚”，李哥庄假发产业年产值35亿",
+      "publisher": "胶州政务网/李哥庄镇人民政府",
+      "date": "2026-02-24",
+      "url": "http://www.jiaozhou.gov.cn/sy/ywdt/zbdt/202602/t20260214_10514466.shtml",
+      "precision": "官方/年报"
+    },
+    {
+      "id": "juancheng",
+      "title": "最山东｜鄄城：“中国发都”，山东最大的发制品购销、加工和出口基地",
+      "publisher": "大众新闻",
+      "date": "2026-09-07",
+      "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3659520ACAHFUWDUNXIM",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "shaoyang25",
+      "title": "非洲的“头等”生意 还是邵阳人擅长",
+      "publisher": "新湖南",
+      "date": "2025-06-14",
+      "url": "https://m.voc.com.cn/xhn/news/202506/29704907.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "shaoyang23",
+      "title": "这就是信心·聚焦海外订单 | 邵阳“假发”走俏全球市场",
+      "publisher": "红网",
+      "date": "2023-02-26",
+      "url": "https://moment.rednet.cn/pc/content/646746/69/12362938.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "taihe",
+      "title": "安徽向前丨阜阳太和：一根发丝“俏”动全球",
+      "publisher": "人民网安徽频道",
+      "date": "2025-05-06",
+      "url": "http://ah.people.com.cn/n2/2025/0506/c227131-41218414.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "jiemian",
+      "title": "卖假发的海森林再冲A股，能否突围零售渠道是关键",
+      "publisher": "界面新闻",
+      "date": "2025-09-26",
+      "url": "https://www.jiemian.com/article/13406317.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "hailin",
+      "title": "时隔两年 “假发大王”海森林重启IPO 目标主板上市",
+      "publisher": "网易订阅/青岛金融",
+      "date": "2025-09-22",
+      "url": "https://www.163.com/dy/article/KA25HHNK05568W0A.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "guangzhou",
+      "title": "广州国际发制品博览会暨2025美妆睫毛产业博览会（广发会）圆满落幕",
+      "publisher": "星空跨境频道转载",
+      "date": "2025-04-17",
+      "url": "https://fashion.shaoqun.com/a/1995572.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "accio",
+      "title": "假发生产流程指南:10大工序与生产周期详解",
+      "publisher": "Accio（整理自知乎、央视消费主张等）",
+      "date": "2026-11-27",
+      "url": "https://zh.accio.com/wow/report-md-wig-production-process-guide.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "dangfa",
+      "title": "什么是“档发”？",
+      "publisher": "百度经验",
+      "date": "2020-05-29",
+      "url": "https://jingyan.baidu.com/article/d71306356d341952fcf4756f.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "yto",
+      "title": "最快3天直达非洲 圆通跨境物流助中国假发批量出海热销",
+      "publisher": "亿豹网",
+      "date": "未注明",
+      "url": "http://www.expressboo.com/detail_23697_1.html",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "zl_waimao",
+      "title": "许昌假发外贸业务员招聘",
+      "publisher": "智联招聘",
+      "date": "页面更新 2026-12-29",
+      "url": "https://www.zhaopin.com/zhaopin/2e430f981b684857a975d4359ceca5af/",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "zl_dianshang",
+      "title": "许昌假发电商招聘信息",
+      "publisher": "智联招聘",
+      "date": "页面更新 2026-12-29",
+      "url": "https://www.zhaopin.com/zhaopin/400da8dda99f4f60b0570fc142d4f972/",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "zl_yunying",
+      "title": "许昌假发公司运营招聘",
+      "publisher": "智联招聘",
+      "date": "访问于 2026-12-29",
+      "url": "https://www.zhaopin.com/zhaopin/b4f6dc5e29b4400794d35c082e168bc0/",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "zl_tmall",
+      "title": "资深天猫/拼多多假发运营（许昌风笙文化传播）",
+      "publisher": "智联招聘",
+      "date": "访问于 2026-12-29",
+      "url": "https://www.zhaopin.com/jobdetail/CCL1432405150J40908066805.htm",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "zl_mgr",
+      "title": "跨境电商运营经理（部门负责人）假发（许昌瑞宇/爱林发制品）",
+      "publisher": "智联招聘",
+      "date": "访问于 2026-12-29",
+      "url": "https://www.zhaopin.com/jobdetail/CC701068920J40883442912.htm",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "zl_buy",
+      "title": "采购（假发）（青岛美丽汀汀商贸）",
+      "publisher": "智联招聘",
+      "date": "访问于 2026-12-29",
+      "url": "https://www.zhaopin.com/jobdetail/CCL1504697460J40845903409.htm",
+      "precision": "行业或媒体"
+    },
+    {
+      "id": "lp_anchor",
+      "title": "许昌 假发主播招聘（许昌千丽工艺品）",
+      "publisher": "猎聘",
+      "date": "页面标注“90天前更新”，约2026年9月底",
+      "url": "https://www.liepin.com/job/1960852453.shtml",
+      "precision": "行业或媒体"
+    }
+  ],
+  "industryScale": [
+    {
+      "metric": "许昌发制品出口",
+      "value": 172,
+      "unit": "亿元人民币",
+      "period": "2025",
+      "yoy": "+4.9%",
+      "detail": "占许昌全市出口的80%；其中人发制假发出口161.6亿元，非人发制假发出口10.4亿元",
+      "precision": "官方/年报",
+      "sources": [
+        "xuchangCustoms25",
+        "mogoec"
+      ]
+    },
+    {
+      "metric": "许昌发制品进口",
+      "value": 47.1,
+      "unit": "亿元人民币",
+      "period": "2025",
+      "yoy": "+57%",
+      "detail": "占许昌全市进口的93.6%；统计未把进口额全部拆为原发",
+      "precision": "官方/年报",
+      "sources": [
+        "xuchangCustoms25",
+        "mogoec"
+      ]
+    },
+    {
+      "metric": "许昌发制品出口",
+      "value": 90.1,
+      "unit": "亿元人民币",
+      "period": "2026年上半年",
+      "yoy": "+10.4%",
+      "detail": "同期发制品进口25.5亿元，增长12.2%",
+      "precision": "官方/年报",
+      "sources": [
+        "xuchangH1_26"
+      ]
+    },
+    {
+      "metric": "许昌对主要贸易伙伴进出口",
+      "value": null,
+      "unit": "亿元人民币",
+      "period": "2025",
+      "detail": "美国102.7、尼日利亚30.9、缅甸26.0、印度17.9（含非发制品贸易）",
+      "precision": "官方/年报",
+      "sources": [
+        "xuchangCustoms25"
+      ]
+    },
+    {
+      "metric": "许昌假发全球市场份额",
+      "value": "60%以上",
+      "period": "2025",
+      "detail": "销往约120个国家和地区",
+      "precision": "行业或媒体",
+      "sources": [
+        "thepaper",
+        "baike"
+      ]
+    },
+    {
+      "metric": "许昌发制品相关企业与从业者",
+      "value": "4000余家企业，约30万人",
+      "period": "2024–2025",
+      "detail": "澎湃2025年报道写“近40万人”“12万多家网店”；业内人士预估许昌年销售规模500–600亿元",
+      "precision": "行业或媒体",
+      "sources": [
+        "baike",
+        "thepaper"
+      ]
+    },
+    {
+      "metric": "全球假发接发市场",
+      "value": 100.6,
+      "unit": "亿美元",
+      "period": "2024",
+      "detail": "报道引《2024年全球假发市场洞察报告》：预计2026年132.8亿美元，复合增长率16%",
+      "precision": "行业或媒体",
+      "sources": [
+        "thepaper"
+      ]
+    },
+    {
+      "metric": "全国发制品出口总额",
+      "value": null,
+      "period": "2025",
+      "detail": "未找到可核实的全国口径数字；河南发制品出口规模居全国各省市区第一",
+      "precision": "未公开",
+      "sources": []
+    },
+    {
+      "metric": "出口目的地结构",
+      "value": "北美约45%，非洲约35%",
+      "period": "2025年报所述",
+      "detail": "北美、非洲合计约占我国发制品出口总额80%；生产出口集中在河南、山东、湖南、安徽、广东，合计近90%以上，河南约占60%",
+      "precision": "官方/年报",
+      "sources": [
+        "rebecca25"
+      ]
+    }
+  ],
+  "chains": {
+    "humanHair": [
+      "原发收集（国内收发、印度/缅甸等进口）",
+      "原料集散与分拣分档（档发）",
+      "清洗、漂染",
+      "机制 / 手工钩织（递针）",
+      "造型、质检、包装",
+      "外贸 / 跨境电商 / 批发市场 / 国内渠道",
+      "终端消费者"
+    ],
+    "synthetic": [
+      "石化原料 → 化纤发丝（高温丝、仿真人发纤维、阻燃纤维）",
+      "染色（纺丝着色或后染）",
+      "机制为主，部分手工",
+      "造型、质检、包装",
+      "外贸 / 跨境电商 / 批发 / 国内渠道",
+      "终端消费者"
+    ]
+  },
+  "stages": [
+    {
+      "id": "raw",
+      "level": "上游",
+      "name": "原料：人发与化纤",
+      "summary": "人发含金量最高，来自国内收购和进口；化纤丝由企业自产或外购，成本远低于人发。",
+      "items": [
+        {
+          "name": "人发来源",
+          "detail": "主要来自印度、缅甸、柬埔寨等国（澎湃2025）；正宏工艺称主要来自印度、中国、缅甸、巴西（中新经纬2024）。2025年许昌对缅甸进出口26亿元、对印度17.9亿元，业内称其中主要是人发贸易。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper",
+            "zxw",
+            "xuchangCustoms25"
+          ]
+        },
+        {
+          "name": "印度原发出口政策",
+          "detail": "2025年2月印度将原始人发出口由“限制”改为“禁止”，离岸价每公斤65美元及以上的除外。",
+          "precision": "行业或媒体",
+          "sources": [
+            "mogoec",
+            "golucky"
+          ]
+        },
+        {
+          "name": "人发价格",
+          "detail": "正宏工艺称早期印度真发约100万元/吨，最高约180多万元/吨；25–28寸真发产品每公斤可过万元（2024年报道，较早口径）。瑞贝卡2025年报称人发原材料价格不断上涨。",
+          "precision": "行业或媒体",
+          "sources": [
+            "zxw",
+            "rebecca25"
+          ]
+        },
+        {
+          "name": "化纤发丝",
+          "detail": "瑞贝卡称自主研发的高档仿人发纤维打破日韩技术垄断；其化纤发丝工厂月产约300吨化纤原丝，大部分自用、其余外销（2024）。一公斤化纤发丝成本可低至20多元。子公司包括抚顺瑞华纤维、上海瑞贝卡纤维材料科技。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25",
+            "zxw"
+          ]
+        },
+        {
+          "name": "原料采购门槛",
+          "detail": "原料质量没有统一标准，采购靠手感和经验辨别长短比例，是行业门槛之一。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        }
+      ],
+      "companies": [
+        "瑞贝卡（自产化纤发丝）",
+        "鄄城原料购销商户",
+        "邵阳原料集散商户"
+      ],
+      "companyLinks": [
+        {
+          "name": "瑞贝卡（自产化纤发丝）",
+          "slug": "rebecca"
+        },
+        {
+          "name": "鄄城原料购销商户",
+          "slug": null
+        },
+        {
+          "name": "邵阳原料集散商户",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "id": "grading",
+      "level": "上游",
+      "name": "收集、分拣与档发",
+      "summary": "收来的头发按长度、发质分档，理顺方向（拉白），再清洗消毒。",
+      "items": [
+        {
+          "name": "档发",
+          "detail": "“档”是真人发特有的计量概念，描述头发长度组成与比例，如双头齐、通档、一档至五档；一档约两英寸。",
+          "precision": "行业或媒体",
+          "sources": [
+            "dangfa"
+          ]
+        },
+        {
+          "name": "鄄城",
+          "detail": "全国重要的人发原料购销集散地，2025年年加工档发5000吨。",
+          "precision": "行业或媒体",
+          "sources": [
+            "juancheng"
+          ]
+        },
+        {
+          "name": "邵阳",
+          "detail": "被称为中国最大的发制品原材料集散地。",
+          "precision": "行业或媒体",
+          "sources": [
+            "shaoyang25"
+          ]
+        },
+        {
+          "name": "工序",
+          "detail": "分拣整理（按长度发质分档、拉白、混丝）→ 清洗消毒。分拣是决定成品档次的第一道质量关。",
+          "precision": "行业或媒体",
+          "sources": [
+            "accio"
+          ]
+        }
+      ],
+      "companies": [
+        "菏泽北方发制品",
+        "菏泽奥斯卡发制品"
+      ],
+      "companyLinks": [
+        {
+          "name": "菏泽北方发制品",
+          "slug": null
+        },
+        {
+          "name": "菏泽奥斯卡发制品",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "id": "processing",
+      "level": "中游",
+      "name": "加工制造：漂染、机制、手工钩织",
+      "summary": "漂染定色后，机制缝制发帘或手工递针钩织，再造型、质检、包装。",
+      "items": [
+        {
+          "name": "漂染",
+          "detail": "按设计染色，黑发染浅需先褪色；硫酸、双氧水等涉污染环节在许昌可由政府建设的共用工厂处理。",
+          "precision": "行业或媒体",
+          "sources": [
+            "accio",
+            "thepaper"
+          ]
+        },
+        {
+          "name": "机制",
+          "detail": "机器缝制发帘再拼接，周期约10–20天；瑞贝卡一个两百多人的流水线车间一天可经手3000多套假发（2024）。",
+          "precision": "行业或媒体",
+          "sources": [
+            "accio",
+            "zxw"
+          ]
+        },
+        {
+          "name": "手工钩织/递针",
+          "detail": "一针一针把头发钩到内网上，手织递针全流程约50–60天；熟练手工艺人做一顶全头递针假发需5–7天。",
+          "precision": "行业或媒体",
+          "sources": [
+            "accio",
+            "zxw"
+          ]
+        },
+        {
+          "name": "工序数量",
+          "detail": "瑞贝卡称主要制作工艺有20道，细分近上百道环节。",
+          "precision": "行业或媒体",
+          "sources": [
+            "zxw"
+          ]
+        },
+        {
+          "name": "成本构成",
+          "detail": "瑞贝卡2025年发制品营业成本：直接材料53.96%，直接人工36.13%，制造费用9.91%。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25"
+          ]
+        },
+        {
+          "name": "工人收入",
+          "detail": "许昌一家约30人的小厂：农村女工淡季月薪五六千元，旺季七八千元（2025）。手工勾发师傅按每天约200元计（2024）。百科称高水平手织工月薪可达万元。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper",
+            "zxw",
+            "baike"
+          ]
+        }
+      ],
+      "companies": [
+        "瑞贝卡",
+        "青岛海森林",
+        "邵阳元泰实业",
+        "安徽鹏宇工艺品"
+      ],
+      "companyLinks": [
+        {
+          "name": "瑞贝卡",
+          "slug": "rebecca"
+        },
+        {
+          "name": "青岛海森林",
+          "slug": "seaforest"
+        },
+        {
+          "name": "邵阳元泰实业",
+          "slug": "yuantai"
+        },
+        {
+          "name": "安徽鹏宇工艺品",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "id": "auxiliary",
+      "level": "中游配套",
+      "name": "辅料、配件与设备",
+      "summary": "网帽、蕾丝、发夹、包装、缝纫与高针设备；部分辅料依赖进口。",
+      "items": [
+        {
+          "name": "网帽与蕾丝",
+          "detail": "内网分全手织、机织、前蕾丝（Lace Front）、仿头皮等；网帽软硬、发夹款式按客户要求选。",
+          "precision": "行业或媒体",
+          "sources": [
+            "accio",
+            "zxw"
+          ]
+        },
+        {
+          "name": "配件供应",
+          "detail": "许昌周边村落遍布假发工厂和配件超市；有企业从韩国进口原材料。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper",
+            "zxw"
+          ]
+        },
+        {
+          "name": "设备",
+          "detail": "高针机、平缝机；一家小厂起步设备投入二三十万元。",
+          "precision": "行业或媒体",
+          "sources": [
+            "zxw",
+            "thepaper"
+          ]
+        },
+        {
+          "name": "辅料企业名单与规模",
+          "detail": "未找到可核实的辅料企业营收数据。",
+          "precision": "未公开",
+          "sources": []
+        }
+      ],
+      "companies": [],
+      "companyLinks": []
+    },
+    {
+      "id": "factories",
+      "level": "中游",
+      "name": "OEM/ODM 工厂与家庭作坊",
+      "summary": "大量中小工厂和村级作坊，靠外协分工；许昌假发工厂中OEM模式约占60%。",
+      "items": [
+        {
+          "name": "OEM占比",
+          "detail": "许昌假发工厂中OEM模式占比达到60%（2025年报道）。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        },
+        {
+          "name": "小厂样本",
+          "detail": "起步投入几十万元，设备二三十万元，约30名员工，3–4人电商团队，平台费约占销售额6%。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        },
+        {
+          "name": "外协",
+          "detail": "爆单时可在各村找到外协工厂；规模企业也有外协工序。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper",
+            "zxw"
+          ]
+        },
+        {
+          "name": "境外产能",
+          "detail": "瑞贝卡在尼日利亚、加纳、柬埔寨、莫桑比克设4家生产型子公司；境内工厂主要做真人发等高附加值产品。年报称随国内成本上升，规模企业国内产能正逐步向国外转移。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25",
+            "rebecca26h1"
+          ]
+        }
+      ],
+      "companies": [
+        "瑞贝卡",
+        "许昌正宏工艺品",
+        "许昌龙盈实业",
+        "爱林发制品"
+      ],
+      "companyLinks": [
+        {
+          "name": "瑞贝卡",
+          "slug": "rebecca"
+        },
+        {
+          "name": "许昌正宏工艺品",
+          "slug": null
+        },
+        {
+          "name": "许昌龙盈实业",
+          "slug": null
+        },
+        {
+          "name": "爱林发制品",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "id": "wholesale",
+      "level": "下游",
+      "name": "批发市场与专业市场",
+      "summary": "广州美博城是国内线下假发交易的主要聚集地；许昌近年建设本土专业市场。",
+      "items": [
+        {
+          "name": "广州美博城",
+          "detail": "近百家发制品商家，大部分为许昌人开设。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        },
+        {
+          "name": "广州交易规模",
+          "detail": "广发会报道称广州跨境电商假发年交易额超60亿美元，近百家线下交易市场年营业额破百亿；广州本地生产企业规模较小，以加工和贴牌为主。",
+          "precision": "行业或媒体",
+          "sources": [
+            "guangzhou"
+          ]
+        },
+        {
+          "name": "许昌专业市场",
+          "detail": "许昌发博城（假发一条街）有二三十家门店，产品平均售价约1000元；另有许昌国际发制品交易市场。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        }
+      ],
+      "companies": [],
+      "companyLinks": []
+    },
+    {
+      "id": "trade",
+      "level": "下游",
+      "name": "外贸与海外批发",
+      "summary": "传统渠道是对接海外进口商、批发商和大客户的ODM/OEM；瑞贝卡称对美线下贴牌销售在下滑。",
+      "items": [
+        {
+          "name": "瑞贝卡销售模式",
+          "detail": "美洲：ODM/OEM传统业务 + 自主品牌线上线下零售；非洲：销售型子公司就地批发，或把原辅料销往境外生产型子公司就地生产销售；欧洲：子公司批发 + 线上。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25"
+          ]
+        },
+        {
+          "name": "客户集中度",
+          "detail": "瑞贝卡2025年前五名客户销售额占年度销售总额10.62%。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25"
+          ]
+        },
+        {
+          "name": "批发给大客户",
+          "detail": "界面引业内人士：批发业务利润率普遍偏低，外国零售买家越来越倾向直接通过阿里巴巴、1688找中小工厂。",
+          "precision": "行业或媒体",
+          "sources": [
+            "jiemian"
+          ]
+        }
+      ],
+      "companies": [
+        "瑞贝卡",
+        "青岛海森林",
+        "青岛乐达信息产业"
+      ],
+      "companyLinks": [
+        {
+          "name": "瑞贝卡",
+          "slug": "rebecca"
+        },
+        {
+          "name": "青岛海森林",
+          "slug": "seaforest"
+        },
+        {
+          "name": "青岛乐达信息产业",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "id": "crossborder",
+      "level": "下游",
+      "name": "跨境电商与品牌",
+      "summary": "跨境电商是过去十多年最大的渠道变量，也带来平台依赖。",
+      "items": [
+        {
+          "name": "品牌",
+          "detail": "OQ Hair、UNice、Luvme Hair、Alipearl 四个年销售额超10亿元的海外品牌，创始人多为许昌厂二代及创一代；OQ Hair 平均客单价约150美元。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        },
+        {
+          "name": "瑞贝卡线上",
+          "detail": "2025年线上销售收入占营业收入近40%；销售费用2.71亿元，同比增长19.96%。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25"
+          ]
+        },
+        {
+          "name": "平台依赖",
+          "detail": "小厂老板反映平台核价会把订单给更低价卖家，只能多平台经营。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        },
+        {
+          "name": "小额包裹",
+          "detail": "报道称美国对中国小额包裹免税于2025年5月2日取消，备货海外仓成为常见做法。",
+          "precision": "行业或媒体",
+          "sources": [
+            "golucky"
+          ]
+        }
+      ],
+      "companies": [
+        "OQ Hair",
+        "UNice",
+        "Luvme Hair",
+        "Alipearl",
+        "青岛美丽汀汀商贸"
+      ],
+      "companyLinks": [
+        {
+          "name": "瑞贝卡",
+          "slug": "rebecca"
+        },
+        {
+          "name": "OQ Hair",
+          "slug": null
+        },
+        {
+          "name": "UNice",
+          "slug": "longqi"
+        },
+        {
+          "name": "Luvme Hair",
+          "slug": null
+        },
+        {
+          "name": "Alipearl",
+          "slug": null
+        },
+        {
+          "name": "青岛美丽汀汀商贸",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "level": "下游",
+      "name": "国内零售与渠道",
+      "summary": "国内市场增长较快：电商、直播、门店和美发店渠道。",
+      "items": [
+        {
+          "name": "瑞贝卡国内",
+          "detail": "2025年国内销售收入3.25亿元，增长15.80%，占27.16%；境内拥有186家直营店和加盟店。2026年上半年国内假发业务1.15亿元，增长16.12%，新增门店21家。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25",
+            "rebecca26h1"
+          ]
+        },
+        {
+          "name": "天空树",
+          "detail": "2019年由许昌厂二代创立，一年卖出200万片假发片，2023年销售达5亿元，天猫、抖音类目第一。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        },
+        {
+          "name": "美发店渠道",
+          "detail": "一家许昌工厂60%以上的货供给国内美发店，合作伙伴5000家。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        },
+        {
+          "name": "国内增速",
+          "detail": "报道称国内假发市场连续六年保持20%以上增速。",
+          "precision": "行业或媒体",
+          "sources": [
+            "thepaper"
+          ]
+        }
+      ],
+      "companies": [
+        "瑞贝卡",
+        "天空树",
+        "海森林（国内直营门店）"
+      ],
+      "companyLinks": [
+        {
+          "name": "瑞贝卡",
+          "slug": "rebecca"
+        },
+        {
+          "name": "天空树",
+          "slug": "skytree"
+        },
+        {
+          "name": "海森林（国内直营门店）",
+          "slug": "seaforest"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "level": "支撑",
+      "name": "物流与贸易服务",
+      "summary": "航空运输占比高，跨境专线、海外仓和保税仓配套。",
+      "items": [
+        {
+          "name": "运输方式",
+          "detail": "2025年许昌以航空运输方式进出口166.2亿元，占62.6%；水路92.8亿元，占35%。",
+          "precision": "官方/年报",
+          "sources": [
+            "xuchangCustoms25"
+          ]
+        },
+        {
+          "name": "跨境物流",
+          "detail": "圆通在鄄城设供应链服务中心，近200家发制品企业接入速卖通和亚马逊；鄄城2025年建成公用型保税仓库。",
+          "precision": "行业或媒体",
+          "sources": [
+            "yto",
+            "juancheng"
+          ]
+        },
+        {
+          "name": "海外仓",
+          "detail": "瑞贝卡在亚特兰大自建智慧仓储中心（媒体报道）。",
+          "precision": "行业或媒体",
+          "sources": [
+            "golucky"
+          ]
+        }
+      ],
+      "companies": [
+        "圆通国际"
+      ],
+      "companyLinks": [
+        {
+          "name": "圆通国际",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "id": "endmarkets",
+      "level": "终端",
+      "name": "终端市场",
+      "summary": "北美、非洲是前两大出口目的地；国内是全球第三大发制品市场。",
+      "items": [
+        {
+          "name": "北美",
+          "detail": "美国非裔女性是全球最具消费能力的发制品消费者；约占我国发制品出口45%。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25"
+          ]
+        },
+        {
+          "name": "非洲",
+          "detail": "全球第二大消费市场，约占我国出口35%；邵阳元泰称非洲一顶假发约50–300美元。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25",
+            "shaoyang25"
+          ]
+        },
+        {
+          "name": "欧洲",
+          "detail": "行业发源地，西欧市场成熟、消费群体稳定。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25"
+          ]
+        },
+        {
+          "name": "日本、韩国",
+          "detail": "列为我国发制品主要出口国；韩国在上世纪八九十年代把代工转移到中国。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25",
+            "thepaper"
+          ]
+        },
+        {
+          "name": "国内",
+          "detail": "全球第三大发制品市场；需求来自老龄化、脱发和年轻时尚消费。",
+          "precision": "官方/年报",
+          "sources": [
+            "rebecca25",
+            "thepaper"
+          ]
+        }
+      ],
+      "companies": [],
+      "companyLinks": []
+    }
+  ],
+  "clusters": [
+    {
+      "id": "xuchang",
+      "name": "河南许昌",
+      "lat": 34.04,
+      "lng": 113.85,
+      "specialty": "全产业链综合基地，人发与化纤并重，跨境电商品牌集中",
+      "facts": [
+        "2025年发制品出口172亿元，进口47.1亿元",
+        "2026年上半年发制品出口90.1亿元，同比增长10.4%",
+        "4000余家企业，约30万人从业",
+        "全球市场份额60%以上"
+      ],
+      "precision": "官方/年报",
+      "sources": [
+        "xuchangCustoms25",
+        "xuchangH1_26",
+        "baike"
+      ]
+    },
+    {
+      "id": "ligezhuang",
+      "name": "山东青岛胶州李哥庄",
+      "lat": 36.36,
+      "lng": 120.03,
+      "specialty": "以人发为原料，主打高端发套、发帘、发块",
+      "facts": [
+        "300多家发制品企业",
+        "年产值35亿元",
+        "称占据全球高端假发市场超过40%",
+        "远销欧美日韩"
+      ],
+      "precision": "官方/年报",
+      "sources": [
+        "ligezhuang",
+        "jiemian"
+      ]
+    },
+    {
+      "id": "juancheng",
+      "name": "山东菏泽鄄城",
+      "lat": 35.56,
+      "lng": 115.51,
+      "specialty": "人发原料购销集散地，高端接发",
+      "facts": [
+        "近千家发制品经营主体，规上企业超百家",
+        "年加工档发5000吨，年产发制品3000余万件",
+        "接发类产品称占全球70%、全国90%市场份额",
+        "2026年上半年人发产业进出口总额突破17亿元"
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "juancheng"
+      ]
+    },
+    {
+      "id": "shaoyang",
+      "name": "湖南邵阳",
+      "lat": 27.24,
+      "lng": 111.47,
+      "specialty": "原材料集散，面向非洲市场的化纤与人发产品",
+      "facts": [
+        "被称为中国最大的发制品原材料集散地、第二大发制品生产基地",
+        "全产业链企业近100家，3000多个品种",
+        "非洲市场份额：2025年报道称超三成，2023年报道称约60%（口径不一）",
+        "2023年报道：注册企业115家，从业人员超过15万人"
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "shaoyang25",
+        "shaoyang23"
+      ]
+    },
+    {
+      "id": "taihe",
+      "name": "安徽阜阳太和马集",
+      "lat": 33.16,
+      "lng": 115.62,
+      "specialty": "从原料粗加工转向成品，非洲市场",
+      "facts": [
+        "被称为全国发制品四大基地之一",
+        "2024年55家规上企业产值21.42亿元，税收1.27亿元",
+        "2024年出口总额1.2亿美元",
+        "马集镇近2万人从事毛发行业，带动周边近6万人就业"
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "taihe"
+      ]
+    },
+    {
+      "id": "guangzhou",
+      "name": "广东广州",
+      "lat": 23.13,
+      "lng": 113.26,
+      "specialty": "批发与跨境电商交易枢纽，本地生产规模较小",
+      "facts": [
+        "美博城近百家发制品商家，大部分为许昌人开设",
+        "报道称跨境电商假发年交易额超60亿美元",
+        "举办广州国际发制品博览会（广发会）"
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "thepaper",
+        "guangzhou"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "name": "瑞贝卡（600439）",
+      "cluster": "许昌",
+      "stages": [
+        "raw",
+        "processing",
+        "factories",
+        "trade",
+        "crossborder",
+        "domestic"
+      ],
+      "figures": [
+        {
+          "metric": "营业收入",
+          "value": "12.93亿元",
+          "period": "2025",
+          "note": "同比+4.38%"
+        },
+        {
+          "metric": "归母净利润",
+          "value": "-8190万元",
+          "period": "2025",
+          "note": "连续第二年亏损"
+        },
+        {
+          "metric": "营业收入",
+          "value": "6.44亿元",
+          "period": "2026年上半年",
+          "note": "同比+7.73%；归母净利润449.7万元，同比-52.03%，因汇兑损失3874.76万元"
+        },
+        {
+          "metric": "员工",
+          "value": "7823人",
+          "period": "2025年末",
+          "note": "生产人员6648，销售人员576，技术人员499"
+        },
+        {
+          "metric": "境外子公司",
+          "value": "12家",
+          "period": "2025",
+          "note": "8家销售型，4家生产型（尼日利亚、加纳、柬埔寨、莫桑比克）"
+        }
+      ],
+      "precision": "官方/年报",
+      "sources": [
+        "rebecca25",
+        "rebecca26h1"
+      ],
+      "slug": "rebecca"
+    },
+    {
+      "name": "青岛海森林发制品集团",
+      "cluster": "青岛",
+      "stages": [
+        "processing",
+        "trade",
+        "domestic"
+      ],
+      "figures": [
+        {
+          "metric": "年销售额",
+          "value": "8亿至9亿元",
+          "period": "2025年报道",
+          "note": "公司披露口径"
+        },
+        {
+          "metric": "员工",
+          "value": "1200多人",
+          "period": "2025年报道",
+          "note": "6家控股发制品工厂"
+        },
+        {
+          "metric": "上市进展",
+          "value": "2025年9月重启A股主板上市辅导备案",
+          "period": "2025",
+          "note": ""
+        }
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "jiemian",
+        "hailin"
+      ],
+      "slug": "seaforest"
+    },
+    {
+      "name": "邵阳元泰实业",
+      "cluster": "邵阳",
+      "stages": [
+        "factories",
+        "trade"
+      ],
+      "figures": [
+        {
+          "metric": "对非出口销售额",
+          "value": "约2500万美元",
+          "period": "2024",
+          "note": "80%出口非洲，在南非、尼日利亚、坦桑尼亚有门店"
+        }
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "shaoyang25"
+      ],
+      "slug": "yuantai"
+    },
+    {
+      "name": "安徽鹏宇工艺品",
+      "cluster": "太和",
+      "stages": [
+        "processing"
+      ],
+      "figures": [
+        {
+          "metric": "年产值",
+          "value": "接近1亿元",
+          "period": "2025年报道",
+          "note": "从原料供应转向成品和自有品牌"
+        }
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "taihe"
+      ],
+      "slug": null
+    },
+    {
+      "name": "天空树",
+      "cluster": "许昌",
+      "stages": [
+        "domestic"
+      ],
+      "figures": [
+        {
+          "metric": "销售额",
+          "value": "5亿元",
+          "period": "2023",
+          "note": "一年卖出200万片假发片"
+        }
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "thepaper"
+      ],
+      "slug": "skytree"
+    },
+    {
+      "name": "OQ Hair / UNice / Luvme Hair / Alipearl",
+      "cluster": "许昌",
+      "stages": [
+        "crossborder"
+      ],
+      "figures": [
+        {
+          "metric": "年销售额",
+          "value": "各超10亿元",
+          "period": "2025年报道",
+          "note": ""
+        }
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "thepaper"
+      ],
+      "slug": null
+    },
+    {
+      "name": "爱林发制品（许昌瑞宇）",
+      "cluster": "许昌",
+      "stages": [
+        "factories",
+        "crossborder"
+      ],
+      "figures": [
+        {
+          "metric": "年产值",
+          "value": "1.5亿元左右",
+          "period": "招聘页公司介绍",
+          "note": "工贸一体，400多人"
+        }
+      ],
+      "precision": "行业或媒体",
+      "sources": [
+        "zl_mgr"
+      ],
+      "slug": null
+    }
+  ],
+  "margins": {
+    "rebecca2025ByProduct": [
+      {
+        "product": "工艺发条（人发）",
+        "revenueWan": 30127.29,
+        "grossMargin": 50.26,
+        "yoyPp": 28.6
+      },
+      {
+        "product": "化纤发条",
+        "revenueWan": 37124.32,
+        "grossMargin": 22.85,
+        "yoyPp": -2.91
+      },
+      {
+        "product": "化纤假发",
+        "revenueWan": 12489.37,
+        "grossMargin": 26.21,
+        "yoyPp": 3.58
+      },
+      {
+        "product": "人发假发",
+        "revenueWan": 27930.45,
+        "grossMargin": 56.81,
+        "yoyPp": 9.81
+      },
+      {
+        "product": "阻燃纤维",
+        "revenueWan": 11574.43,
+        "grossMargin": 21.7,
+        "yoyPp": -1.93
+      }
+    ],
+    "rebecca2025ByRegion": [
+      {
+        "region": "美洲",
+        "revenueWan": 46293.53,
+        "grossMargin": 40.28
+      },
+      {
+        "region": "欧洲",
+        "revenueWan": 8804.92,
+        "grossMargin": 38.18
+      },
+      {
+        "region": "非洲",
+        "revenueWan": 30002.85,
+        "grossMargin": 20.74
+      },
+      {
+        "region": "国内",
+        "revenueWan": 32527.26,
+        "grossMargin": 51.25
+      }
+    ],
+    "rebecca2025CostStructure": {
+      "directMaterial": 53.96,
+      "directLabor": 36.13,
+      "manufacturingOverhead": 9.91
+    },
+    "rebecca2025MainBusinessGrossMarginComputed": {
+      "value": 37.97,
+      "precision": "估算",
+      "note": "由年报五项主营产品收入与成本合计计算"
+    },
+    "rebecca2026H1GrossMarginComputed": {
+      "value": 40.05,
+      "precision": "估算",
+      "note": "由半年报营业收入与营业成本计算"
+    },
+    "valueChainNotes": [
+      {
+        "point": "人发产品毛利率明显高于化纤产品",
+        "precision": "官方/年报",
+        "sources": [
+          "rebecca25"
+        ]
+      },
+      {
+        "point": "国内销售毛利率高于境外市场",
+        "precision": "官方/年报",
+        "sources": [
+          "rebecca25"
+        ]
+      },
+      {
+        "point": "媒体观点：利润更多流向掌握原料的上游、海外渠道商和跨境电商品牌，单纯加工贴牌较难赚钱",
+        "precision": "行业或媒体",
+        "sources": [
+          "golucky"
+        ]
+      },
+      {
+        "point": "业内人士：批发业务利润率普遍偏低",
+        "precision": "行业或媒体",
+        "sources": [
+          "jiemian"
+        ]
+      },
+      {
+        "point": "手工真人发：单是钩发环节手工成本至少1000元，成品最高卖到一两万元（2024年个案）",
+        "precision": "行业或媒体",
+        "sources": [
+          "zxw"
+        ]
+      }
+    ],
+    "gaps": [
+      "原料贸易商、辅料商、批发档口、海外零售商的毛利率未找到公开数据",
+      "跨境品牌自有渠道的毛利率未公开"
+    ],
+    "sources": [
+      "rebecca25",
+      "rebecca26h1"
+    ]
+  },
+  "salesRoles": [
+    {
+      "role": "外贸业务员 / 国际站业务员",
+      "stage": "trade",
+      "postings": [
+        {
+          "title": "阿里国际站假发业务员",
+          "company": "许昌丽慕工艺品",
+          "pay": "3000-5000元/月",
+          "source": "zl_waimao"
+        },
+        {
+          "title": "国际站外贸业务员（要求了解人发产品）",
+          "company": "许昌浩艺工艺品",
+          "pay": "4000-8000元/月",
+          "source": "zl_waimao"
+        },
+        {
+          "title": "阿里国际站运营业务员",
+          "company": "许昌丽慕工艺品",
+          "pay": "5000-10000元/月",
+          "source": "zl_yunying"
+        }
+      ],
+      "date": "2026-12",
+      "assessment": {
+        "repeat": "中：海外批发客户会返单，但买家可直接找工厂",
+        "profit": "偏低：批发利润普遍偏低",
+        "support": "中：工厂跟单支持",
+        "transferable": "中：英语、平台运营和客户开发能力可迁移",
+        "verdict": "入门容易，收入上限取决于提成和客户积累"
+      }
+    },
+    {
+      "role": "驻外 / 大客户代表",
+      "stage": "trade",
+      "postings": [
+        {
+          "title": "假发驻非洲负责人",
+          "company": "禹州市源之秀工艺品",
+          "pay": "1.3-1.6万元/月",
+          "source": "zl_waimao"
+        }
+      ],
+      "date": "2026-12",
+      "assessment": {
+        "repeat": "高：非洲批发和门店是持续补货生意",
+        "profit": "偏低：瑞贝卡非洲市场毛利率20.74%",
+        "support": "中",
+        "transferable": "高：海外市场和渠道经验",
+        "verdict": "收入较高，但需要驻外，市场受汇率和消费力影响"
+      }
+    },
+    {
+      "role": "跨境电商运营（亚马逊、TikTok、速卖通、Temu）",
+      "stage": "crossborder",
+      "postings": [
+        {
+          "title": "假发跨境电商运营",
+          "company": "许昌美锦发制品",
+          "pay": "5000-10000元/月",
+          "source": "zl_dianshang"
+        },
+        {
+          "title": "美区 TikTok 运营(真人发/假发类目)",
+          "company": "许昌盛润发饰品",
+          "pay": "5000-10000元/月",
+          "source": "zl_yunying"
+        },
+        {
+          "title": "亚马逊运营/店长（假发）",
+          "company": "许昌瑞宇管理",
+          "pay": "5000-10000元/月",
+          "source": "zl_dianshang"
+        },
+        {
+          "title": "Facebook广告投放（假发品类方向)",
+          "company": "未逐条核对",
+          "pay": "8000-15000元/月",
+          "source": "zl_dianshang"
+        },
+        {
+          "title": "跨境电商运营经理（部门负责人）假发",
+          "company": "许昌瑞宇/爱林发制品",
+          "pay": "未公开数额，底薪+部门利润分成",
+          "source": "zl_mgr"
+        }
+      ],
+      "date": "2026-12",
+      "assessment": {
+        "repeat": "高：面向消费者，复购靠款式和内容",
+        "profit": "分化：品牌方较好，平台核价压缩中小卖家",
+        "support": "中：工厂和供应链在本地",
+        "transferable": "高：平台运营能力可迁移到其他品类",
+        "verdict": "增长快、岗位多，但依赖平台规则"
+      }
+    },
+    {
+      "role": "国内电商运营",
+      "stage": "domestic",
+      "postings": [
+        {
+          "title": "国内平台电商运营（假发）",
+          "company": "未逐条核对",
+          "pay": "4000-8000元/月",
+          "source": "zl_dianshang"
+        },
+        {
+          "title": "资深天猫/拼多多假发运营",
+          "company": "许昌风笙文化传播（天空树等品牌）",
+          "pay": "7000-14000元/月；详情页写无责底薪5k-8k，综合7k-2w",
+          "source": "zl_tmall"
+        }
+      ],
+      "date": "2026-12",
+      "assessment": {
+        "repeat": "中高",
+        "profit": "较好：瑞贝卡国内毛利率51.25%",
+        "support": "中",
+        "transferable": "高",
+        "verdict": "国内市场增长较快，适合积累品牌运营经验"
+      }
+    },
+    {
+      "role": "直播主播",
+      "stage": "domestic",
+      "postings": [
+        {
+          "title": "tiktok主播",
+          "company": "许昌风笙文化传播",
+          "pay": "1-1.5万元/月",
+          "source": "zl_dianshang"
+        },
+        {
+          "title": "假发主播",
+          "company": "许昌千丽工艺品",
+          "pay": "标题15-30k；描述写4000+3%提成，到手15000+",
+          "source": "lp_anchor"
+        }
+      ],
+      "date": "2026年9–12月",
+      "assessment": {
+        "repeat": "中",
+        "profit": "取决于直播间",
+        "support": "中",
+        "transferable": "中",
+        "verdict": "收入与个人表现强相关，形象条件要求特殊"
+      }
+    },
+    {
+      "role": "原料采购",
+      "stage": "raw",
+      "postings": [
+        {
+          "title": "采购（假发）",
+          "company": "青岛美丽汀汀商贸",
+          "pay": "基础薪资5K—7K + 绩效 + 降本提成",
+          "source": "zl_buy"
+        }
+      ],
+      "date": "2026-12",
+      "assessment": {
+        "repeat": "—",
+        "profit": "—",
+        "support": "—",
+        "transferable": "高：原料判断经验稀缺",
+        "verdict": "不是销售岗，但掌握原料经验的人在链条中议价能力强"
+      }
+    },
+    {
+      "role": "批发档口销售",
+      "stage": "wholesale",
+      "postings": [],
+      "date": "",
+      "payNote": "未找到公开招聘薪资",
+      "assessment": {
+        "repeat": "中",
+        "profit": "偏低",
+        "support": "低",
+        "transferable": "低到中",
+        "verdict": "数据不足，暂不评价收入"
+      }
+    }
+  ],
+  "salesCriteria": [
+    "客户会不会年年再买",
+    "业务线赚不赚钱、在不在增长",
+    "身边有没有售前、交付等团队配合",
+    "做几年能留下什么行业知识和客户关系"
+  ],
+  "risks": [
+    {
+      "risk": "美国关税与贸易政策",
+      "detail": "瑞贝卡2025年报提示美国关税政策影响；媒体梳理2026年美国关税规则多次变化，7月24日后以301关税接替，报道称中国被放在12.5%一档。具体适用税率需以海关归类为准。",
+      "sources": [
+        "rebecca25",
+        "golucky"
+      ],
+      "precision": "行业或媒体"
+    },
+    {
+      "risk": "境外产能转移",
+      "detail": "瑞贝卡年报：国内生产制造成本上升，规模企业国内产能正逐步向国外转移；公司通过把部分产能转向非洲和柬埔寨工厂降低成本。",
+      "sources": [
+        "rebecca25",
+        "rebecca26h1"
+      ],
+      "precision": "官方/年报"
+    },
+    {
+      "risk": "平台依赖",
+      "detail": "平台掌握流量并核价，中小卖家订单碎片化；瑞贝卡线上占比提升推高销售费用。",
+      "sources": [
+        "thepaper",
+        "rebecca25"
+      ],
+      "precision": "行业或媒体"
+    },
+    {
+      "risk": "原材料价格",
+      "detail": "人发原材料价格上涨；印度限制原发出口；原料采购依赖经验。",
+      "sources": [
+        "rebecca25",
+        "mogoec",
+        "thepaper"
+      ],
+      "precision": "官方/年报"
+    },
+    {
+      "risk": "汇率与非洲市场波动",
+      "detail": "瑞贝卡2026年上半年因美元兑人民币贬值产生汇兑损失3874.76万元；非洲市场受当地货币贬值影响。",
+      "sources": [
+        "rebecca26h1",
+        "rebecca25"
+      ],
+      "precision": "官方/年报"
+    }
+  ],
+  "gaps": [
+    "全国发制品出口总额（2025、2026）未找到可核实来源",
+    "原料贸易、辅料、批发档口、海外零售环节的毛利率未公开",
+    "批发档口销售薪资未找到公开招聘数据",
+    "邵阳在非洲市场的份额，2023年与2025年报道口径不一",
+    "许昌从业人数有约30万和近40万两种说法"
+  ],
+  "atlasCompanies": [
+    {
+      "slug": "rebecca",
+      "name": "瑞贝卡",
+      "role": "全产业链上市龙头"
+    },
+    {
+      "slug": "seaforest",
+      "name": "青岛海森林",
+      "role": "制造与出口，上市辅导中"
+    },
+    {
+      "slug": "longqi",
+      "name": "许昌龙祁 / UNice",
+      "role": "跨境电商品牌运营"
+    },
+    {
+      "slug": "skytree",
+      "name": "天空树",
+      "role": "国内假发片品牌"
+    },
+    {
+      "slug": "yuantai",
+      "name": "邵阳元泰",
+      "role": "面向非洲的制造与出口"
+    }
+  ]
+}

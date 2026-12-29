@@ -1,0 +1,28 @@
+---
+import "../styles/global.css";
+import CompanyNav from "../components/CompanyNav.astro";
+import type { Company } from "../data/schema";
+
+interface Props {
+  title: string;
+  companies: Company[];
+  active: string;
+}
+
+const { title, companies, active } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>{title}</title>
+  </head>
+  <body>
+    <CompanyNav companies={companies} active={active} />
+    <div class="wrap">
+      <slot />
+    </div>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+---
+import type { Company } from "../data/schema";
+import { loadSite } from "../data/load";
+import { companyHref } from "../lib/paths";
+import { citiesOf, fmtNum, paySummary, profitText } from "../lib/format";
+import AccuracyBadge from "./AccuracyBadge.astro";
+
+interface Props {
+  companies: Company[];
+}
+const { companies } = Astro.props;
+const site = loadSite();
+---
+<section class="panel" id="cmpPanel">
+  <h2>7 家公司横向对比</h2>
+  <p class="lead">{site.compare_lead}</p>
+  <div class="cmp-wrap">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th>公司</th>
+          <th>行业 / 总部</th>
+          <th>最新营收与利润率</th>
+          <th>全球人数 / 中国区人数</th>
+          <th>中国区薪资参考</th>
+          <th>整体工作强度</th>
+          <th>中国城市分布</th>
+          <th>官方招聘入口</th>
+        </tr>
+      </thead>
+      <tbody>
+        {companies.map((c) => {
+          if (c.compare) {
+            const hw = c.compare;
+            return (
+              <tr>
+                <td class="co">
+                  <a href={companyHref(c.id)}>{c.name_zh} {c.name_en}</a>
+                  <span class="sub2">{hw.own}</span>
+                </td>
+                <td>{hw.industry}<span class="sub2">{hw.hq}</span></td>
+                <td>
+                  {hw.rev}
+                  <span class="sub2">{hw.fy} · {hw.margin} <AccuracyBadge label="官方年报" /></span>
+                </td>
+                <td>
+                  全球：{hw.global} <AccuracyBadge label={hw.globalAcc} />
+                  <span class="sub2">中国区：{hw.china} <AccuracyBadge label={hw.chinaAcc} /></span>
+                </td>
+                <td>{hw.pay}</td>
+                <td>{hw.wi} <AccuracyBadge label="职场公开反馈" /></td>
+                <td>{hw.cities}</td>
+                <td><a href={hw.careers} target="_blank" rel="noopener">{hw.careers_label}</a></td>
+              </tr>
+            );
+          }
+          const p = profitText(c);
+          const hc = c.headcount as {
+            company_wide: { value: unknown; accuracy: string };
+            china?: { value?: unknown; accuracy?: string; platform_hint?: string };
+          };
+          const cw = hc.company_wide;
+          const cn = hc.china || {};
+          const chinaComp = (c.compensation as { china?: { accuracy?: string } }).china || {};
+          const wi = c.work_intensity as { overall: { rating: string; rationale: string } };
+          const parent = (c.financials as { parent_context?: { parent?: string; sales?: string } }).parent_context || {};
+          return (
+            <tr>
+              <td class="co">
+                <a href={companyHref(c.id)}>{c.name_zh} {c.name_en}</a>
+                <span class="sub2">{c.ownership}</span>
+              </td>
+              <td>{c.industry}<span class="sub2">{c.country_hq}</span></td>
+              {p ? (
+                <td>
+                  {p.rev}
+                  <span class="sub2">
+                    {p.fy} · {p.cur}
+                    {p.op ? ` · 营业利润率 ${p.op}` : ""}
+                    {p.np ? ` · ${p.np}` : ""}
+                    {" "}<AccuracyBadge label="官方年报" />
+                  </span>
+                </td>
+              ) : (
+                <td>
+                  未公开 <AccuracyBadge label="未公开" />
+                  <span class="sub2">{parent.parent ? `母公司 ${parent.parent}：${parent.sales || "收入未公开"}` : ""}</span>
+                </td>
+              )}
+              <td>
+                全球：{typeof cw.value === "number" ? `${fmtNum(cw.value)} 人` : String(cw.value)} <AccuracyBadge label={cw.accuracy} />
+                <span class="sub2">
+                  中国区：{cn.value == null ? "未公开" : typeof cn.value === "number" ? `${fmtNum(cn.value)} 人` : String(cn.value)}
+                  {" "}<AccuracyBadge label={cn.accuracy} />
+                  {cn.platform_hint ? `（${cn.platform_hint}）` : ""}
+                </span>
+              </td>
+              <td>{paySummary(c)} <AccuracyBadge label={chinaComp.accuracy} /></td>
+              <td>
+                <span class="wi">强度：{wi.overall.rating}</span> <AccuracyBadge label="职场公开反馈" />
+                <span class="sub2">{wi.overall.rationale}</span>
+              </td>
+              <td>{citiesOf(c)}</td>
+              <td>
+                <a href={c.careers_url} target="_blank" rel="noopener">招聘入口</a>
+                {c.careers_url_user_provided && <span class="sub2">mvc.wiley.cn 是科研资讯站，不是招聘页</span>}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+  <div class="callout"><strong>核实提示：</strong>{site.verify_note}</div>
+</section>

@@ -1,0 +1,628 @@
+{
+  "id": "wiley",
+  "name_zh": "威立（约翰威立）",
+  "name_en": "Wiley (John Wiley & Sons)",
+  "country_hq": "美国新泽西州霍博肯",
+  "industry": "学术出版、科研内容与学习服务",
+  "ownership": "上市公司，纽约证券交易所 WLY",
+  "listed": true,
+  "one_liner": "有 200 多年历史的学术出版商，主要收入来自科研期刊和出版，另一部分来自学术与专业学习产品。",
+  "user_notes": [
+    {
+      "note": "北京、上海、武汉有岗位",
+      "verified": "Wiley 中国联系页列出北京总部和上海分公司；猎聘在招职位有武汉江岸区的“助理学术出版人”，北京、上海有学术主编岗位"
+    },
+    {
+      "note": "混合办公，每年 6—8 月周五只工作半天，冥想与健身课程，在线图书馆",
+      "verified": "10-K 提到 Global Work Model：数字化远程办公结合有目的的线下协作。夏季周五半天、冥想健身和图书馆福利未在官方页面核实"
+    },
+    {
+      "note": "用户提供的链接 mvc.wiley.cn",
+      "verified": "该网站是 MaterialsViews China 科研资讯社区，不是招聘页面；官方招聘入口为 https://www.wiley.com/en-us/about-us/careers/"
+    }
+  ],
+  "org_tree": {
+    "id": "wiley-root",
+    "name": "Wiley",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "全球学术出版与学习公司，FY2026 分为 Research 和 Learning 两个业务板块。",
+    "scale": [
+      "FY2026（截至 2026-04-30）收入 16.77 亿美元",
+      "员工约 4,500 人（2026-04-30）"
+    ],
+    "source": [
+      {
+        "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+        "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+      },
+      {
+        "title": "John Wiley & Sons Form 10-K FY2026",
+        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000107140/7e9bd077-29bf-47c1-bcde-dc9d8fb207e9.pdf"
+      }
+    ],
+    "children": [
+      {
+        "id": "wiley-research",
+        "name": "科研板块（Research）",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "最大板块，出版科研期刊和图书，提供开放获取、AI 内容授权等服务。",
+        "scale": [
+          "FY2026 收入 11.30 亿美元，占 67.4%",
+          "调整后 EBITDA 利润率 33.2%"
+        ],
+        "source": [
+          {
+            "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+            "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+          }
+        ],
+        "children": [
+          {
+            "id": "wiley-rp",
+            "name": "科研出版（Research Publishing）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "期刊和图书出版，包括订阅、开放获取和 AI 授权。出版中心包括中国、印度、英国、美国、德国、澳大利亚。",
+            "scale": [
+              "FY2026 收入 9.66 亿美元，占 57.6%"
+            ],
+            "roles": [
+              "学术主编/副主编",
+              "编辑",
+              "出版运营"
+            ],
+            "source": [
+              {
+                "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+                "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+              },
+              {
+                "title": "John Wiley & Sons Form 10-K FY2026",
+                "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000107140/7e9bd077-29bf-47c1-bcde-dc9d8fb207e9.pdf"
+              }
+            ],
+            "children": [
+              {
+                "id": "wiley-rp-edit",
+                "name": "期刊编辑与同行评审管理",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "学术主编负责期刊选题、约稿和同行评审流程。",
+                "roles": [
+                  "学术主编",
+                  "副主编"
+                ],
+                "source": [
+                  {
+                    "title": "猎聘：约翰威立商务服务（北京）有限公司招聘信息",
+                    "url": "https://www.liepin.com/company-jobs/8405679/"
+                  }
+                ]
+              },
+              {
+                "id": "wiley-rp-author",
+                "name": "作者服务与出版运营",
+                "type": "internal",
+                "level": 3,
+                "category": "business",
+                "conf": "public",
+                "plain": "协助作者投稿、修改和发表后的传播。",
+                "roles": [
+                  "助理学术出版人（作者成功）"
+                ],
+                "source": [
+                  {
+                    "title": "猎聘：约翰威立商务服务（北京）有限公司招聘信息",
+                    "url": "https://www.liepin.com/company-jobs/8405679/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "wiley-rs",
+            "name": "科研解决方案（Research Solutions）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "面向科研机构和合作伙伴的服务，FY2026 受招聘市场疲软影响有所下滑。",
+            "scale": [
+              "FY2026 收入 1.64 亿美元，占 9.8%"
+            ],
+            "source": [
+              {
+                "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+                "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiley-learning",
+        "name": "学习板块（Learning）",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "面向学生和专业人士的教材、数字课程、评估和认证。",
+        "scale": [
+          "FY2026 收入 5.47 亿美元，占 32.6%",
+          "调整后 EBITDA 利润率 38.0%"
+        ],
+        "source": [
+          {
+            "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+            "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+          }
+        ],
+        "children": [
+          {
+            "id": "wiley-acad",
+            "name": "学术（Academic）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "高校教材和数字学习产品。",
+            "scale": [
+              "FY2026 收入 3.19 亿美元，占 19.0%"
+            ],
+            "source": [
+              {
+                "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+                "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+              }
+            ]
+          },
+          {
+            "id": "wiley-prof",
+            "name": "专业（Professional）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "专业类图书、评估与培训。",
+            "scale": [
+              "FY2026 收入 2.28 亿美元，占 13.6%"
+            ],
+            "source": [
+              {
+                "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+                "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiley-func",
+        "name": "集团共享服务",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "未分摊到板块的共享服务成本，包括技术、财务、人力等。",
+        "scale": [
+          "FY2026 调整后集团费用 1.53 亿美元"
+        ],
+        "source": [
+          {
+            "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+            "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+          }
+        ],
+        "children": [
+          {
+            "id": "wiley-ai",
+            "name": "AI 与数据分析",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "2026 年 1 月新设首席 AI 与数据分析官，推动面向 AI 开发者的内容授权和数据产品；FY2026 AI 收入 4,900 万美元（+23%）。",
+            "source": [
+              {
+                "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+                "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiley-cn",
+        "name": "中国区",
+        "type": "group",
+        "level": 1,
+        "category": "china",
+        "conf": "official",
+        "plain": "中国团队负责期刊出版、作者服务、销售和客户服务等。",
+        "source": [
+          {
+            "title": "Wiley 中国：联系我们（北京总部、上海分公司）",
+            "url": "https://www.wiley.com/WileyCDA/Section/id-403900.html"
+          },
+          {
+            "title": "John Wiley & Sons Form 10-K FY2026",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000107140/7e9bd077-29bf-47c1-bcde-dc9d8fb207e9.pdf"
+          }
+        ],
+        "children": [
+          {
+            "id": "wiley-cn-bj",
+            "name": "约翰威立商务服务（北京）有限公司（北京总部）",
+            "type": "company",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "北京朝阳区太阳宫中路 12A 号太阳宫大厦。",
+            "source": [
+              {
+                "title": "Wiley 中国：联系我们（北京总部、上海分公司）",
+                "url": "https://www.wiley.com/WileyCDA/Section/id-403900.html"
+              }
+            ]
+          },
+          {
+            "id": "wiley-cn-sh",
+            "name": "上海分公司 / 威立信息科技（上海）有限公司",
+            "type": "company",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "上海浦东新区商城路 506 号新梅联合广场。",
+            "source": [
+              {
+                "title": "Wiley 中国：联系我们（北京总部、上海分公司）",
+                "url": "https://www.wiley.com/WileyCDA/Section/id-403900.html"
+              },
+              {
+                "title": "John Wiley & Sons Form 10-K FY2026",
+                "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000107140/7e9bd077-29bf-47c1-bcde-dc9d8fb207e9.pdf"
+              }
+            ]
+          },
+          {
+            "id": "wiley-cn-wh",
+            "name": "武汉岗位",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "猎聘显示武汉江岸区在招助理学术出版人。",
+            "source": [
+              {
+                "title": "猎聘：约翰威立商务服务（北京）有限公司招聘信息",
+                "url": "https://www.liepin.com/company-jobs/8405679/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "FY2026（2025-05-01 至 2026-04-30）",
+    "currency": "USD",
+    "total_revenue": {
+      "value": 1676.5,
+      "unit": "百万美元",
+      "display": "16.77 亿美元",
+      "yoy": "基本持平（上年 16.78 亿美元）"
+    },
+    "segments": [
+      {
+        "name": "Research 科研",
+        "revenue_million_usd": 1129.9,
+        "share": "67.4%",
+        "children": [
+          {
+            "name": "Research Publishing",
+            "revenue_million_usd": 965.8,
+            "share": "57.6%"
+          },
+          {
+            "name": "Research Solutions",
+            "revenue_million_usd": 164.2,
+            "share": "9.8%"
+          }
+        ]
+      },
+      {
+        "name": "Learning 学习",
+        "revenue_million_usd": 546.6,
+        "share": "32.6%",
+        "children": [
+          {
+            "name": "Academic",
+            "revenue_million_usd": 318.8,
+            "share": "19.0%"
+          },
+          {
+            "name": "Professional",
+            "revenue_million_usd": 227.8,
+            "share": "13.6%"
+          }
+        ]
+      }
+    ],
+    "cost_breakdown": [
+      {
+        "item": "销售成本",
+        "amount_million_usd": 431.5,
+        "pct_of_revenue": "25.7%"
+      },
+      {
+        "item": "毛利（收入 − 销售成本，推算）",
+        "amount_million_usd": 1245,
+        "pct_of_revenue": "74.3%"
+      },
+      {
+        "item": "运营及管理费用",
+        "amount_million_usd": 895.9,
+        "pct_of_revenue": "53.4%"
+      },
+      {
+        "item": "重组及相关费用",
+        "amount_million_usd": 19.2,
+        "pct_of_revenue": "1.1%"
+      },
+      {
+        "item": "无形资产摊销",
+        "amount_million_usd": 53.1,
+        "pct_of_revenue": "3.2%"
+      },
+      {
+        "item": "营业利润",
+        "amount_million_usd": 276.9,
+        "pct_of_revenue": "16.5%",
+        "yoy": "+25%"
+      },
+      {
+        "item": "净利润",
+        "amount_million_usd": 221.6,
+        "pct_of_revenue": "13.2%",
+        "note": "当年所得税为收益（有效税率 -3.0%），净利润因此偏高"
+      }
+    ],
+    "note": "业绩新闻稿数据为初步数据，之后提交的 10-K 可能有调整。FY2027 开始并入 Emerald Publishing（财年末后收购）。",
+    "accuracy": "官方年报",
+    "source": [
+      {
+        "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+        "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+      }
+    ]
+  },
+  "headcount": {
+    "company_wide": {
+      "value": "约 4,500",
+      "as_of": "2026-04-30",
+      "accuracy": "官方年报",
+      "source": [
+        {
+          "title": "John Wiley & Sons Form 10-K FY2026",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000107140/7e9bd077-29bf-47c1-bcde-dc9d8fb207e9.pdf"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "Research / Learning",
+        "value": null,
+        "accuracy": "未公开"
+      }
+    ],
+    "china": {
+      "value": null,
+      "accuracy": "未公开",
+      "platform_hint": "猎聘标注约翰威立商务服务（北京）有限公司规模 100–499 人，是平台区间，不代表精确人数",
+      "source": [
+        {
+          "title": "猎聘：约翰威立商务服务（北京）有限公司招聘信息",
+          "url": "https://www.liepin.com/company-jobs/8405679/"
+        }
+      ]
+    }
+  },
+  "compensation": {
+    "company_level": {
+      "value": null,
+      "accuracy": "未公开"
+    },
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "CNY，月薪",
+      "as_of": "猎聘在招职位（2026-12 检索）",
+      "bands": [
+        {
+          "role": "助理学术出版人（作者成功）",
+          "cities": "武汉-江岸区",
+          "range": "15–20k/月·14 薪",
+          "requirement": "硕士"
+        },
+        {
+          "role": "学术主编（量子技术）",
+          "cities": "北京-朝阳区",
+          "range": "25–35k/月",
+          "requirement": "博士"
+        },
+        {
+          "role": "学术主编（电子/电气工程）",
+          "cities": "上海-浦东新区 / 北京-朝阳区",
+          "range": "25–35k/月",
+          "requirement": "博士"
+        }
+      ],
+      "note": "样本集中在编辑类岗位，销售、市场、运营岗位薪资未取得可靠公开区间。",
+      "source": [
+        {
+          "title": "猎聘：约翰威立商务服务（北京）有限公司招聘信息",
+          "url": "https://www.liepin.com/company-jobs/8405679/"
+        }
+      ]
+    },
+    "departments": "部门级薪资未公开。"
+  },
+  "work_intensity": {
+    "overall": {
+      "rating": "偏低",
+      "basis": "职场公开反馈",
+      "rationale": "Indeed 工作生活平衡 4.0/5（94 条评价），总体 3.7/5；评论多提到工作生活平衡较好。",
+      "source": [
+        {
+          "title": "Indeed：Wiley Employee Reviews",
+          "url": "https://www.indeed.com/cmp/Wiley/reviews"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "期刊编辑 / 学术出版",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "投稿量和出版周期带来阶段性截稿压力，但整体评价偏向平衡。"
+      },
+      {
+        "unit": "作者服务 / 出版运营",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "流程性工作为主，需配合全球团队时差。"
+      },
+      {
+        "unit": "销售与市场",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "有业绩目标，强度中等。"
+      },
+      {
+        "unit": "职能支持",
+        "rating": "偏低",
+        "basis": "职场公开反馈",
+        "rationale": "后台职能，公司采用弹性的全球工作模式。"
+      }
+    ],
+    "caveat": "部门评级为定性判断。"
+  },
+  "china_footprint": {
+    "cities": [
+      "北京（朝阳区）",
+      "上海（浦东新区）",
+      "武汉（江岸区，招聘岗位）"
+    ],
+    "entities": [
+      "John Wiley & Sons Commercial Service (Beijing) Co Ltd / 约翰威立商务服务（北京）有限公司",
+      "Wiley Information & Technology (Shanghai) Co Ltd"
+    ],
+    "source": [
+      {
+        "title": "Wiley 中国：联系我们（北京总部、上海分公司）",
+        "url": "https://www.wiley.com/WileyCDA/Section/id-403900.html"
+      },
+      {
+        "title": "John Wiley & Sons Form 10-K FY2026",
+        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000107140/7e9bd077-29bf-47c1-bcde-dc9d8fb207e9.pdf"
+      },
+      {
+        "title": "猎聘：约翰威立商务服务（北京）有限公司招聘信息",
+        "url": "https://www.liepin.com/company-jobs/8405679/"
+      }
+    ]
+  },
+  "benefits": [
+    "Global Work Model：远程办公结合线下协作（10-K）",
+    "带薪年假、定期体检（猎聘公司页，企业提供）",
+    "用户提到的夏季周五半天、冥想健身课程、员工图书馆资源：未在官方页面核实"
+  ],
+  "careers_url": "https://www.wiley.com/en-us/about-us/careers/",
+  "careers_url_user_provided": "https://mvc.wiley.cn/",
+  "sources": [
+    {
+      "title": "Wiley Fourth Quarter and Fiscal 2026 Results（SEC Ex. 99.1，2026-06-16）",
+      "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026043447/ex991fy26q4.htm"
+    },
+    {
+      "title": "John Wiley & Sons Form 10-K FY2026",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000107140/7e9bd077-29bf-47c1-bcde-dc9d8fb207e9.pdf"
+    },
+    {
+      "title": "Wiley 中国：联系我们（北京总部、上海分公司）",
+      "url": "https://www.wiley.com/WileyCDA/Section/id-403900.html"
+    },
+    {
+      "title": "MaterialsViews China（用户提供的链接，科研资讯社区，非招聘页）",
+      "url": "https://mvc.wiley.cn/"
+    },
+    {
+      "title": "Wiley Careers",
+      "url": "https://www.wiley.com/en-us/about-us/careers/"
+    },
+    {
+      "title": "猎聘：约翰威立商务服务（北京）有限公司招聘信息",
+      "url": "https://www.liepin.com/company-jobs/8405679/"
+    },
+    {
+      "title": "Indeed：Wiley Employee Reviews",
+      "url": "https://www.indeed.com/cmp/Wiley/reviews"
+    }
+  ],
+  "nav_label": "6. Wiley 威立",
+  "nav_sub": "学术出版",
+  "sort": 6,
+  "filter_mode": "category",
+  "search_placeholder": "搜索名称、解释、细分部门或岗位",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "node_headcount": {
+    "wiley-root": {
+      "v": "约 4,500 人",
+      "acc": "官方年报",
+      "src": "John Wiley & Sons FY2026 10-K（截至 2026-04-30）。"
+    }
+  },
+  "node_intensity": {
+    "wiley-root": {
+      "r": "偏低",
+      "why": "Indeed 工作生活平衡 4.0/5（94 条评价），总体 3.7/5；评论多提到工作生活平衡较好。",
+      "unit": "全公司"
+    },
+    "wiley-rp": {
+      "r": "中",
+      "why": "投稿量和出版周期带来阶段性截稿压力，但整体评价偏向平衡。",
+      "unit": "期刊编辑 / 学术出版"
+    },
+    "wiley-rp-edit": {
+      "r": "中",
+      "why": "投稿量和出版周期带来阶段性截稿压力，但整体评价偏向平衡。",
+      "unit": "期刊编辑 / 学术出版"
+    },
+    "wiley-rp-author": {
+      "r": "中",
+      "why": "流程性工作为主，需配合全球团队时差。",
+      "unit": "作者服务 / 出版运营"
+    },
+    "wiley-func": {
+      "r": "偏低",
+      "why": "后台职能，公司采用弹性的全球工作模式。",
+      "unit": "职能支持"
+    }
+  },
+  "footer": {
+    "reading": "组织架构根据官网、年报、招聘信息与公开报道整理，标注“公开资料”的节点可能与内部实际编制有出入。工作强度为职场公开反馈的定性评估，不是官方数据。",
+    "careers": true
+  }
+}

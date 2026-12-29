@@ -1,0 +1,658 @@
+{
+  "id": "airbnb",
+  "name_zh": "爱彼迎",
+  "name_en": "Airbnb",
+  "country_hq": "美国旧金山",
+  "industry": "在线住宿、体验与服务平台",
+  "ownership": "上市公司，纳斯达克 ABNB",
+  "listed": true,
+  "one_liner": "全球民宿和体验预订平台，连接房东与房客；2022 年停止中国境内房源业务后，中国团队转向服务中国出境游客和全球产品。",
+  "user_notes": [
+    {
+      "note": "在国内有运营、技术、工程团队，目前北京有岗位，更多是远程模式",
+      "verified": "北京有工程岗位（Levels.fyi 有北京软件工程师薪资样本，最近一条提交于 2026-08-14）；10-K 称 Live and Work Anywhere 政策允许绝大多数员工远程办公。北京团队具体构成未获官方说明"
+    },
+    {
+      "note": "年假 15 天，旅游福利和津贴，远程办公设备补贴",
+      "verified": "Airbnb 招聘页提到季度旅行抵用金、年度教育津贴和季度 Live and Work Anywhere 津贴；“年假 15 天”和“设备补贴”未在官方页面核实"
+    }
+  ],
+  "org_tree": {
+    "id": "abnb-root",
+    "name": "Airbnb",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "单一业务的平台公司，年报不按业务板块拆分收入，只按房源所在地区披露。",
+    "scale": [
+      "2025 年收入 122.41 亿美元",
+      "员工约 8,200 人（2025-12-31）"
+    ],
+    "source": [
+      {
+        "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+        "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+      }
+    ],
+    "children": [
+      {
+        "id": "abnb-biz",
+        "name": "平台业务",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "核心是住宿预订，2025 年 5 月推出 Airbnb Services 和 Airbnb Experiences，并开始试点接入精品酒店。",
+        "source": [
+          {
+            "title": "Airbnb Q4 2025 financial results（Newsroom）",
+            "url": "https://news.airbnb.com/airbnb-q4-2025-financial-results/"
+          }
+        ],
+        "children": [
+          {
+            "id": "abnb-homes",
+            "name": "住宿（Homes）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "平台核心，房东出租房屋或房间。",
+            "source": [
+              {
+                "title": "Airbnb Q4 2025 financial results（Newsroom）",
+                "url": "https://news.airbnb.com/airbnb-q4-2025-financial-results/"
+              }
+            ]
+          },
+          {
+            "id": "abnb-exp",
+            "name": "体验与服务（Experiences / Services）",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "2025 年 5 月上线，提供当地体验和上门服务；第四季度近一半体验订单不依附住宿订单。",
+            "source": [
+              {
+                "title": "Airbnb Q4 2025 financial results（Newsroom）",
+                "url": "https://news.airbnb.com/airbnb-q4-2025-financial-results/"
+              }
+            ]
+          },
+          {
+            "id": "abnb-hotel",
+            "name": "酒店试点",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "official",
+            "plain": "2025 年第四季度开始与纽约、洛杉矶、马德里、旧金山的精品和独立酒店合作。",
+            "source": [
+              {
+                "title": "Airbnb Q4 2025 financial results（Newsroom）",
+                "url": "https://news.airbnb.com/airbnb-q4-2025-financial-results/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "abnb-func",
+        "name": "职能与产品技术",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "按年报费用科目划分的职能，费用中大部分是人员成本。",
+        "source": [
+          {
+            "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+            "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+          }
+        ],
+        "children": [
+          {
+            "id": "abnb-pd",
+            "name": "产品研发（Product development）",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "产品、设计和工程团队，负责 App、搜索、支付和 AI 功能。",
+            "scale": [
+              "2025 年费用 23.54 亿美元，占收入 19.2%",
+              "其中股权激励 10.17 亿美元"
+            ],
+            "roles": [
+              "软件工程师",
+              "机器学习工程师",
+              "产品经理",
+              "设计师"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ],
+            "children": [
+              {
+                "id": "abnb-pd-eng",
+                "name": "工程与 AI",
+                "type": "internal",
+                "level": 3,
+                "category": "function",
+                "conf": "official",
+                "plain": "包括 AI 客服、AI 搜索等项目。",
+                "roles": [
+                  "后端/全栈工程师",
+                  "机器学习工程师"
+                ],
+                "source": [
+                  {
+                    "title": "Airbnb Q4 2025 financial results（Newsroom）",
+                    "url": "https://news.airbnb.com/airbnb-q4-2025-financial-results/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "abnb-ops",
+            "name": "运营与支持（Operations and support）",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "社区支持团队，处理复杂和敏感的用户问题；大部分普通客服由约 13,000 名第三方人员承担。",
+            "scale": [
+              "2025 年费用 13.27 亿美元，占收入 10.8%"
+            ],
+            "roles": [
+              "社区支持专员",
+              "支持运营"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ]
+          },
+          {
+            "id": "abnb-sm",
+            "name": "销售与市场（Sales and marketing）",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "品牌与效果营销，以及面向房东的地面团队。",
+            "scale": [
+              "2025 年费用 25.88 亿美元，占收入 21.1%"
+            ],
+            "roles": [
+              "市场营销",
+              "房东拓展"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ]
+          },
+          {
+            "id": "abnb-ga",
+            "name": "管理与行政（General and administrative）",
+            "type": "internal",
+            "level": 2,
+            "category": "function",
+            "conf": "official",
+            "plain": "财务、会计、法务、人力资源等。",
+            "scale": [
+              "2025 年费用 13.42 亿美元，占收入 11.0%"
+            ],
+            "roles": [
+              "财务",
+              "法务",
+              "人力资源"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "abnb-region",
+        "name": "地区（按房源所在地）",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "2025 年收入按地区分布。",
+        "source": [
+          {
+            "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+            "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+          }
+        ],
+        "children": [
+          {
+            "id": "abnb-na",
+            "name": "北美",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "最大市场。",
+            "scale": [
+              "收入 51.96 亿美元，占 42.4%"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ]
+          },
+          {
+            "id": "abnb-emea",
+            "name": "欧洲、中东和非洲",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "",
+            "scale": [
+              "收入 47.29 亿美元，占 38.6%"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ]
+          },
+          {
+            "id": "abnb-latam",
+            "name": "拉丁美洲",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "",
+            "scale": [
+              "收入 11.60 亿美元，占 9.5%"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ]
+          },
+          {
+            "id": "abnb-apac",
+            "name": "亚太（含中国出境游相关业务）",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "",
+            "scale": [
+              "收入 11.56 亿美元，占 9.4%"
+            ],
+            "source": [
+              {
+                "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+                "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "abnb-cn",
+        "name": "中国团队",
+        "type": "group",
+        "level": 1,
+        "category": "china",
+        "conf": "public",
+        "plain": "2022 年 7 月起下架中国大陆全部房源，退出境内业务；此后重点服务中国出境游客。",
+        "source": [
+          {
+            "title": "Skift 2025-03-20：Airbnb Stopped Listing in China – But it Still Wants Chinese Travelers",
+            "url": "https://skift.com/2025/03/20/airbnb-stopped-listing-in-china-but-it-still-wants-chinese-travelers"
+          }
+        ],
+        "children": [
+          {
+            "id": "abnb-cn-bj",
+            "name": "北京团队",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "北京有工程等岗位，Levels.fyi 有北京软件工程师薪资记录。团队人数未公开。",
+            "roles": [
+              "软件工程师（全栈、后端）"
+            ],
+            "source": [
+              {
+                "title": "Levels.fyi：Airbnb Software Engineer Salary in Beijing",
+                "url": "https://www.levels.fyi/companies/airbnb/salaries/software-engineer/locations/beijing-metropolitan-area"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2025 年（截至 2025-12-31）",
+    "currency": "USD",
+    "total_revenue": {
+      "value": 12241,
+      "unit": "百万美元",
+      "display": "122.41 亿美元",
+      "yoy": "+10%"
+    },
+    "segments_note": "Airbnb 为单一报告分部，按房源所在地区披露收入。",
+    "segments": [
+      {
+        "name": "北美",
+        "revenue_million_usd": 5196,
+        "share": "42.4%"
+      },
+      {
+        "name": "欧洲、中东和非洲",
+        "revenue_million_usd": 4729,
+        "share": "38.6%"
+      },
+      {
+        "name": "拉丁美洲",
+        "revenue_million_usd": 1160,
+        "share": "9.5%"
+      },
+      {
+        "name": "亚太",
+        "revenue_million_usd": 1156,
+        "share": "9.4%"
+      }
+    ],
+    "cost_breakdown": [
+      {
+        "item": "收入成本（支付手续费、拒付、数据中心托管等）",
+        "amount_million_usd": 2086,
+        "pct_of_revenue": "17.0%"
+      },
+      {
+        "item": "毛利（收入 − 收入成本，推算）",
+        "amount_million_usd": 10155,
+        "pct_of_revenue": "83.0%"
+      },
+      {
+        "item": "运营与支持",
+        "amount_million_usd": 1327,
+        "pct_of_revenue": "10.8%"
+      },
+      {
+        "item": "产品研发",
+        "amount_million_usd": 2354,
+        "pct_of_revenue": "19.2%"
+      },
+      {
+        "item": "销售与市场",
+        "amount_million_usd": 2588,
+        "pct_of_revenue": "21.1%"
+      },
+      {
+        "item": "管理与行政",
+        "amount_million_usd": 1342,
+        "pct_of_revenue": "11.0%"
+      },
+      {
+        "item": "营业利润",
+        "amount_million_usd": 2544,
+        "pct_of_revenue": "20.8%"
+      },
+      {
+        "item": "净利润",
+        "amount_million_usd": 2511,
+        "pct_of_revenue": "20.5%",
+        "yoy": "-5%"
+      }
+    ],
+    "note": "经营费用中包含约 16 亿美元股权激励。",
+    "accuracy": "官方年报",
+    "source": [
+      {
+        "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+        "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+      }
+    ]
+  },
+  "headcount": {
+    "company_wide": {
+      "value": "约 8,200",
+      "as_of": "2025-12-31",
+      "accuracy": "官方年报",
+      "note": "另有约 13,000 名第三方人员承担大部分社区支持",
+      "source": [
+        {
+          "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+          "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "产品研发 / 运营支持 / 市场 / 管理",
+        "value": null,
+        "accuracy": "未公开",
+        "note": "10-K 不按职能披露员工人数"
+      }
+    ],
+    "china": {
+      "value": null,
+      "accuracy": "未公开",
+      "note": "北京团队人数没有可靠公开数据"
+    }
+  },
+  "compensation": {
+    "company_level": {
+      "value": null,
+      "accuracy": "未公开",
+      "note": "10-K 未披露员工费用总额"
+    },
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "CNY / USD，首年总薪酬（基本工资 + 奖金 + 首年股票）",
+      "bands": [
+        {
+          "role": "软件工程师（北京，各级别中位数）",
+          "range": "首年总薪酬中位数 870,634 元；页面区间约 49.8 万–137 万元以上",
+          "note": "Levels.fyi 页面标注更新于 2025-02-01"
+        },
+        {
+          "role": "G8 软件工程师（北京）",
+          "range": "平均总薪酬约 11.1 万美元（基本工资约 7.98 万美元）"
+        },
+        {
+          "role": "G9 高级软件工程师（北京）",
+          "range": "平均总薪酬约 20.2 万美元（基本工资约 11.8 万美元）"
+        },
+        {
+          "role": "G8 全栈工程师（北京，2026-08-14 提交）",
+          "range": "总薪酬 116,414 美元"
+        }
+      ],
+      "note": "样本少，且以工程岗为主；运营、市场等岗位的北京薪资未取得可靠公开数据。",
+      "source": [
+        {
+          "title": "Levels.fyi：Airbnb Software Engineer Salary in Beijing",
+          "url": "https://www.levels.fyi/companies/airbnb/salaries/software-engineer/locations/beijing-metropolitan-area"
+        }
+      ]
+    },
+    "departments": "部门级薪资未公开。"
+  },
+  "work_intensity": {
+    "overall": {
+      "rating": "中",
+      "basis": "职场公开反馈",
+      "rationale": "Glassdoor 工作生活平衡 4.0/5（2,430 条评价），Indeed 4.1/5；Glassdoor 总结称远程灵活、工时总体可控，但工作量和节奏因团队而异。",
+      "source": [
+        {
+          "title": "Glassdoor：Airbnb Reviews",
+          "url": "https://www.glassdoor.com/Reviews/Airbnb-Reviews-E391850.htm"
+        },
+        {
+          "title": "Indeed：Airbnb Employee Reviews",
+          "url": "https://www.indeed.com/cmp/Airbnb/reviews"
+        }
+      ]
+    },
+    "departments": [
+      {
+        "unit": "产品研发 / 工程（含北京工程）",
+        "rating": "中高",
+        "basis": "职场公开反馈",
+        "rationale": "产品和 AI 项目推进快、跨团队协作多；整体评价偏好，但工程岗节奏通常高于公司平均。"
+      },
+      {
+        "unit": "运营与社区支持",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "内部支持团队处理复杂问题，大部分普通客服由第三方承担；节假日出行高峰需求上升。"
+      },
+      {
+        "unit": "销售与市场",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "围绕营销节点和旺季推进，没有单独的公开强度数据。"
+      },
+      {
+        "unit": "管理与行政",
+        "rating": "中",
+        "basis": "职场公开反馈",
+        "rationale": "后台职能，节奏相对稳定。"
+      }
+    ],
+    "caveat": "部门评级为定性判断，公开评价以全球员工为主，不专门代表北京团队。"
+  },
+  "china_footprint": {
+    "summary": "2022 年 7 月退出中国境内房源业务，继续经营中国出境游；北京有团队和岗位。",
+    "cities": [
+      "北京"
+    ],
+    "source": [
+      {
+        "title": "Skift 2025-03-20：Airbnb Stopped Listing in China – But it Still Wants Chinese Travelers",
+        "url": "https://skift.com/2025/03/20/airbnb-stopped-listing-in-china-but-it-still-wants-chinese-travelers"
+      },
+      {
+        "title": "Levels.fyi：Airbnb Software Engineer Salary in Beijing",
+        "url": "https://www.levels.fyi/companies/airbnb/salaries/software-engineer/locations/beijing-metropolitan-area"
+      }
+    ]
+  },
+  "benefits": [
+    "Live and Work Anywhere：可在家或办公室办公，在受雇国内居住地变化不影响薪酬（官方招聘页）",
+    "季度旅行抵用金、年度教育津贴、季度 Live and Work Anywhere 津贴（官方招聘页）"
+  ],
+  "careers_url": "https://careers.airbnb.com/",
+  "sources": [
+    {
+      "title": "Airbnb Form 10-K for fiscal year ended December 31, 2025",
+      "url": "https://fortune.com/company-assets/2512/quartr/annual-report-10-k-dca2b-2026-02-12-09-38-05.pdf"
+    },
+    {
+      "title": "Airbnb Q4 2025 financial results（Newsroom）",
+      "url": "https://news.airbnb.com/airbnb-q4-2025-financial-results/"
+    },
+    {
+      "title": "Life at Airbnb（Careers）",
+      "url": "https://careers.airbnb.com/life-at-airbnb/"
+    },
+    {
+      "title": "Skift 2025-03-20：Airbnb Stopped Listing in China – But it Still Wants Chinese Travelers",
+      "url": "https://skift.com/2025/03/20/airbnb-stopped-listing-in-china-but-it-still-wants-chinese-travelers"
+    },
+    {
+      "title": "Levels.fyi：Airbnb Software Engineer Salary in Beijing",
+      "url": "https://www.levels.fyi/companies/airbnb/salaries/software-engineer/locations/beijing-metropolitan-area"
+    },
+    {
+      "title": "Glassdoor：Airbnb Reviews",
+      "url": "https://www.glassdoor.com/Reviews/Airbnb-Reviews-E391850.htm"
+    },
+    {
+      "title": "Indeed：Airbnb Employee Reviews",
+      "url": "https://www.indeed.com/cmp/Airbnb/reviews"
+    }
+  ],
+  "nav_label": "4. Airbnb 爱彼迎",
+  "nav_sub": "美国住宿平台",
+  "sort": 4,
+  "filter_mode": "category",
+  "search_placeholder": "搜索名称、解释、细分部门或岗位",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "node_headcount": {
+    "abnb-root": {
+      "v": "约 8,200 人",
+      "acc": "官方年报",
+      "src": "Airbnb 2025 年 10-K（截至 2025-12-31）。另有约 13,000 名第三方人员承担大部分社区支持。"
+    }
+  },
+  "node_intensity": {
+    "abnb-root": {
+      "r": "中",
+      "why": "Glassdoor 工作生活平衡 4.0/5（2,430 条评价），Indeed 4.1/5；Glassdoor 总结称远程灵活、工时总体可控，但工作量和节奏因团队而异。",
+      "unit": "全公司"
+    },
+    "abnb-pd": {
+      "r": "中高",
+      "why": "产品和 AI 项目推进快、跨团队协作多；整体评价偏好，但工程岗节奏通常高于公司平均。",
+      "unit": "产品研发 / 工程（含北京工程）"
+    },
+    "abnb-pd-eng": {
+      "r": "中高",
+      "why": "产品和 AI 项目推进快、跨团队协作多；整体评价偏好，但工程岗节奏通常高于公司平均。",
+      "unit": "产品研发 / 工程（含北京工程）"
+    },
+    "abnb-cn-bj": {
+      "r": "中高",
+      "why": "产品和 AI 项目推进快、跨团队协作多；整体评价偏好，但工程岗节奏通常高于公司平均。",
+      "unit": "产品研发 / 工程（含北京工程）"
+    },
+    "abnb-ops": {
+      "r": "中",
+      "why": "内部支持团队处理复杂问题，大部分普通客服由第三方承担；节假日出行高峰需求上升。",
+      "unit": "运营与社区支持"
+    },
+    "abnb-sm": {
+      "r": "中",
+      "why": "围绕营销节点和旺季推进，没有单独的公开强度数据。",
+      "unit": "销售与市场"
+    },
+    "abnb-ga": {
+      "r": "中",
+      "why": "后台职能，节奏相对稳定。",
+      "unit": "管理与行政"
+    }
+  },
+  "footer": {
+    "reading": "组织架构根据官网、年报、招聘信息与公开报道整理，标注“公开资料”的节点可能与内部实际编制有出入。工作强度为职场公开反馈的定性评估，不是官方数据。",
+    "careers": true
+  }
+}
