@@ -9,9 +9,11 @@ const { company: c } = Astro.props;
 const f = c.financials as any;
 
 function segVal(s: any) {
+  if (s.display) return { n: Number(s.value ?? 0), t: s.display };
   if (s.sales_billion_jpy != null) return { n: s.sales_billion_jpy, t: fmtNum(s.sales_billion_jpy) + " 十亿日元" };
   if (s.revenue_million_usd != null) return { n: s.revenue_million_usd, t: fmtNum(s.revenue_million_usd) + " 百万美元" };
   if (s.revenue_million_nok != null) return { n: s.revenue_million_nok, t: fmtNum(s.revenue_million_nok) + " 百万挪威克朗" };
+  if (s.revenue_wan != null) return { n: s.revenue_wan, t: fmtNum(s.revenue_wan) + " 万元" };
   return { n: 0, t: "" };
 }
 
@@ -93,6 +95,27 @@ const parent = f.parent_context || {};
         <p class="lead">该公司不公开财务报表。</p>
         <div class="cards">
           <div class="card full"><div class="unknown-card"><div class="big">未公开</div><p>{f.summary}</p></div></div>
+          {(f.public_figures || []).length > 0 && (
+            <div class="card full">
+              <h3>公开报道中的经营数字</h3>
+              <p class="note" style="margin-top:0">以下数字来自媒体或公司对外口径，不是经审计的完整财务报表。</p>
+              <table class="fin">
+                <thead><tr><th>指标</th><th>数值</th><th>期间</th><th>精确度</th></tr></thead>
+                <tbody>
+                  {f.public_figures.map((r: any) => (
+                    <tr>
+                      <td>{r.metric}</td>
+                      <td>{r.value}</td>
+                      <td>{r.period || ""}</td>
+                      <td style="text-align:left"><AccuracyBadge label={r.accuracy} />{r.note ? ` ${r.note}` : ""}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <SourceList items={f.source} />
+            </div>
+          )}
+          {(parent.parent || parent.note) && (
           <div class="card full">
             <h3>母公司 / 集团背景：{parent.parent || ""}</h3>
             <dl class="kv">
@@ -105,6 +128,7 @@ const parent = f.parent_context || {};
             {parent.note && <div class="callout">{parent.note}</div>}
             <SourceList items={parent.source} />
           </div>
+          )}
         </div>
       </>
     ) : (
@@ -144,7 +168,7 @@ const parent = f.parent_context || {};
                 <thead><tr><th>项目</th><th>金额</th><th>占收入</th><th>说明</th></tr></thead>
                 <tbody>
                   {f.cost_breakdown.map((r: any) => {
-                    const amt = r.amount_billion_jpy != null ? fmtNum(r.amount_billion_jpy) + " 十亿日元" : r.amount_million_usd != null ? fmtNum(r.amount_million_usd) + " 百万美元" : r.amount_million_nok != null ? fmtNum(r.amount_million_nok) + " 百万挪威克朗" : (r.amount || "");
+                    const amt = r.amount || (r.amount_billion_jpy != null ? fmtNum(r.amount_billion_jpy) + " 十亿日元" : r.amount_million_usd != null ? fmtNum(r.amount_million_usd) + " 百万美元" : r.amount_million_nok != null ? fmtNum(r.amount_million_nok) + " 百万挪威克朗" : r.amount_wan != null ? fmtNum(r.amount_wan) + " 万元" : "");
                     const cls = /^(营业利润|净利润|本期利润|毛利|EBITDA)/.test(r.item) ? "sub" : undefined;
                     const note = [r.yoy ? "同比 " + r.yoy : "", r.note || "", r.detail || ""].filter(Boolean).join("；");
                     return (

@@ -1,0 +1,193 @@
+{
+  "id": "seaforest",
+  "name_zh": "青岛海森林",
+  "name_en": "Seaforest",
+  "nav_label": "海森林",
+  "nav_sub": "制造出口 · 上市辅导",
+  "sort": 12,
+  "atlas_group": "wig",
+  "country_hq": "山东青岛",
+  "industry": "发制品制造与出口：女士头套、男士发块、发帘、发束、眼睫毛",
+  "ownership": "未上市；青岛海森林发制品集团股份有限公司，控股股东为青岛海森林控股集团有限公司",
+  "listed": false,
+  "one_liner": "青岛高端真人发制造出口企业，正在进行 A 股上市辅导。公开资料能确认工厂布局、销售方式和招聘岗位，完整内部部门名单未公开。",
+  "careers_url": "https://www.liepin.com/",
+  "careers_label": "猎聘检索公司名",
+  "chain": {
+    "industry_id": "wig",
+    "position": "中游制造与外贸出口，国内零售仍处早期",
+    "stages": ["processing", "factories", "trade", "domestic"],
+    "cluster": "青岛胶州李哥庄 / 菏泽鄄城",
+    "legal_entity": "青岛海森林发制品集团股份有限公司",
+    "legal_note": "招聘页称公司成立于 2020 年，隶属于 2002 年成立的青岛海森林控股集团有限公司。法定代表人孙鲁正。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索工厂、外贸业务员或门店",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "sf-root",
+    "name": "青岛海森林发制品集团股份有限公司",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "public",
+    "plain": "集研发、生产、销售于一体。媒体报道截至 2025 年末有 16 家子公司、超 1400 名员工；招聘页另写员工 1600 多人。两处口径不同，都保留。",
+    "source": [
+      { "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" },
+      { "title": "猎聘：海森林外贸业务员招聘页公司介绍", "url": "https://m.liepin.com/job/1976245595.shtml" }
+    ],
+    "children": [
+      {
+        "id": "sf-hold",
+        "name": "控股股东：青岛海森林控股集团有限公司",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "public",
+        "plain": "媒体报道控股股东持股 65.36%。2021–2022 年引入青岛财通创投、劲邦资本、青松资本等投资者。",
+        "source": [{ "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" }]
+      },
+      {
+        "id": "sf-mfg",
+        "name": "生产基地",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "招聘页写工厂在青岛城阳、青岛胶州、菏泽鄄城和东南亚。21 经济网写国内青岛、菏泽等地 7 座工厂，海外 2 座生产基地。界面新闻 2025 年引官网称 6 个工厂及研发中心。口径随时间变化。",
+        "source": [
+          { "title": "猎聘：海森林外贸业务员招聘页公司介绍", "url": "https://m.liepin.com/job/1976245595.shtml" },
+          { "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" }
+        ],
+        "children": [
+          { "id": "sf-qd", "name": "青岛城阳、胶州工厂", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "招聘页列出的国内工厂位置。", "source": [{ "title": "猎聘：海森林公司介绍", "url": "https://m.liepin.com/job/1976245595.shtml" }] },
+          { "id": "sf-jc", "name": "菏泽鄄城工厂", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "招聘页列出鄄城工厂。公开检索还出现鄄城海森林发制品有限公司，本次未打开工商档案逐项核对持股。", "source": [{ "title": "猎聘：海森林公司介绍", "url": "https://m.liepin.com/job/1976245595.shtml" }] },
+          { "id": "sf-sea", "name": "东南亚工厂", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "招聘页写东南亚工厂。驻印尼外贸业务员岗位地址在西爪哇芝卡朗。越南工厂名称未在已打开的页面中单列。", "roles": ["外贸业务员（驻印尼）"], "source": [{ "title": "猎聘：驻印尼外贸业务员", "url": "https://www.liepin.com/job/1984437119.shtml" }] },
+          { "id": "sf-lash", "name": "平度睫毛工厂", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "猎聘“睫毛工厂生产厂长”岗位地点为青岛平度。", "roles": ["睫毛工厂生产厂长"], "source": [{ "title": "猎聘：睫毛工厂生产厂长", "url": "https://www.liepin.com/job/1984652909.shtml" }] }
+        ]
+      },
+      {
+        "id": "sf-rd",
+        "name": "研发与质量",
+        "type": "internal",
+        "level": 1,
+        "category": "function",
+        "conf": "public",
+        "plain": "招聘页称有研发实验室和生产工艺实验室，已获发明专利、实用新型专利等 72 项；官网检索摘要另写 115 项专利。专利数量口径不一。公司称参与发制品、睫毛制品标准制定。",
+        "source": [{ "title": "猎聘：海森林公司介绍", "url": "https://m.liepin.com/job/1976245595.shtml" }]
+      },
+      {
+        "id": "sf-sales",
+        "name": "销售组织",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "媒体称收入高度依赖海外批发代工。国内零售仍处早期。销售部门的正式名称未公开，下面岗位来自招聘。",
+        "roles": ["外贸业务员", "驻外业务员"],
+        "source": [{ "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" }],
+        "children": [
+          {
+            "id": "sf-trade",
+            "name": "外贸批发与大客户",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "产品销往英国、法国、德国、美国、日本、澳大利亚等 30 多个国家。21 经济网称长期服务欧莱雅等国际美妆品牌客户。外贸业务员负责开发维护客户、安排订单、定仓出货回款、拜访客户和参加展会。",
+            "roles": ["外贸业务员（英语）", "假睫毛外贸业务员", "外贸业务员（阿联酋方向）"],
+            "source": [
+              { "title": "猎聘：外贸业务员（英语）", "url": "https://m.liepin.com/job/1976245595.shtml" },
+              { "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" }
+            ],
+            "children": [
+              { "id": "sf-trade-en", "name": "英语市场外贸业务员", "type": "internal", "level": 3, "category": "business", "conf": "public", "plain": "青岛崂山区。无责底薪 5.5k–9k 加销售提成。根据招聘页整理。", "roles": ["外贸业务员（英语）"], "source": [{ "title": "猎聘：外贸业务员（英语）", "url": "https://m.liepin.com/job/1976245595.shtml" }] },
+              { "id": "sf-trade-lash", "name": "假睫毛外贸业务员", "type": "internal", "level": 3, "category": "business", "conf": "public", "plain": "底薪 6–11K 加提成，要求 3 年以上经验。根据招聘页整理。", "roles": ["假睫毛外贸业务员"], "source": [{ "title": "猎聘：假睫毛外贸业务员", "url": "https://m.liepin.com/job/1979812575.shtml" }] },
+              { "id": "sf-trade-uae", "name": "中东与驻外销售", "type": "internal", "level": 3, "category": "region", "conf": "public", "plain": "阿联酋方向无责底薪 10k–18k 加提成；另有驻迪拜、驻印尼岗位。根据招聘页整理。", "roles": ["外贸业务员（阿联酋方向）", "阿联酋业务员（驻迪拜）", "外贸业务员（驻印尼）"], "source": [{ "title": "猎聘：驻迪拜业务员", "url": "https://www.liepin.com/job/1983976385.shtml" }] }
+            ]
+          },
+          {
+            "id": "sf-retail",
+            "name": "国内零售",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "界面新闻 2025 年 9 月报道：海森林方面曾表示有直营店 6 家，在青岛和上海；加盟店 6 家。同一报道引久谦中台数据称天猫店运营至 2025 年停止，峰值年销售额未破百万元。门店团队编制未公开。",
+            "source": [{ "title": "界面新闻：卖假发的海森林再冲 A 股", "url": "https://www.jiemian.com/article/13406317.html" }]
+          }
+        ]
+      },
+      {
+        "id": "sf-ipo",
+        "name": "上市辅导",
+        "type": "internal",
+        "level": 1,
+        "category": "governance",
+        "conf": "public",
+        "plain": "2023 年首次辅导后于 2024 年 11 月终止。2025 年 9 月再次备案。2026 年 7 月辅导机构改为中泰证券，律师北京植德，会计师立信。报道称验收预计延后至 2027 年 5–6 月。",
+        "source": [{ "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" }]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "公司尚未上市，没有找到招股说明书或经审计年报。利润率未公开。",
+    "public_figures": [
+      { "metric": "年销售额", "value": "8 亿至 9 亿元", "period": "2025–2026 年报道", "accuracy": "公开披露/媒体估算", "note": "媒体称来自公司披露或公司方面说法" },
+      { "metric": "综合产值", "value": "可达 10 亿元", "period": "招聘页", "accuracy": "公开披露/媒体估算", "note": "招聘页公司介绍，不是审计收入" }
+    ],
+    "source": [
+      { "title": "界面新闻：卖假发的海森林再冲 A 股", "url": "https://www.jiemian.com/article/13406317.html" },
+      { "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" }
+    ],
+    "parent_context": {
+      "parent": "青岛海森林控股集团有限公司",
+      "note": "控股集团收入未公开。",
+      "source": [{ "title": "鲁网：青岛假发大王重启上市辅导", "url": "https://f.sdnews.com.cn/sdcj/202509/t20250919_4580249.htm" }]
+    }
+  },
+  "headcount": {
+    "company_wide": { "value": "超 1400 人（2025 年末媒体口径）；招聘页写 1600 多人", "accuracy": "公开披露/媒体估算", "note": "两处公开口径不同。" },
+    "china": { "value": "未公开", "accuracy": "未公开", "note": "海内外员工拆分未公开。" }
+  },
+  "compensation": {
+    "company_level": { "accuracy": "未公开", "note": "没有年报，无法计算人均薪酬。" },
+    "departments": "未公开",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "猎聘、智联公开岗位，访问于 2026-12",
+      "bands": [
+        { "role": "外贸业务员（英语）", "cities": "青岛崂山", "range": "无责底薪 5.5–9K + 提成", "note": "猎聘" },
+        { "role": "假睫毛外贸业务员", "cities": "青岛崂山", "range": "底薪 6–11K + 提成", "note": "猎聘" },
+        { "role": "外贸业务员（阿联酋方向）", "cities": "青岛 / 可外派", "range": "无责底薪 10–18K + 提成", "note": "智联、猎聘" },
+        { "role": "外贸业务员（驻印尼）", "cities": "印尼西爪哇", "range": "8–12K", "note": "猎聘标题区间" },
+        { "role": "睫毛工厂生产厂长", "cities": "青岛平度", "range": "8–15K", "note": "猎聘" }
+      ],
+      "note": "销售岗普遍是底薪加提成。具体提成规则未公开。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有找到足够的员工公开评价。" },
+    "departments": [
+      { "unit": "外贸业务员", "rating": "反馈不足", "rationale": "岗位包含客户开发、跟单、拜访和展会，公开招聘没有工时描述。" }
+    ],
+    "caveat": "缺少可靠公开反馈，标为反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["青岛崂山", "青岛城阳", "青岛胶州", "青岛平度", "菏泽鄄城", "上海"],
+    "summary": "总部招聘地址在青岛崂山海信创智谷。上海门店来自界面新闻 2025 年报道。",
+    "source": [{ "title": "猎聘：海森林公司介绍", "url": "https://m.liepin.com/job/1976245595.shtml" }]
+  },
+  "footer": {
+    "reading": "海森林未上市，组织架构根据上市辅导报道、招聘页公司介绍和岗位职责整理。工厂数量、员工人数和专利数量在不同公开来源中不一致，页面并列保留。销售岗位按招聘信息标注为公开资料。",
+    "sources": [
+      { "title": "21 经济网：海森林三冲 A 股", "url": "https://www.21jingji.com/article/20260708/herald/2a5958201af0fbe9ff7e1305382abaf0.html" },
+      { "title": "界面新闻：卖假发的海森林再冲 A 股", "url": "https://www.jiemian.com/article/13406317.html" }
+    ],
+    "careers": true
+  }
+}

@@ -1,11 +1,12 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CompareView from "../components/CompareView.astro";
-import { loadCompanies, loadSite } from "../data/load";
+import { loadCompanies, loadCoreCompanies, loadSite } from "../data/load";
 
 const companies = loadCompanies();
+const core = loadCoreCompanies();
 const site = loadSite();
 ---
 <BaseLayout title={`7 家公司横向对比 · ${site.title}`} companies={companies} active="compare">
-  <CompareView companies={companies} />
+  <CompareView companies={core} />
 </BaseLayout>

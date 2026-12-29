@@ -114,6 +114,16 @@ export interface Company {
     sources?: SourceRef[];
     careers?: boolean;
   };
+  /** 缺省视为原 7 家图谱。新增行业时填写行业 id，例如 wig。 */
+  atlas_group?: string;
+  chain?: {
+    industry_id: string;
+    position: string;
+    stages: string[];
+    cluster?: string;
+    legal_entity?: string;
+    legal_note?: string;
+  };
 }
 
 export const COMPANY_SLUGS = [

@@ -2,8 +2,11 @@ import type { AccuracyLabel, Company, SourceRef } from "../data/schema";
 
 export const ACC_CLASS: Record<string, string> = {
   官方年报: "official",
+  "官方/年报": "official",
   官方年报推算: "derived",
+  估算: "derived",
   "公开披露/媒体估算": "media",
+  "行业或媒体": "media",
   "公开招聘/职场参考": "ref",
   职场公开反馈: "feedback",
   未公开: "none",

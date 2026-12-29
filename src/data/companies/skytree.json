@@ -1,0 +1,147 @@
+{
+  "id": "skytree",
+  "name_zh": "天空树",
+  "name_en": "Skytree",
+  "nav_label": "天空树",
+  "nav_sub": "国内假发片",
+  "sort": 14,
+  "atlas_group": "wig",
+  "country_hq": "河南许昌",
+  "industry": "国内电商假发片与补发片",
+  "ownership": "未上市；品牌创始人公开报道为张丹。控股公司全称未在年报级文件中披露",
+  "listed": false,
+  "one_liner": "2019 年在许昌创立的国内假发片品牌，销售主要靠天猫、抖音和直播。法律主体在公开名录和招聘页之间并不一致，页面把已核对到的线索分开写。",
+  "careers_url": "https://www.zhaopin.com/companydetail/9151O6Q9XLJI0K5Q42.htm",
+  "careers_label": "智联招聘相关公司页",
+  "chain": {
+    "industry_id": "wig",
+    "position": "下游国内零售与直播电商",
+    "stages": ["domestic", "factories"],
+    "cluster": "河南许昌",
+    "legal_entity": "未完全核实",
+    "legal_note": "买购、CNPP 等品牌名录把天空树关联到许昌雅梦商贸有限公司。阿里云商标页显示“天空树裸感高颅顶”申请人为许昌雅梦商贸有限公司，该申请已销亡。公开招聘中，天空树假发旗舰店的主播和运营岗位由许昌风笙文化传播有限公司发布。创始人报道为张丹。本次没有在商标局核验到仍有效的“天空树”主商标权利人，因此不把任何一家公司写成已确认的唯一权利人。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索直播、天猫、工厂",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "st-root",
+    "name": "天空树品牌",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "public",
+    "plain": "许昌日报 2024 年报道创始人张丹于 2019 年创办天空树。天下网商 2023 年采访称品牌 2019 年底创立。法律主体见页首说明。",
+    "source": [
+      { "title": "许昌日报：直播间里的顶上经济", "url": "http://www.21xc.com/content/202409/04/c522951.html" },
+      { "title": "天下网商：河南姑娘卖假发一年营收 5 亿", "url": "https://www.ebrun.com/20231011/530673.shtml" }
+    ],
+    "children": [
+      {
+        "id": "st-legal",
+        "name": "公开资料中出现的主体",
+        "type": "group",
+        "level": 1,
+        "category": "governance",
+        "conf": "public",
+        "plain": "这些主体都在公开网页中与天空树同时出现，但股权关系没有在官方文件中完整披露。",
+        "children": [
+          { "id": "st-yameng", "name": "许昌雅梦商贸有限公司", "type": "company", "level": 2, "category": "governance", "conf": "public", "plain": "品牌名录和智联公司介绍称其运营天空树。法定代表人介绍为王建国，成立于 2017 年 11 月。与创始人张丹的关系未在官方文件中核实。", "source": [{ "title": "智联招聘：许昌雅梦商贸有限公司", "url": "https://www.zhaopin.com/companydetail/9151O6Q9XLJI0K5Q42.htm" }] },
+          { "id": "st-fengsheng", "name": "许昌风笙文化传播有限公司", "type": "company", "level": 2, "category": "business", "conf": "public", "plain": "招聘页写其直播间包括天空树假发旗舰店、佳丽仟丝假发旗舰店等。智联公司规模标注 100–299 人。这能证明其参与店铺直播运营，不能单独证明它是品牌权利人。", "roles": ["带货主播", "天猫运营", "商务运营"], "source": [{ "title": "智联招聘：风笙文化带货主播", "url": "https://www.zhaopin.com/jobdetail/CCL1432405150J40848779505.htm" }] }
+        ]
+      },
+      {
+        "id": "st-supply",
+        "name": "产品与工厂",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "天下网商 2023 年采访：母公司在许昌有 5 家自主工厂、超 3000 名生产人员和 50 名设计人员，每周约 10 款上新。产品包括发片、刘海、整顶假发，价位集中在 100–200 元，约 4000 个 SKU。创始人称按产品类型毛利率 40%–60%。这些是采访口径。",
+        "source": [{ "title": "天下网商：河南姑娘卖假发一年营收 5 亿", "url": "https://www.ebrun.com/20231011/530673.shtml" }],
+        "children": [
+          { "id": "st-factory", "name": "许昌自主工厂", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "工厂名称和股权未公开。", "source": [{ "title": "天下网商采访", "url": "https://www.ebrun.com/20231011/530673.shtml" }] },
+          { "id": "st-design", "name": "产品设计", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "采访称有 50 名设计人员。部门正式名称未公开。", "source": [{ "title": "天下网商采访", "url": "https://www.ebrun.com/20231011/530673.shtml" }] }
+        ]
+      },
+      {
+        "id": "st-sales",
+        "name": "销售组织",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "销售以国内线上为主。2023 年采访称天猫营收占比 60%，直播带货收入后来被许昌日报称为占营收大头。两篇报道时间不同。",
+        "roles": ["天猫运营", "直播主播", "达人商务"],
+        "children": [
+          { "id": "st-tmall", "name": "天猫与货架电商", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "运营岗位负责选品、主图、投放和店铺商品规划。资深天猫/拼多多运营招聘写 3 年以上经验。根据风笙文化招聘整理。", "roles": ["天猫运营", "资深天猫/拼多多假发运营"], "source": [{ "title": "智联招聘转载：资深天猫/拼多多假发运营", "url": "https://zhaodagong.com/job/17252261" }] },
+          { "id": "st-live", "name": "直播间", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "许昌日报称已建立直播运营团队，每场 4 到 5 小时，主播轮流开播。招聘页写日播 4–5 小时。", "roles": ["带货主播", "抖音直播运营"], "source": [{ "title": "许昌日报：直播间里的顶上经济", "url": "http://www.21xc.com/content/202409/04/c522951.html" }, { "title": "智联招聘：带货主播", "url": "https://www.zhaopin.com/jobdetail/CCL1432405150J40848779505.htm" }] },
+          { "id": "st-kol", "name": "达人与内容商务", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "商务运营岗位负责抖音、小红书达人、主播和 MCN 合作。根据招聘页整理。", "roles": ["商务运营", "小红书运营"], "source": [{ "title": "智联招聘转载：商务运营", "url": "https://zhaodagong.com/job/10599698" }] },
+          { "id": "st-content", "name": "短视频二次创作", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "许昌日报称直播内容会剪成短视频投到抖音等平台。天下网商称每月制作数千条短视频。", "source": [{ "title": "许昌日报：直播间里的顶上经济", "url": "http://www.21xc.com/content/202409/04/c522951.html" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "非上市公司，没有审计报告。公开销售额来自媒体采访，年份和口径不完全相同。",
+    "public_figures": [
+      { "metric": "销售额", "value": "5 亿元", "period": "2023", "accuracy": "公开披露/媒体估算", "note": "澎湃新闻·吴晓波频道 2025 年报道" },
+      { "metric": "年销售额", "value": "4 亿–5 亿元", "period": "2023 年采访时", "accuracy": "公开披露/媒体估算", "note": "天下网商采访创始人" },
+      { "metric": "毛利率", "value": "40%–60%", "period": "2023 年采访", "accuracy": "公开披露/媒体估算", "note": "创始人称按产品类型不同，不是审计毛利率" },
+      { "metric": "假发片销量", "value": "一年 200 万片", "period": "2023 年采访", "accuracy": "公开披露/媒体估算" }
+    ],
+    "source": [
+      { "title": "澎湃新闻：年销 500 亿，许昌假发产业带的神奇密码", "url": "https://www.thepaper.cn/newsDetail_forward_31769163" },
+      { "title": "天下网商采访转载", "url": "https://www.ebrun.com/20231011/530673.shtml" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": "未公开", "accuracy": "未公开", "note": "2023 年采访称超 3000 名生产人员和 50 名设计人员，但未给出含运营、主播在内的总人数，且工厂是否全部并表未核实。" },
+    "china": { "value": "未公开", "accuracy": "未公开" },
+    "departments": [
+      { "unit": "生产人员", "value": "超 3000 名", "accuracy": "公开披露/媒体估算", "note": "天下网商 2023 年采访" },
+      { "unit": "设计人员", "value": "50 名", "accuracy": "公开披露/媒体估算", "note": "天下网商 2023 年采访" },
+      { "unit": "风笙文化招聘页规模", "value": "100–299 人", "accuracy": "公开披露/媒体估算", "note": "智联招聘公司规模标签，只代表该招聘主体" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "accuracy": "未公开" },
+    "departments": "未公开",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年许昌风笙文化传播有限公司公开招聘",
+      "bands": [
+        { "role": "带货主播", "cities": "许昌", "range": "无责底薪 5K + 提成，招聘页写综合 2 万–5 万", "note": "智联招聘；另一转载写 2 万–6 万。形象条件写在岗位要求里" },
+        { "role": "天猫运营", "cities": "许昌", "range": "5–10K/月", "note": "可无经验" },
+        { "role": "资深天猫/拼多多假发运营", "cities": "许昌", "range": "7–14K/月", "note": "供应链图谱所引详情页另写无责底薪 5k–8k、综合 7k–2w" },
+        { "role": "商务运营", "cities": "许昌", "range": "5–10K/月", "note": "达人合作" }
+      ],
+      "note": "这些岗位的招聘主体是许昌风笙文化传播有限公司，工作内容指向天空树等假发直播间。主播综合收入区间在不同转载中不完全一致。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有找到足够的员工公开评价。" },
+    "departments": [
+      { "unit": "直播主播", "rating": "反馈不足", "rationale": "招聘页写日播 4–5 小时、月休 4 天，这是岗位说明。" },
+      { "unit": "天猫运营", "rating": "反馈不足", "rationale": "招聘页写工作时间 8:40–12:00、13:00–17:40，这是岗位说明。" }
+    ],
+    "caveat": "缺少可靠员工反馈，标为反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["许昌"],
+    "summary": "公开报道和招聘都指向许昌。",
+    "source": [{ "title": "许昌日报：直播间里的顶上经济", "url": "http://www.21xc.com/content/202409/04/c522951.html" }]
+  },
+  "footer": {
+    "reading": "天空树的销售和产品数字来自媒体采访。法律主体没有写成单一结论：品牌名录、商标申请记录和直播招聘主体并不相同。销售岗位按招聘页整理，并注明招聘公司。",
+    "sources": [
+      { "title": "许昌日报：直播间里的顶上经济", "url": "http://www.21xc.com/content/202409/04/c522951.html" },
+      { "title": "澎湃新闻：许昌假发产业带", "url": "https://www.thepaper.cn/newsDetail_forward_31769163" }
+    ],
+    "careers": true
+  }
+}

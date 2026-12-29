@@ -1,0 +1,186 @@
+{
+  "id": "yuantai",
+  "name_zh": "邵阳元泰",
+  "name_en": "Yuantai",
+  "nav_label": "邵阳元泰",
+  "nav_sub": "非洲出口",
+  "sort": 15,
+  "atlas_group": "wig",
+  "country_hq": "湖南邵阳",
+  "industry": "纤维假发与人发假发制造、出口",
+  "ownership": "未上市；邵阳市元泰实业有限责任公司，自然人独资，法定代表人汪金桦",
+  "listed": false,
+  "one_liner": "邵阳发制品出口企业，产品主要销往非洲，并自建跨境电商开拓欧美。组织架构按地方党报报道中的生产、研发、非洲网点和长沙电商团队整理。",
+  "careers_url": "https://www.zhipin.com/web/geek/job?query=%E5%85%83%E6%B3%B0%E5%AE%9E%E4%B8%9A%20%E9%82%B5%E9%98%B3",
+  "careers_label": "BOSS 直聘检索",
+  "chain": {
+    "industry_id": "wig",
+    "position": "制造与出口：非洲批发门店为主，跨境电商为辅",
+    "stages": ["processing", "factories", "trade", "crossborder"],
+    "cluster": "湖南邵阳",
+    "legal_entity": "邵阳市元泰实业有限责任公司",
+    "legal_note": "曾用名邵阳完美发制品有限公司。统一社会信用代码 91430500691810298B。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索非洲、跨境电商、外贸跟单",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "yt-root",
+    "name": "邵阳市元泰实业有限责任公司",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "public",
+    "plain": "2009 年成立，注册资本 5000 万元。邵阳日报 2025 年报道董事长汪金桦、总经理黄小祥。",
+    "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }],
+    "children": [
+      {
+        "id": "yt-gov",
+        "name": "经营管理",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "public",
+        "plain": "公开报道能确认董事长和总经理，其他高管名单未公开。",
+        "children": [
+          { "id": "yt-chair", "name": "董事长 汪金桦", "type": "internal", "level": 2, "category": "governance", "conf": "public", "plain": "2025 年五一期间赴坦桑尼亚考察并与经销商签约。", "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }] },
+          { "id": "yt-gm", "name": "总经理 黄小祥", "type": "internal", "level": 2, "category": "governance", "conf": "public", "plain": "负责经营说明，包括出口、跨境电商和国内市场计划。", "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }] }
+        ]
+      },
+      {
+        "id": "yt-mfg",
+        "name": "邵阳生产基地",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "邵阳经开区生产基地。报道写工序包括梳发、磅发、排发、手织、漂染、造型。2025 年 5 月报道称 200 多名员工在生产。产品在邵阳工厂完成后再海运或空运出口。",
+        "roles": ["手织", "漂染", "造型", "包装"],
+        "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }, { "title": "新湖南：非洲的头等生意", "url": "https://www.hunantoday.cn/news/xhn/202506/29704907.html" }]
+      },
+      {
+        "id": "yt-rd",
+        "name": "研发与非洲市场研究",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "邵阳日报称有专业研发团队，每月推出 3 至 4 款新产品，产品技术与开发负责人易平国。港湘新闻网 2025 年报道称专门成立非洲市场研究中心。",
+        "roles": ["产品技术与开发"],
+        "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }, { "title": "港湘新闻网：打造非洲顶流", "url": "https://www.hkhnnews.com/s/a8db12777f0c4b69a2dc089ea7a2637a.html" }]
+      },
+      {
+        "id": "yt-sales",
+        "name": "销售组织",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "2021 年起线下巩固非洲，线上做跨境电商。2025 年报道称正计划组建国内销售团队，当时尚未写成已建成的部门。",
+        "roles": ["外贸业务跟单", "海外业务员", "跨境电商运营"],
+        "children": [
+          {
+            "id": "yt-africa",
+            "name": "非洲批发与门店",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "public",
+            "plain": "董事长称假发 80% 出口非洲，在南非、尼日利亚、坦桑尼亚有销售门店，并设办事处。产品覆盖非洲 20 多个国家。2024 年对非出口销售额约 2500 万美元。非洲一顶假发约 50–300 美元。",
+            "roles": ["海外业务员", "驻外销售"],
+            "source": [{ "title": "新湖南：非洲的头等生意", "url": "https://www.hunantoday.cn/news/xhn/202506/29704907.html" }],
+            "children": [
+              { "id": "yt-za", "name": "南非网点", "type": "internal", "level": 3, "category": "region", "conf": "public", "plain": "2013 年南非展会拿到首单后设立。门店编制未公开。", "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }] },
+              { "id": "yt-ng", "name": "尼日利亚网点", "type": "internal", "level": 3, "category": "region", "conf": "public", "plain": "报道称设有办事处和销售门店。", "source": [{ "title": "新湖南：非洲的头等生意", "url": "https://www.hunantoday.cn/news/xhn/202506/29704907.html" }] },
+              { "id": "yt-tz", "name": "坦桑尼亚网点", "type": "internal", "level": 3, "category": "region", "conf": "public", "plain": "报道称设有办事处和销售门店。", "source": [{ "title": "新湖南：非洲的头等生意", "url": "https://www.hunantoday.cn/news/xhn/202506/29704907.html" }] }
+            ]
+          },
+          {
+            "id": "yt-cb",
+            "name": "跨境电商",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "自建团队运营亚马逊、速卖通、TikTok。长沙有近 700 平方米电商办公室。总经理称欧美市场贡献约 20% 出口额。",
+            "roles": ["跨境电商运营", "外语客服与展示"],
+            "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }]
+          },
+          {
+            "id": "yt-trade",
+            "name": "外贸跟单",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "BOSS 直聘公开岗位“外贸业务跟单员”，职责包括订单跟进、客户沟通、报关沟通和出货安排。根据招聘页整理。",
+            "roles": ["外贸业务跟单员"],
+            "source": [{ "title": "BOSS 直聘：邵阳外贸业务招聘页", "url": "https://m.zhipin.com/zhaopin/c51c34fdaecd8fd41HZ_2tm4Ew~~/" }]
+          },
+          {
+            "id": "yt-cn",
+            "name": "国内销售（计划中）",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "public",
+            "plain": "2025 年 5 月总经理表示计划组建国内销售团队，从线下代理到线上渠道拓展。是否已经组建，后续报道未在本次核对中确认。",
+            "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "非上市公司，没有找到审计报告。出口额来自地方媒体引述企业说法。",
+    "public_figures": [
+      { "metric": "出口额", "value": "2 亿元", "period": "2024", "accuracy": "公开披露/媒体估算", "note": "邵阳日报：企业出口保持稳定，2024 年出口额达 2 亿元。币种报道未写明，按上下文理解为人民币，但原文未标注" },
+      { "metric": "对非出口销售额", "value": "约 2500 万美元", "period": "2024", "accuracy": "公开披露/媒体估算", "note": "新湖南引述董事长" },
+      { "metric": "年产值", "value": "突破 2 亿元", "period": "2025 年报道", "accuracy": "公开披露/媒体估算", "note": "港湘新闻网" },
+      { "metric": "利润率", "value": "未公开", "period": "", "accuracy": "未公开" }
+    ],
+    "source": [
+      { "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" },
+      { "title": "新湖南：非洲的头等生意", "url": "https://www.hunantoday.cn/news/xhn/202506/29704907.html" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": "200 多名（2025 年 5 月生产基地报道）", "accuracy": "公开披露/媒体估算", "note": "港湘新闻网写全体员工 200 多人。更早的厂家页写 320 余人。2023 年年报参保人数第三方页面写 125 人。口径不同，不合并成一个数。" },
+    "china": { "value": "未公开", "accuracy": "未公开", "note": "非洲当地员工是否计入上述人数，报道没有说明。" }
+  },
+  "compensation": {
+    "company_level": { "accuracy": "未公开" },
+    "departments": "未公开",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "BOSS 直聘公开页，访问于 2026-12",
+      "bands": [
+        { "role": "外贸业务跟单员", "cities": "邵阳", "range": "4–5K/月", "note": "要求 3–5 年经验、大专" }
+      ],
+      "note": "只找到跟单岗位的公开薪资。海外业务员和跨境电商运营的当前挂牌薪资未在本次打开的页面中核对到，标为未公开。2020 年招聘公告提到免费食宿、工龄奖等，属于当时公告，不代表 2026 年仍全部适用。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有找到足够的员工公开评价。生产报道描述订单排期和旺季备货，但不能据此评级。" },
+    "departments": [],
+    "caveat": "缺少可靠员工反馈，标为反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["邵阳", "长沙"],
+    "summary": "工厂在邵阳经开区，电商办公室在长沙。",
+    "offices": ["邵阳经开区生产基地", "长沙电商办公室，近 700 平方米"],
+    "source": [{ "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" }]
+  },
+  "footer": {
+    "reading": "元泰的出口、人数和网点来自 2025 年地方媒体。不同来源的员工人数不一致，页面分开列出。销售岗位中，跟单员来自招聘页；非洲销售和跨境电商来自报道中的业务描述。",
+    "sources": [
+      { "title": "邵阳日报：顶上风华", "url": "https://szb.shaoyangnews.net.cn/syrb/pc/content/c50634.html" },
+      { "title": "新湖南：非洲的头等生意", "url": "https://www.hunantoday.cn/news/xhn/202506/29704907.html" }
+    ],
+    "careers": true
+  }
+}

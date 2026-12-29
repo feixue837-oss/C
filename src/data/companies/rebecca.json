@@ -1,0 +1,257 @@
+{
+  "id": "rebecca",
+  "name_zh": "瑞贝卡",
+  "name_en": "Rebecca",
+  "nav_label": "瑞贝卡",
+  "nav_sub": "600439 · 全产业链",
+  "sort": 11,
+  "atlas_group": "wig",
+  "country_hq": "河南许昌",
+  "industry": "发制品：人发与化纤假发、发条、纤维材料",
+  "ownership": "上交所上市，600439；2026 年半年报简称 ST 瑞贝卡",
+  "listed": true,
+  "one_liner": "A 股唯一的发制品上市公司，覆盖人发收购分档、化纤与阻燃纤维、境内外工厂，以及美洲、非洲、欧洲和国内销售。组织架构按年报披露的治理、子公司和销售模式整理，细到岗位的部分来自公开招聘。",
+  "careers_url": "https://www.zhipin.com/web/geek/job?query=%E6%B2%B3%E5%8D%97%E7%91%9E%E8%B4%9D%E5%8D%A1%E5%8F%91%E5%88%B6%E5%93%81%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+  "careers_label": "BOSS 直聘检索",
+  "chain": {
+    "industry_id": "wig",
+    "position": "全产业链：原料、制造、外贸、跨境电商与国内零售",
+    "stages": ["raw", "grading", "processing", "factories", "trade", "crossborder", "domestic"],
+    "cluster": "河南许昌",
+    "legal_entity": "河南瑞贝卡发制品股份有限公司",
+    "legal_note": "2025 年报披露境内 10 家控股子公司、境外 12 家全资子公司。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索名称、解释或岗位，如：驻非销售、抚顺瑞华、独立站",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "rb-root",
+    "name": "河南瑞贝卡发制品股份有限公司",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "主营假发制品研发、生产和销售。2025 年营业收入 12.93 亿元，员工 7,823 人。董事长郑文青兼任总经理。",
+    "scale": ["2025 年营业收入 12.93 亿元", "员工 7,823 人", "境内 186 家直营店和加盟店（年报正文口径）"],
+    "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+    "children": [
+      {
+        "id": "rb-gov",
+        "name": "董事会与高级管理人员",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "2025 年 5 月股东会取消监事会，由董事会审计委员会行使监事会职权。",
+        "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+        "children": [
+          { "id": "rb-chair", "name": "董事长兼总经理 郑文青", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "2021 年 7 月起任董事长兼总经理。年报称兼任总经理是为应对行业竞争和演化。2025 年从公司获得税前薪酬 40.80 万元，并在关联方获取薪酬。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-cn-eu", "name": "副总经理 郑文静：国内营销和欧洲销售", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "董事、副总经理，主管国内营销和欧洲销售。2025 年税前薪酬 80.22 万元。", "roles": ["国内营销", "欧洲销售"], "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-prod-dir", "name": "董事 张天有：生产管理", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "曾任工艺部部长、副总经理，现任董事并负责生产管理。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-os-brand", "name": "董事 高从基：境外自主品牌", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "曾任加纳、尼日利亚销售型子公司总经理，现负责境外自主品牌业务。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-fin", "name": "财务总监 朱建锐", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "董事、财务总监。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-sec", "name": "董事会秘书 胡丽平", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "董事兼董事会秘书。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] }
+        ]
+      },
+      {
+        "id": "rb-up",
+        "name": "上游：人发与纤维材料",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "年报称自主研发的高档仿人发纤维打破日韩技术垄断。人发由子公司收购、分档。",
+        "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+        "children": [
+          { "id": "rb-craft", "name": "许昌瑞贝卡发制品工艺有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "持股 100%。业务为人发收购、分档加工销售及进出口。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-fushun", "name": "抚顺瑞华纤维有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "持股 100%。生产假发用纤维、腈氯纶和阻燃活性纤维。2025 年营业收入 1.16 亿元，净利润 797.57 万元。", "scale": ["2025 年营业收入 115,744,261.62 元", "净利润 7,975,657.02 元"], "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-fiber-sh", "name": "上海瑞贝卡纤维材料科技有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "持股 100%。纤维材料研发及技术咨询。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] }
+        ]
+      },
+      {
+        "id": "rb-mfg",
+        "name": "制造：境内工厂与境外生产基地",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "境内工厂主要研发、生产真人发等较高附加值产品。境外 4 家生产型子公司在尼日利亚、加纳、柬埔寨、莫桑比克。",
+        "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+        "children": [
+          { "id": "rb-linying", "name": "临颍瑞贝卡发制品有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "持股 80%。假发生产、销售及出口。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-xun", "name": "浚县瑞黎发制品有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "持股 100%。假发生产、销售及出口。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-ng-f", "name": "瑞贝卡时尚有限公司（尼日利亚）", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "生产及销售。2025 年营业收入 9,504.33 万元，净亏损 1,291.78 万元。另有瑞贝卡发制品（尼日利亚）有限公司。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-gh-f", "name": "加纳生产与销售子公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "瑞贝卡时尚（加纳）有限公司 2025 年营业收入 6,080.45 万元，净利润 475.04 万元。另有瑞贝卡时尚（加纳）制造有限公司。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-kh", "name": "瑞贝卡（柬埔寨）发制品有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "生产、销售及原辅材料进出口。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+          { "id": "rb-mz", "name": "瑞贝卡（莫桑比克）发制品有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "生产、销售及进出口贸易服务。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] }
+        ]
+      },
+      {
+        "id": "rb-sales",
+        "name": "销售组织",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "年报按美洲、非洲、欧洲、国内描述销售模式。销售人员 576 人。线上销售收入占营业收入近 40%。",
+        "scale": ["销售人员 576 人", "2025 年销售费用 2.71 亿元，同比 +19.96%"],
+        "roles": ["驻非销售", "独立站运营", "国内门店与电商运营"],
+        "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+        "children": [
+          {
+            "id": "rb-americas",
+            "name": "美洲销售",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "两种模式：ODM/OEM 传统业务，以及自主品牌线上线下零售，包括跨境电商平台和自建独立站。2025 年美洲主营收入 4.63 亿元，毛利率 40.28%。",
+            "roles": ["亚马逊运营", "TikTok 业务", "独立站运营", "国际站运营"],
+            "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+            "children": [
+              { "id": "rb-us", "name": "瑞贝卡时尚有限责任公司（美国）", "type": "company", "level": 3, "category": "region", "conf": "official", "plain": "发制品销售及进出口贸易。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-br", "name": "瑞贝卡时尚（巴西）有限公司", "type": "company", "level": 3, "category": "region", "conf": "official", "plain": "2025 年营业收入 4,457.29 万元，净利润 367.62 万元。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-amz", "name": "跨境平台与独立站岗位", "type": "internal", "level": 3, "category": "business", "conf": "public", "plain": "根据公司 2025–2026 年公开招聘整理，不是年报披露的部门编制。", "roles": ["亚马逊运营", "TikTok 业务负责人", "TikTok 红人推广", "独立站运营", "独立站 SEO", "阿里国际站运营"], "source": [{ "title": "瑞贝卡 2026 年 12 月招聘启事转载", "url": "https://jinguxun.com/article/news/11177555" }, { "title": "瑞贝卡 2026 年 4 月招聘转载", "url": "https://news.qq.com/rain/a/20260405A05DNR00" }] }
+            ]
+          },
+          {
+            "id": "rb-africa",
+            "name": "非洲销售",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "母公司向当地销售型子公司供货后就地批发，或把原辅料销往境外工厂就地生产销售。2025 年聚焦尼日利亚、加纳、南非、肯尼亚、坦桑尼亚。非洲主营收入 3.00 亿元，毛利率 20.74%。",
+            "roles": ["驻非销售"],
+            "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+            "children": [
+              { "id": "rb-za", "name": "瑞贝卡时尚（南非）有限公司", "type": "company", "level": 3, "category": "region", "conf": "official", "plain": "2025 年营业收入 5,164.42 万元，净亏损 241.53 万元。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-ke", "name": "瑞贝卡时尚（肯尼亚）有限公司", "type": "company", "level": 3, "category": "region", "conf": "official", "plain": "发制品生产、销售及进出口。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-tz", "name": "瑞贝卡时尚（坦桑尼亚）有限公司", "type": "company", "level": 3, "category": "region", "conf": "official", "plain": "发制品生产、销售及进出口。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-africa-sales", "name": "驻非销售", "type": "internal", "level": 3, "category": "business", "conf": "public", "plain": "公开招聘岗位，Base 尼日利亚、南非或加纳，年薪 15–25 万。根据招聘启事整理。", "roles": ["驻非销售"], "source": [{ "title": "瑞贝卡 2026 年 12 月招聘启事转载", "url": "https://jinguxun.com/article/news/11177555" }] }
+            ]
+          },
+          {
+            "id": "rb-europe",
+            "name": "欧洲销售",
+            "type": "internal",
+            "level": 2,
+            "category": "region",
+            "conf": "official",
+            "plain": "母公司向欧洲子公司供货后就地批发，同时做线上跨境电商和独立站。由副总经理郑文静主管。2025 年欧洲主营收入 8,804.92 万元，毛利率 38.18%。",
+            "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }],
+            "children": [
+              { "id": "rb-uk", "name": "亨得尔有限公司（英国）", "type": "company", "level": 3, "category": "region", "conf": "official", "plain": "2025 年营业收入 4,222.25 万元，净利润 111.65 万元。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] }
+            ]
+          },
+          {
+            "id": "rb-domestic",
+            "name": "国内销售",
+            "type": "internal",
+            "level": 2,
+            "category": "china",
+            "conf": "official",
+            "plain": "以自建终端为主，双品牌 Rebecca、Sleek。线下在重点城市商场开直营店和加盟店，线上覆盖天猫、京东、抖音、小红书、视频号、唯品会。2025 年国内主营收入 3.25 亿元，毛利率 51.25%。2026 年上半年国内假发业务 1.15 亿元，新增门店 21 家。",
+            "roles": ["城市经理", "区域销售主管", "门店导购", "直营店发型师", "国内电商运营", "电商主播"],
+            "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }, { "title": "瑞贝卡 2026 年半年度报告", "url": "http://static.cninfo.com.cn/finalpage/2026-08-28/1225521433.PDF" }],
+            "children": [
+              { "id": "rb-stores", "name": "直营店与加盟店", "type": "internal", "level": 3, "category": "china", "conf": "official", "plain": "2025 年末 Rebecca 直营店 82 家、加盟店 99 家；Sleek 直营店 1 家、加盟店 6 家，表内合计 188 家。年报正文另写境内 186 家直营店和加盟店，两处口径相差 2 家。", "roles": ["上海城市经理", "区域销售主管", "直营店店长", "门店导购", "直营店发型师"], "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-cn-ec", "name": "国内电商与内容", "type": "internal", "level": 3, "category": "china", "conf": "public", "plain": "岗位来自公开招聘，不是年报部门名单。", "roles": ["天猫运营", "抖音运营", "小红书与视频号运营", "电商主播", "国内品牌市场推广"], "source": [{ "title": "瑞贝卡 2026 年 12 月招聘启事转载", "url": "https://jinguxun.com/article/news/11177555" }] },
+              { "id": "rb-bj", "name": "北京瑞贝卡发制品有限公司", "type": "company", "level": 3, "category": "china", "conf": "official", "plain": "销售日用品、技术推广、产品设计。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-sh-sales", "name": "上海瑞贝卡发制品有限公司", "type": "company", "level": 3, "category": "china", "conf": "official", "plain": "日用百货、工艺品销售及工业品设计。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-gz", "name": "广州顶尚发制品有限公司", "type": "company", "level": 3, "category": "china", "conf": "official", "plain": "日用百货、工艺品销售与设计。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] },
+              { "id": "rb-zz-cd", "name": "郑州、成都瑞贝卡工艺品有限公司", "type": "company", "level": 3, "category": "china", "conf": "official", "plain": "2025 年新设，工艺美术品销售。年报称对业绩影响较小。", "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2025 年",
+    "currency": "人民币",
+    "accounting": "中国企业会计准则",
+    "accuracy": "官方年报",
+    "total_revenue": { "display": "12.93 亿元", "yoy": "+4.38%" },
+    "segments": [
+      { "name": "工艺发条（人发）", "value": 30127.29, "display": "3.01 亿元", "share": "毛利率 50.26%" },
+      { "name": "化纤发条", "value": 37124.32, "display": "3.71 亿元", "share": "毛利率 22.85%" },
+      { "name": "人发假发", "value": 27930.45, "display": "2.79 亿元", "share": "毛利率 56.81%" },
+      { "name": "化纤假发", "value": 12489.37, "display": "1.25 亿元", "share": "毛利率 26.21%" },
+      { "name": "阻燃纤维", "value": 11574.43, "display": "1.16 亿元", "share": "毛利率 21.70%" }
+    ],
+    "segments_note": "上表为 2025 年主营业务分产品收入，不是全部营业收入。分地区主营收入：美洲 4.63 亿元、国内 3.25 亿元、非洲 3.00 亿元、欧洲 0.88 亿元。",
+    "cost_breakdown": [
+      { "item": "营业成本", "amount": "8.17 亿元", "pct_of_revenue": "63.1%", "note": "同比 -4.72%" },
+      { "item": "销售费用", "amount": "2.71 亿元", "pct_of_revenue": "21.0%", "yoy": "+19.96%", "note": "线上销售占比提升，营销费用增加" },
+      { "item": "管理费用", "amount": "0.74 亿元", "pct_of_revenue": "5.8%", "yoy": "-0.83%" },
+      { "item": "研发费用", "amount": "0.38 亿元", "pct_of_revenue": "2.9%", "yoy": "+3.16%" },
+      { "item": "财务费用", "amount": "0.92 亿元", "pct_of_revenue": "7.1%", "yoy": "+7.89%", "note": "汇兑损失较大" },
+      { "item": "归母净利润", "amount": "-8,190.02 万元", "note": "连续第二年亏损" }
+    ],
+    "note": "发制品营业成本中，直接材料 53.96%、直接人工 36.13%、制造费用 9.91%。2026 年上半年营业收入 6.44 亿元，同比 +7.73%；归母净利润 449.72 万元，同比 -52.03%，半年报称主要因汇兑损失 3,874.76 万元。",
+    "source": [
+      { "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" },
+      { "title": "瑞贝卡 2026 年半年度报告", "url": "http://static.cninfo.com.cn/finalpage/2026-08-28/1225521433.PDF" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": 7823, "as_of": "2025-12-31", "accuracy": "官方年报", "note": "母公司 2,603 人，主要子公司 5,220 人。另有需承担费用的离退休职工 1,010 人。" },
+    "china": { "value": "未单列", "accuracy": "未公开", "note": "年报披露母公司及主要子公司合计人数，没有单独给出中国区人数。生产基地主要在河南及境外四国。" },
+    "departments": [
+      { "unit": "生产人员", "value": 6648, "accuracy": "官方年报" },
+      { "unit": "销售人员", "value": 576, "accuracy": "官方年报" },
+      { "unit": "技术人员", "value": 499, "accuracy": "官方年报" },
+      { "unit": "财务人员", "value": 40, "accuracy": "官方年报" },
+      { "unit": "行政人员", "value": 60, "accuracy": "官方年报" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "约 4.17 万元/人", "accuracy": "官方年报推算", "basis": "合并现金流量表“支付给职工及为职工支付的现金” 326,123,567.01 元 ÷ 员工 7,823 人。这是公司支付的现金，含社保等，不是员工到手工资，且员工大量在境外工厂。" },
+    "departments": "年报不按部门披露薪资。董事高管薪酬见组织架构中的个人节点。",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2025–2026 年公开招聘",
+      "bands": [
+        { "role": "驻非销售", "cities": "尼日利亚 / 南非 / 加纳", "range": "年薪 15–25 万", "note": "公司招聘启事" },
+        { "role": "上海城市经理", "cities": "上海", "range": "12–18K/月", "note": "2026 年 12 月招聘" },
+        { "role": "区域销售主管", "cities": "郑州", "range": "8–13K/月", "note": "智联招聘，2026-12" },
+        { "role": "独立站运营", "cities": "郑州", "range": "8–12K/月", "note": "2026 年 12 月招聘" },
+        { "role": "TikTok 业务负责人", "cities": "许昌", "range": "8–15K/月", "note": "2026 年 4 月招聘" },
+        { "role": "电商主播", "cities": "许昌、郑州", "range": "女主播 6–12K，男主播 8–15K", "note": "2026 年 12 月招聘" },
+        { "role": "门店导购", "cities": "北京、杭州", "range": "6–8K/月", "note": "2026 年 12 月招聘" },
+        { "role": "天猫运营", "cities": "许昌", "range": "5–10K/月", "note": "2025 年 5 月招聘转载" }
+      ],
+      "note": "挂牌薪资来自公司招聘启事的公开转载和招聘平台，投递前需再核对原帖。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有找到足够的员工公开评价来给整体工作强度评级。销售岗需要跟平台、门店或驻外市场，具体节奏因岗位而异。" },
+    "departments": [
+      { "unit": "驻非销售", "rating": "反馈不足", "rationale": "岗位需要驻非洲，公开招聘未描述工时。" },
+      { "unit": "国内门店", "rating": "反馈不足", "rationale": "没有找到可靠的门店员工强度反馈。" }
+    ],
+    "caveat": "工作强度缺少可靠公开反馈，标为反馈不足，不做推测。"
+  },
+  "china_footprint": {
+    "cities": ["许昌", "临颍", "浚县", "抚顺", "上海", "北京", "广州", "郑州", "成都"],
+    "summary": "总部在许昌瑞贝卡大道 666 号。城市来自年报子公司注册地和招聘 Base 地，不是全部门店清单。",
+    "source": [{ "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" }]
+  },
+  "sources": [
+    { "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" },
+    { "title": "瑞贝卡 2026 年半年度报告", "url": "http://static.cninfo.com.cn/finalpage/2026-08-28/1225521433.PDF" }
+  ],
+  "footer": {
+    "reading": "治理、子公司、收入、人数和成本来自 2025 年年报及 2026 年半年报。标为“公开资料”的销售岗位来自公司招聘启事转载，可能与内部编制不同。门店数量年报正文写 186 家，分品牌表格合计 188 家，两处都保留。",
+    "sources": [
+      { "title": "瑞贝卡 2025 年年度报告", "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242214.PDF" },
+      { "title": "瑞贝卡 2026 年半年度报告", "url": "http://static.cninfo.com.cn/finalpage/2026-08-28/1225521433.PDF" }
+    ],
+    "careers": true
+  }
+}

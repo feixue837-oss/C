@@ -12,3 +12,7 @@ export function companyHref(slug: string): string {
 export function compareHref(): string {
   return withBase("compare/");
 }
+
+export function wigHref(hash = ""): string {
+  return withBase("wig/") + hash;
+}
