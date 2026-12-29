@@ -10,86 +10,131 @@
   "industry": "可可与巧克力原料：可可粉、可可脂、可可液块、工业巧克力",
   "ownership": "瑞士上市集团 Barry Callebaut 在华业务；中国区收入未单独披露",
   "listed": true,
-  "one_liner": "全球可可和巧克力原料商。本页只看中国业务：苏州工厂、上海办公室、巧克力学院和创新支持。销售面向食品制造商和专业用户，中国区编制和薪资大多未公开。",
+  "one_liner": "本页先放集团业务和区域，再落到中国工厂、办公室、巧克力学院和销售。中国销售编制、客户名单和薪资仍然没有公开来源，页面写明这一点。",
   "careers_url": "https://jobs.barry-callebaut.com/",
   "careers_label": "Barry Callebaut 全球招聘",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "集团" },
+    { "id": "business", "label": "业务" },
+    { "id": "function", "label": "应用与创新" },
+    { "id": "region", "label": "区域与中国落地" }
+  ],
   "chain": {
     "industry_id": "food",
     "position": "可可粉及巧克力原料的在华生产与 B2B 销售",
     "stages": ["raw", "process", "formula", "channel", "customer"],
-    "cluster": "江苏苏州 / 上海",
-    "legal_entity": "公开页面同时出现“百乐嘉利宝（苏州）可可有限公司”和 Barry Callebaut (Suzhou) Chocolate Co., Ltd.",
-    "legal_note": "Callebaut 中国联系页写的是巧克力公司苏州工厂和上海办公室。第三方名录使用可可公司名称。本次没有在工商档案里把两个名称的关系核完，所以两个名称都保留。"
+    "cluster": "江苏苏州 / 上海 / 北京 / 深圳",
+    "legal_entity": "Barry Callebaut (Suzhou) Chocolate Co., Ltd.；另有 Barry Callebaut (Suzhou) Chocolate R&D Center Co., Ltd.",
+    "legal_note": "两家苏州公司都列在集团 2024/25 年报子公司名单，持股 100%。第三方名录里的百乐嘉利宝（苏州）可可有限公司本次没有和上述名称对上，不写入主体。"
   },
   "filter_mode": "category",
-  "search_placeholder": "搜索苏州工厂、上海销售、巧克力学院",
+  "search_placeholder": "搜索苏州工厂、巧克力学院、Gourmet、Global Cocoa",
   "header_layout": "foreign",
   "finance_layout": "foreign",
   "people_layout": "foreign",
   "org_tree": {
     "id": "bc-root",
-    "name": "Barry Callebaut 中国业务",
+    "name": "Barry Callebaut Group",
     "type": "group",
     "level": 0,
-    "category": "china",
+    "category": "governance",
     "conf": "official",
-    "plain": "集团 2024/25 财年销量 2,125,420 吨。其中可可产品 402,639 吨，亚太中东非洲 180,707 吨。集团称中国需求承压。中国区收入、人数未公开。",
-    "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }],
+    "plain": "2024/25 财年销量 2,125,420 吨，销售收入 148 亿瑞士法郎，员工 13,138 人。中国收入和中国员工数未单列。本页重点是中国业务。",
+    "scale": ["员工 13,138 人", "AMEA 员工 3,142 人"],
+    "source": [
+      { "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" },
+      { "title": "Barry Callebaut 非财务事项报告 2024/25", "url": "https://www.barry-callebaut.com/system/files/2025-11/Report%20on%20non-financial%20matters%20according%20to%20Swiss%20Co.%202024_25.pdf" }
+    ],
     "children": [
       {
-        "id": "bc-group",
-        "name": "集团业务分组",
+        "id": "bc-biz",
+        "name": "集团业务",
         "type": "parent",
         "level": 1,
         "category": "business",
         "conf": "official",
-        "plain": "集团按 Global Chocolate 和 Global Cocoa 披露。可可粉属于可可产品，不单列。",
+        "plain": "年报按产品组和销售区域披露。可可粉包含在可可产品里，不单列。",
         "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }],
         "children": [
-          { "id": "bc-cocoa", "name": "Global Cocoa", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2024/25 财年销量 402,639 吨，同比 -12.8%。集团称高价环境下把销量优先给回报更高的部分。", "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] },
-          { "id": "bc-amea", "name": "AMEA 巧克力业务", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "亚太、中东和非洲销量 180,707 吨，同比 -0.5%。集团称中国和发达市场需求压力抵消了印度、印尼和中东的增长。", "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] }
+          { "id": "bc-fm", "name": "Food Manufacturers", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "食品工业客户，2024/25 财年销量 1,421,778 吨，占集团 67%。", "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] },
+          { "id": "bc-gourmet", "name": "Gourmet", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "面向工匠、烘焙和专业用户，销量 301,003 吨。2020 年集团称中国是全球较大的 Gourmet 市场之一。", "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }, { "title": "Barry Callebaut 深圳办公室开业新闻", "url": "https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-inaugurates-new-office-and-chocolate-academy-center" }] },
+          { "id": "bc-cocoa", "name": "Global Cocoa", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "可可产品销量 402,639 吨，同比 -12.8%。包括可可粉、可可脂和可可液块。", "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] }
         ]
       },
       {
-        "id": "bc-cn",
-        "name": "中国落地",
+        "id": "bc-amea",
+        "name": "亚太、中东和非洲",
         "type": "group",
         "level": 1,
-        "category": "china",
+        "category": "region",
         "conf": "official",
-        "plain": "官网列出苏州工厂和上海办公室。苏州可联系生产、销售和创新中心；上海可联系巧克力学院和销售。",
+        "plain": "AMEA 巧克力销量 180,707 吨。集团称中国需求承压。年报子公司名单里，亚太相关主体包括新加坡的 Chocolate Asia Pacific 和 Cocoa Asia Pacific，以及日本、马来西亚公司。",
+        "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }],
+        "children": [
+          { "id": "bc-cn", "name": "大中华业务", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "集团 2023 年苏州工厂 15 周年文章称，苏州工厂服务北京、香港、上海、深圳和台北等地客户，这些地方有直接业务存在。中国区负责人姓名本次没有在年报中核对到。", "source": [{ "title": "Barry Callebaut：苏州工厂 15 周年", "url": "https://www.barry-callebaut.com/en/about-us/media/news-stories/celebrating-15-years-chocolate-happiness-suzhou-china" }] },
+          { "id": "bc-hk", "name": "Barry Callebaut Hong Kong Limited", "type": "company", "level": 2, "category": "region", "conf": "official", "plain": "年报子公司名单中的香港公司，持股 100%。香港收入未单列。", "source": [{ "title": "Barry Callebaut FY2024/25 年报子公司名单", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] },
+          { "id": "bc-sgchoc", "name": "Barry Callebaut Chocolate Asia Pacific", "type": "company", "level": 2, "category": "region", "conf": "official", "plain": "注册在新加坡的亚太巧克力公司，持股 100%。中国工厂文章称 2008 年前亚太只有新加坡一家巧克力工厂。", "source": [{ "title": "Barry Callebaut FY2024/25 年报子公司名单", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] },
+          { "id": "bc-sgcocoa", "name": "Barry Callebaut Cocoa Asia Pacific", "type": "company", "level": 2, "category": "region", "conf": "official", "plain": "注册在新加坡的亚太可可公司，持股 100%。中国可可粉销售是否经过这家公司，年报没有写。", "source": [{ "title": "Barry Callebaut FY2024/25 年报子公司名单", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] }
+        ]
+      },
+      {
+        "id": "bc-plant",
+        "name": "中国生产与创新",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "中国目前能在官网核对到的生产基地是苏州工厂。",
         "source": [{ "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }],
         "children": [
-          { "id": "bc-sz", "name": "苏州工厂", "type": "company", "level": 2, "category": "china", "conf": "official", "plain": "地址为苏州工业园区方中街 138 号。2008 年开业报道称面向食品制造商和专业用户。近年产能以开业时报道为准，最新产能未在本次检索中用年报核对。", "source": [{ "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }] },
-          { "id": "bc-sh", "name": "上海办公室与销售", "type": "internal", "level": 2, "category": "china", "conf": "official", "plain": "上海办公室地址为黄浦区半淞园路 388 号。公开职业资料能看到上海有销售经理，完整销售架构未公开。", "roles": ["销售经理"], "source": [{ "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }] },
-          { "id": "bc-academy", "name": "巧克力学院与应用支持", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "上海办公室对外提供巧克力学院联系入口，苏州提供创新中心入口。学院如何编制进销售团队，未公开。", "source": [{ "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }] }
+          { "id": "bc-sz", "name": "苏州工厂", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "苏州工业园区方中街 138 号。2008 年投产，起始产能约 1 万吨巧克力。此后增加白巧线和颜色风味线。2023 年文章称其为亚太较大工厂之一。最新产能未在年报单列。厂长在 2023 年文章中为 Newman Chang。", "roles": ["工厂生产", "Site Manager"], "source": [{ "title": "Barry Callebaut：苏州工厂 15 周年", "url": "https://www.barry-callebaut.com/en/about-us/media/news-stories/celebrating-15-years-chocolate-happiness-suzhou-china" }] },
+          { "id": "bc-rd", "name": "苏州巧克力研发中心公司", "type": "company", "level": 2, "category": "function", "conf": "official", "plain": "年报子公司：Barry Callebaut (Suzhou) Chocolate R&D Center Co., Ltd.，持股 100%，注册资本 13,970,504 元。官网苏州联系页也列出创新中心。研发人数未公开。", "source": [{ "title": "Barry Callebaut FY2024/25 年报子公司名单", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }] }
+        ]
+      },
+      {
+        "id": "bc-sales",
+        "name": "中国销售与客户支持",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "官网列出上海、北京、深圳的巧克力学院，以及苏州和上海的销售联系入口。完整销售架构、区域划分和薪资未公开。",
+        "source": [{ "title": "Callebaut 中国巧克力学院", "url": "https://www.callebaut.com/zh-CN/callebaut-chocolate-academy/locations/zhongguoqiaokelixueyuan" }],
+        "children": [
+          { "id": "bc-sh", "name": "上海办公室", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "黄浦区半淞园路 388 号。官网提供销售和巧克力学院联系入口。", "roles": ["销售"], "source": [{ "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }] },
+          { "id": "bc-bj", "name": "北京巧克力学院", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "朝阳区酒仙桥路 10 号恒通商务园。学院页称中国有北京、上海、深圳三家学院，兼做培训和面向生意的解决方案。", "source": [{ "title": "Callebaut 中国巧克力学院", "url": "https://www.callebaut.com/zh-CN/callebaut-chocolate-academy/locations/zhongguoqiaokelixueyuan" }] },
+          { "id": "bc-shac", "name": "上海巧克力学院", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "与上海办公室同一地址。学院中国区负责人在官网列为 Bing Feng。", "source": [{ "title": "Callebaut 中国巧克力学院", "url": "https://www.callebaut.com/zh-CN/callebaut-chocolate-academy/locations/zhongguoqiaokelixueyuan" }] },
+          { "id": "bc-szn", "name": "深圳办公室与巧克力学院", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "2020 年开业，集团称这是中国第四个办公室、第三家学院，服务华南食品制造商和工匠客户。2026 年学院页仍列出深圳地址。", "source": [{ "title": "Barry Callebaut 深圳办公室开业新闻", "url": "https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-inaugurates-new-office-and-chocolate-academy-center" }] },
+          { "id": "bc-gap", "name": "中国销售编制", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "公开职业资料能看到上海有销售经理，但这不是官方组织图。食品工业大客户、经销商和区域销售如何拆分，没有找到可核对的部门名单。中国销售薪资未公开。", "source": [{ "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }] }
         ]
       }
     ]
   },
   "financials": {
     "status": "未公开",
-    "summary": "中国区不单独公布收入和利润。下面只列集团 2024/25 财年公开数字，不能当成中国可可粉业务。",
+    "summary": "中国区不单独公布收入和利润。下面是集团数字，不能当成中国可可粉业务。",
     "public_figures": [
+      { "metric": "集团销售收入", "value": "148 亿瑞士法郎", "period": "FY2024/25", "accuracy": "官方年报" },
       { "metric": "集团销量", "value": "2,125,420 吨", "period": "FY2024/25", "accuracy": "官方年报", "note": "同比 -6.8%" },
-      { "metric": "可可产品销量", "value": "402,639 吨", "period": "FY2024/25", "accuracy": "官方年报", "note": "含可可粉、脂、液块，未拆可可粉" },
-      { "metric": "AMEA 销量", "value": "180,707 吨", "period": "FY2024/25", "accuracy": "官方年报", "note": "含中国，未单列中国" },
+      { "metric": "可可产品销量", "value": "402,639 吨", "period": "FY2024/25", "accuracy": "官方年报" },
+      { "metric": "Food Manufacturers 销量", "value": "1,421,778 吨", "period": "FY2024/25", "accuracy": "官方年报" },
+      { "metric": "AMEA 销量", "value": "180,707 吨", "period": "FY2024/25", "accuracy": "官方年报", "note": "含中国，未单列" },
       { "metric": "中国区收入", "value": "未公开", "period": "FY2024/25", "accuracy": "未公开" }
     ],
     "source": [{ "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" }]
   },
   "headcount": {
-    "company_wide": { "value": "未公开", "accuracy": "未公开", "note": "集团年报不按中国区披露人数。" },
-    "china": { "value": "未公开", "accuracy": "未公开" }
+    "company_wide": { "value": 13138, "as_of": "2025-08-31", "accuracy": "官方年报" },
+    "china": { "value": "未公开", "accuracy": "未公开", "note": "AMEA 员工 3,142 人，含亚太、中东和非洲，不是中国人数。" },
+    "regions": [
+      { "unit": "亚太、中东和非洲", "value": 3142, "accuracy": "官方年报" }
+    ]
   },
   "compensation": {
     "company_level": { "value": "未公开", "accuracy": "未公开" },
     "departments": "中国销售薪资未找到可核对的在招公示。",
-    "china": {
-      "accuracy": "未公开",
-      "bands": [],
-      "note": "截至 2026-12-29，官方招聘站未见带薪资的中国销售岗位。不要用其他国家岗位工资代替。"
-    }
+    "china": { "accuracy": "未公开", "bands": [], "note": "截至本次检索，未见带薪资的中国销售岗位。" }
   },
   "work_intensity": {
     "overall": { "rating": "反馈不足", "rationale": "没有找到中国销售团队的公开强度评价。" },
@@ -97,17 +142,17 @@
     "caveat": "反馈不足。"
   },
   "china_footprint": {
-    "cities": ["苏州", "上海"],
-    "summary": "官网确认苏州工厂和上海办公室。北京、深圳办事处出现在较旧的第三方介绍里，本次未在官网联系页复核，不写入城市清单。",
-    "entities": ["Barry Callebaut (Suzhou) Chocolate Co., Ltd. 苏州工厂", "上海办公室"],
-    "source": [{ "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }]
+    "cities": ["苏州", "上海", "北京", "深圳"],
+    "summary": "工厂在苏州。学院页列出北京、上海、深圳。香港、台北在集团文章中被列为有直接业务存在的市场，办公室细节本次未再核。",
+    "entities": ["Barry Callebaut (Suzhou) Chocolate Co., Ltd."],
+    "source": [{ "title": "Callebaut 中国巧克力学院", "url": "https://www.callebaut.com/zh-CN/callebaut-chocolate-academy/locations/zhongguoqiaokelixueyuan" }]
   },
   "sources": [
     { "title": "Barry Callebaut FY2024/25 全年业绩", "url": "https://www.barry-callebaut.com/system/files/2025-11/Barry-Callebaut-Group-Full-Year-Results-Fiscal-Year%202024-25.pdf" },
-    { "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }
+    { "title": "Callebaut 中国巧克力学院", "url": "https://www.callebaut.com/zh-CN/callebaut-chocolate-academy/locations/zhongguoqiaokelixueyuan" }
   ],
   "footer": {
-    "reading": "集团销量和中国需求表述来自 2024/25 财年业绩。中国办公地点来自品牌官网。中国销售编制、客户名单和薪资未公开。法律主体名称在不同公开页面不完全一致，已注明。",
+    "reading": "集团数字来自 2024/25 财年报告。中国工厂、办公室和学院来自官网和集团新闻。中国销售部门、客户集中度和薪资没有公开来源，页面没有补画这些节点。",
     "sources": [
       { "title": "Callebaut 中国联系页", "url": "https://www.callebaut.com/en/cacom-contact/contact-select-form/location/CN" }
     ],

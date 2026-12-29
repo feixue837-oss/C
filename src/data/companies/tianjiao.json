@@ -8,21 +8,28 @@
   "atlas_group": "food",
   "country_hq": "山东菏泽",
   "industry": "食品原料：粉末油脂、植物基、淀粉糖、固体饮料",
-  "ownership": "新三板挂牌，875025；2026-01-21 挂牌。媒体报道正在北交所上市辅导",
+  "ownership": "新三板挂牌，875025。实际控制人张钊、赵彤",
   "listed": true,
-  "one_liner": "讨论稿点名的文辉食品缺少近年审计财务和销售编制，本页改用有公开转让说明书的天骄生物。它做粉末油脂，销售按生产商和贸易商直销，并提供配方与打样支持。",
+  "one_liner": "粉末油脂企业。公开转让说明书给出 14 个内部部门、四家主要子公司和直销模式。2025 年报可核对全年收入、分产品和内外销。",
   "careers_url": "https://www.quanzhi.com/job/6995d298fc45f410491939e3",
   "careers_label": "公开招聘：销售主管",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "业务与生产" },
+    { "id": "function", "label": "职能" },
+    { "id": "region", "label": "区域与渠道" }
+  ],
   "chain": {
     "industry_id": "food",
     "position": "植脂末制造，直销食品工厂、餐饮连锁和配料贸易商",
     "stages": ["process", "formula", "channel", "customer"],
     "cluster": "山东菏泽",
     "legal_entity": "山东天骄生物技术股份有限公司",
-    "legal_note": "公开转让说明书签署时尚未完成挂牌。2026 年 1 月新三板挂牌信息来自东方财富和媒体。"
+    "legal_note": "部门名单来自 2025 年公开转让说明书。2025 年全年财务来自审计报告。"
   },
   "filter_mode": "category",
-  "search_placeholder": "搜索贸易商、打样、销售主管",
+  "search_placeholder": "搜索营销管理中心、国内事业部、天美生物、国际事业部",
   "header_layout": "foreign",
   "finance_layout": "foreign",
   "people_layout": "foreign",
@@ -33,68 +40,131 @@
     "level": 0,
     "category": "governance",
     "conf": "official",
-    "plain": "说明书披露 2024 年营业收入 12.75 亿元，2025 年上半年 5.80 亿元。粉末油脂收入占主营业务收入超过 75%。董事长张钊，总经理李海岭。",
-    "scale": ["2024 年营业收入 12.75 亿元", "2025-06-30 员工 894 人", "销售人员 123 人"],
-    "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }],
+    "plain": "2025 年营业收入 13.00 亿元，归母净利润 1.16 亿元。粉末油脂收入 9.78 亿元。董事长张钊，总经理李海岭。说明书披露内部设 14 个部门。",
+    "scale": ["2025 年营业收入 13.00 亿元", "2025-06-30 员工 894 人", "销售人员 123 人"],
+    "source": [
+      { "title": "天骄生物 2025 年审计报告及财务报表附注", "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821663288_1.pdf" },
+      { "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }
+    ],
     "children": [
       {
         "id": "tj-gov",
-        "name": "治理与经营班子",
+        "name": "股东会、董事会与经营班子",
         "type": "parent",
         "level": 1,
         "category": "governance",
         "conf": "official",
-        "plain": "实际控制人张钊、赵彤。说明书披露的董事高管如下。",
+        "plain": "张钊、赵彤通过天久集团和员工持股平台合计控制 84.35% 表决权。公司实行董事会领导下的总经理负责制。",
         "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }],
         "children": [
-          { "id": "tj-chair", "name": "董事长 张钊", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "实际控制人。通过天久集团和员工持股平台合计控制 84.35% 表决权。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
-          { "id": "tj-gm", "name": "董事兼总经理 李海岭", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "历任副总经理、执行董事兼经理，现任董事兼总经理。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
-          { "id": "tj-sales-vp", "name": "董事兼副总经理 王华东", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "早年从事销售业务员，后任子公司销售相关职务。现任董事兼副总经理。说明书没有写他分管全部销售。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] }
+          { "id": "tj-chair", "name": "董事长 张钊", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "实际控制人之一。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-gm", "name": "董事兼总经理 李海岭", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "负责日常经营。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-whd", "name": "董事兼副总经理 王华东", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "曾任天美生物销售部经理、天久生物执行董事兼总经理。说明书没有写他分管全部销售。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-zbs", "name": "董事兼副总经理 张宝山", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "现任天美生物执行董事兼总经理。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-sec", "name": "董事会秘书", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "说明书单列董事会秘书，下辖证券事务部，负责信息披露和投资者关系。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] }
         ]
       },
       {
-        "id": "tj-sales",
-        "name": "销售组织",
+        "id": "tj-subs",
+        "name": "生产子公司",
         "type": "group",
         "level": 1,
         "category": "business",
         "conf": "official",
-        "plain": "说明书称直销，客户分为生产商和贸易商，都是买断式销售。生产商用于乳品、咖啡、奶茶、烘焙等加工；贸易商再用自己的渠道销售。2025 年 6 月 30 日销售人员 123 人，占 13.76%。",
-        "roles": ["生产商客户销售", "贸易商客户销售", "出口客户"],
+        "plain": "三家生产型全资子公司都做粉末油脂、植物基、淀粉糖和固体饮料。凯瑞玛商贸未实际经营，2026 年公司拟注销。",
         "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }],
         "children": [
-          { "id": "tj-oem", "name": "生产商客户", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "直接供货给食品工业企业，以及奶茶、咖啡、烘焙连锁。定制化要求高的餐饮客户是说明书点名要持续开拓的方向。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
-          { "id": "tj-trader", "name": "贸易商客户", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "贸易商基于自身客户和渠道销售公司产品。2024 年前五名客户合计占 15.31%，其中有境外贸易和乳品公司。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
-          { "id": "tj-app", "name": "配方及工艺支持", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "说明书称售前调研客户风味和工艺，打样后做小样、中样，再批量生产。这是销售能调用的应用支持，不是单独披露的部门编制。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
-          { "id": "tj-job", "name": "销售主管岗位", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "2026-07-06 公开招聘销售主管，要求有植脂末及茶饮、烘焙渠道经验，底薪 3000 元加提成，综合 1–1.8 万/月。根据招聘整理。", "roles": ["销售主管"], "source": [{ "title": "天骄生物销售主管招聘", "url": "https://www.quanzhi.com/job/6995d298fc45f410491939e3" }] }
+          { "id": "tj-tm", "name": "山东天美生物技术有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "全资。住所在菏泽开发区。2024 年营业收入 3.53 亿元，净利润 5957.41 万元。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-tjbio", "name": "山东天久生物技术有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "全资。住所在陈集镇工业区。2024 年营业收入 1.96 亿元，净利润 1314.41 万元。研发部经理张秋爱。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-yty", "name": "菏泽圆天缘生物科技有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "全资。住所在定陶。2024 年营业收入 2.40 亿元，净利润 1252.47 万元。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-krm", "name": "山东凯瑞玛商贸有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "全资销售公司。说明书披露报告期内营业收入为 0。2026 年半年报仍无收入，公司公告拟注销。", "source": [{ "title": "经济观察网：天骄生物拟注销凯瑞玛", "url": "http://www.eeo.com.cn/2026/1112/1090674.shtml" }] }
+        ]
+      },
+      {
+        "id": "tj-ops",
+        "name": "研发、采购、制造与质量",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "说明书列出的内部部门。采购以产定采，主要原料是糖、油脂和乳制品。",
+        "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }],
+        "children": [
+          { "id": "tj-rd", "name": "研发中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "负责新产品、配方和工艺。技术部部长李子来。2025 年上半年研发项目包括粉末油脂和咖啡功能配料。技术人员 65 人（2025-06-30）。", "roles": ["技术研发"], "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-buy", "name": "物资采购中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "采购原辅料、包材和备件，维护合格供应商。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-mfg", "name": "制造中心", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "按销售订单安排生产并交付，参与新产品试制。生产人员 523 人（2025-06-30）。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-qc", "name": "质量控制中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "检验原料、半成品和成品，处理客户投诉。公司通过 ISO9001、ISO22000、FSSC22000 等认证。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-asset", "name": "资产管理中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "负责仓储、固定资产和采购申请、出入库。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] }
+        ]
+      },
+      {
+        "id": "tj-sales",
+        "name": "营销管理中心",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "说明书称营销管理中心负责国内外销售网络、市场开发、合同和售后。销售模式是直销，客户分为生产商和贸易商。2025 年内销 7.86 亿元，外销 4.84 亿元。",
+        "roles": ["销售总监", "国内事业部", "国际事业部"],
+        "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }, { "title": "天骄生物 2025 年审计报告", "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821663288_1.pdf" }],
+        "children": [
+          { "id": "tj-dom", "name": "国内事业部", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "挂牌问询回复的员工持股名单出现国内事业部经理、副经理和销售员。部门编制人数未公开。", "roles": ["国内事业部经理", "国内销售员"], "source": [{ "title": "天骄生物挂牌问询函回复", "url": "https://pdf.dfcfw.com/pdf/H2_AN202511261788787542_1.pdf" }] },
+          { "id": "tj-intl", "name": "国际事业部", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "问询回复名单出现国际事业部经理和副经理。2025 年外销收入 4.84 亿元。", "roles": ["国际事业部经理"], "source": [{ "title": "天骄生物挂牌问询函回复", "url": "https://pdf.dfcfw.com/pdf/H2_AN202511261788787542_1.pdf" }] },
+          { "id": "tj-oem", "name": "生产商客户", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "直接供货给食品工厂，以及奶茶、咖啡、烘焙连锁。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-trader", "name": "贸易商客户", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "贸易商买断后再销售。2024 年前五名客户合计占 15.31%。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-app", "name": "配方及工艺支持", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "售前调研、打样、小样中样后再量产。这是研发和销售共同使用的模式，不是单独披露的部门编制。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-job", "name": "销售主管岗位", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "2026-07-06 招聘销售主管，底薪 3000 元加提成，综合 1–1.8 万/月。根据招聘整理。", "roles": ["销售主管"], "source": [{ "title": "天骄生物销售主管招聘", "url": "https://www.quanzhi.com/job/6995d298fc45f410491939e3" }] }
+        ]
+      },
+      {
+        "id": "tj-support",
+        "name": "其他职能中心",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "说明书列出的其余部门。管理人员 183 人（2025-06-30），没有再拆到每个中心。",
+        "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }],
+        "children": [
+          { "id": "tj-fin", "name": "财务管理中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "核算、预算、资金和税务。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-hr", "name": "人力资源管理中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "招聘、培训、薪酬和考核。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-admin", "name": "行政管理中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "行政、档案、接待和后勤。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-audit", "name": "内部审计部", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "检查公司和子公司内控。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-legal", "name": "法务中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "法务合规。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-it", "name": "信息管理中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "信息系统规划和维护。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] },
+          { "id": "tj-ehs", "name": "安环管理中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "安全生产和环保。", "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }] }
         ]
       }
     ]
   },
   "financials": {
     "status": "已核实",
-    "fiscal_year": "2024 年及 2025 年上半年",
+    "fiscal_year": "2025 年",
     "currency": "人民币",
     "accuracy": "官方年报",
-    "total_revenue": { "display": "12.75 亿元", "yoy": "2024 年，相对 2023 年 11.54 亿元" },
+    "total_revenue": { "display": "13.00 亿元", "yoy": "相对 2024 年 12.75 亿元" },
     "segments": [
-      { "name": "2023 年营业收入", "value": 115355.11, "display": "11.54 亿元", "share": "综合毛利率 21.56%" },
-      { "name": "2024 年营业收入", "value": 127534.15, "display": "12.75 亿元", "share": "综合毛利率 24.36%" },
-      { "name": "2025 年上半年营业收入", "value": 57981.60, "display": "5.80 亿元", "share": "综合毛利率 22.07%" }
+      { "name": "粉末油脂", "value": 97826.16, "display": "9.78 亿元", "share": "2025 年主营" },
+      { "name": "固体饮料", "value": 10676.63, "display": "1.07 亿元", "share": "2025 年主营" },
+      { "name": "植物基产品", "value": 9602.77, "display": "0.96 亿元", "share": "2025 年主营" },
+      { "name": "淀粉糖", "value": 8304.33, "display": "0.83 亿元", "share": "2025 年主营" },
+      { "name": "内销", "value": 78600.91, "display": "7.86 亿元", "share": "2025 年主营" },
+      { "name": "外销", "value": 48419.41, "display": "4.84 亿元", "share": "2025 年主营" }
     ],
-    "segments_note": "粉末油脂收入占主营业务收入的比例分别为 75.91%、77.55% 和 77.31%。经济观察网 2026-06-08 称 2025 年营收约 13 亿元、归母净利润 1.16 亿元，该全年数来自媒体，不是本次打开的挂牌后年报。",
+    "segments_note": "分产品和内外销来自 2025 年审计报告附注，口径是主营业务收入 12.70 亿元，不是含其他业务的 13.00 亿元。",
     "cost_breakdown": [
-      { "item": "销售费用率", "amount": "约 4.5%–4.6%", "note": "说明书：报告期销售费用占收入 4.54%、4.64%、4.58%" }
+      { "item": "营业成本", "amount": "10.24 亿元", "note": "合并营业成本 1,024,252,876.84 元" },
+      { "item": "归母净利润", "amount": "1.16 亿元", "note": "116,015,701.69 元；2024 年为 1.44 亿元" }
     ],
-    "note": "2024 年前五名客户销售额 1.95 亿元，占比 15.31%。直接材料占主营业务成本的比例 2023 年 84.81%、2024 年 83.50%。",
+    "note": "2026 年上半年营业收入 5.78 亿元，同比微降；归母净利润 4068.38 万元，同比下降。媒体称原因包括原材料涨价和汇兑损失。",
     "source": [
-      { "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" },
-      { "title": "经济观察网：天骄生物冲刺上市", "url": "http://www.eeo.com.cn/2026/0608/906906.shtml" }
+      { "title": "天骄生物 2025 年审计报告", "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821663288_1.pdf" },
+      { "title": "经济观察网：天骄生物拟注销凯瑞玛", "url": "http://www.eeo.com.cn/2026/1112/1090674.shtml" }
     ]
   },
   "headcount": {
-    "company_wide": { "value": 894, "as_of": "2025-06-30", "accuracy": "官方年报", "note": "含退休返聘。劳动合同工 852 人。" },
-    "china": { "value": 894, "as_of": "2025-06-30", "accuracy": "官方年报", "note": "说明书披露的在册员工，生产基地在山东。" },
+    "company_wide": { "value": 894, "as_of": "2025-06-30", "accuracy": "官方年报", "note": "来自公开转让说明书。2025 年末人数本次未在审计报告摘录中看到。" },
+    "china": { "value": 894, "as_of": "2025-06-30", "accuracy": "官方年报" },
     "departments": [
       { "unit": "生产人员", "value": 523, "accuracy": "官方年报" },
       { "unit": "管理人员", "value": 183, "accuracy": "官方年报" },
@@ -110,9 +180,9 @@
       "currency": "人民币",
       "as_of": "2026-07-06",
       "bands": [
-        { "role": "销售主管", "cities": "菏泽", "range": "底薪 3000 元 + 提成，综合 1–1.8 万/月", "note": "要求 3 年以上茶饮、烘焙或饮料渠道经验" }
+        { "role": "销售主管", "cities": "菏泽", "range": "底薪 3000 元 + 提成，综合 1–1.8 万/月", "note": "要求茶饮、烘焙或饮料渠道经验" }
       ],
-      "note": "只找到这一条带薪资的销售招聘。提成公式未公开。"
+      "note": "只找到这一条带薪资的销售招聘。"
     }
   },
   "work_intensity": {
@@ -122,15 +192,17 @@
   },
   "china_footprint": {
     "cities": ["菏泽"],
-    "summary": "总部和生产在菏泽。销售覆盖国内和出口，异地办公地点说明书未列全。",
+    "summary": "母公司和三家生产子公司都在菏泽。销售覆盖国内和出口。",
+    "entities": ["山东天美生物", "山东天久生物", "菏泽圆天缘生物"],
     "source": [{ "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }]
   },
   "sources": [
     { "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" },
-    { "title": "天骄生物新三板资料", "url": "https://xinsanban.eastmoney.com/F10/CompanyInfo/Introduction/875025" }
+    { "title": "天骄生物 2025 年审计报告", "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821663288_1.pdf" },
+    { "title": "天骄生物挂牌问询函回复", "url": "https://pdf.dfcfw.com/pdf/H2_AN202511261788787542_1.pdf" }
   ],
   "footer": {
-    "reading": "财务、客户、销售模式和人数来自 2025 年公开转让说明书。2025 年全年营收来自 2026 年媒体报道。销售主管薪资来自 2026 年招聘。文辉食品未建档，因为缺少对等的公开财务和销售组织资料。",
+    "reading": "14 个部门、子公司和销售模式来自公开转让说明书。国内事业部、国际事业部的岗位名称来自问询回复中的员工持股名单，不是完整编制表。2025 年收入和利润来自审计报告。",
     "sources": [
       { "title": "天骄生物公开转让说明书", "url": "https://pdf.dfcfw.com/pdf/H2_AN202509291752868742_1.pdf" }
     ],
