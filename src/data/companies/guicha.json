@@ -8,21 +8,28 @@
   "atlas_group": "food",
   "country_hq": "贵州铜仁江口",
   "industry": "抹茶原料及深加工",
-  "ownership": "未上市。公开报道同时出现贵州贵茶（集团）有限公司和贵州铜仁贵茶茶业股份有限公司",
+  "ownership": "未上市。公开报道同时使用贵州贵茶（集团）有限公司和贵州铜仁贵茶茶业股份有限公司",
   "listed": false,
-  "one_liner": "铜仁抹茶链主企业。公开口径以 B 端原料供应为主，近年开始做 C 端。销量和产值来自采访，销售分工主要从招聘岗位还原。",
+  "one_liner": "铜仁抹茶链主企业。没有年报，也没有官方组织图。下面按报道能核对的治理、基地、联盟、研发检测和销售分工展开；招聘还原的岗位单独标明。",
   "careers_url": "https://www.liepin.com/job/1982943275.shtml",
   "careers_label": "抹茶原料销售经理招聘",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "业务与生产" },
+    { "id": "function", "label": "研发与检测" },
+    { "id": "region", "label": "区域与渠道" }
+  ],
   "chain": {
     "industry_id": "food",
     "position": "抹茶种植加工与 B 端销售，兼做出口和零售",
     "stages": ["raw", "process", "formula", "channel", "customer"],
     "cluster": "贵州铜仁江口",
     "legal_entity": "公开报道并用两个名称",
-    "legal_note": "中新网采访对象写作贵州铜仁贵茶茶业股份有限公司，贵州日报写作贵州贵茶（集团）有限公司。招聘页也分别使用这两个名称。本次未完成股权关系核对，不把其中一个写成唯一主体。"
+    "legal_note": "铜仁日报 2026-06-02 写：贵州铜仁贵茶茶业股份有限公司是贵州（贵茶）集团有限公司控股子公司。招聘页也分别使用这两个名称。股权比例未在本次打开的工商档案中核对。"
   },
   "filter_mode": "category",
-  "search_placeholder": "搜索抹茶原料、区域销售、大客户",
+  "search_placeholder": "搜索江口工厂、贵茶联盟、大客户、外贸、检测实验室",
   "header_layout": "foreign",
   "finance_layout": "foreign",
   "people_layout": "foreign",
@@ -33,23 +40,56 @@
     "level": 0,
     "category": "governance",
     "conf": "public",
-    "plain": "中新网 2026-01-16 采访：2025 年抹茶销量 2500 吨，出口 1300 吨。贵州日报：综合产值 7.5 亿元，主要作为 B 端原料供应。这些不是审计收入。",
+    "plain": "中新网采访：2025 年抹茶销量 2500 吨，出口 1300 吨。贵州日报：综合产值 7.5 亿元。这些不是审计收入。公司没有公开内部组织图，能再往下拆的主要是报道中的基地、联盟和销售岗位。",
     "source": [
       { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" },
-      { "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }
+      { "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }
     ],
     "children": [
       {
+        "id": "gc-gov",
+        "name": "集团与控股子公司",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "public",
+        "plain": "多彩贵州网 2025-02-27 采访对象为贵州贵茶（集团）有限公司董事长兼总经理蒙祖德。2024 年招聘公告称集团注册资本 1.9 亿元，旗下 7 家全资子公司及 1 家控股公司。完整子公司名单本次没有逐一核对。",
+        "source": [
+          { "title": "中国茶叶流通协会转载：贵茶集团的雄心", "url": "https://www.ctma.com.cn/hangyeyaowen/80406.html" },
+          { "title": "2024 贵州贵茶集团招聘公告转载", "url": "https://duyun.huatu.com/2024/0125/1852212.html" }
+        ],
+        "children": [
+          { "id": "gc-share", "name": "贵州铜仁贵茶茶业股份有限公司", "type": "company", "level": 2, "category": "governance", "conf": "public", "plain": "铜仁日报称其为集团控股子公司，2017 年落户铜仁，累计投资 8 亿元，建成占地 340 亩的产业园。", "source": [{ "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }] },
+          { "id": "gc-food", "name": "贵州贵贵抹茶食品有限公司", "type": "company", "level": 2, "category": "business", "conf": "public", "plain": "2024 年 12 月成立，同步组建食品研发、生产管理和产品开发团队。报道当时称食品厂仍在筹备。", "source": [{ "title": "中国茶叶流通协会转载：贵茶集团的雄心", "url": "https://www.ctma.com.cn/hangyeyaowen/80406.html" }] }
+        ]
+      },
+      {
         "id": "gc-mfg",
-        "name": "茶园与工厂",
+        "name": "茶园、联盟与工厂",
         "type": "group",
         "level": 1,
         "category": "business",
         "conf": "public",
-        "plain": "报道称江口基地有全球较大的单体抹茶精制工厂，年产能超过 4000 吨。企业人士称每批抹茶经过多项农残检测。",
-        "source": [{ "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" }],
+        "plain": "报道口径不完全一致：较早招聘页写凤冈、江口、久安三大基地和 61 家联盟企业；铜仁日报 2026 年写联盟联结 26 个县 73 家企业、辐射 20 万亩欧标茶园。",
+        "source": [{ "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }],
         "children": [
-          { "id": "gc-base", "name": "江口抹茶精制基地", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "地方报道称 2025 年新建磨粉和碾茶精制产线，并建冷链仓储。具体子公司名单未公开。", "source": [{ "title": "中国茶叶流通协会转载：江口抹茶产业集群", "url": "https://www.ctma.com.cn/hangyeyaowen/83161.html" }] }
+          { "id": "gc-base", "name": "江口抹茶精制基地", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "铜仁日报：4 条碾茶精制线和 5 条抹茶精制线，抹茶年产能 4000 吨；碾茶冷库 4000 吨；4 条抹茶食品生产线年产能 4000 吨。", "source": [{ "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }] },
+          { "id": "gc-alliance", "name": "贵茶联盟与订单茶园", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "模式是龙头企业、联盟企业和农户。联盟按统一种植、农资、加工、欧盟质量和包装销售管理，并用茶源大数据追溯。联盟企业不是贵茶的内部部门。", "source": [{ "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }] },
+          { "id": "gc-otherbase", "name": "凤冈、久安等其他基地", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "人才网站公司介绍写有遵义凤冈、铜仁江口、花溪久安三大生产基地，并点名贵州凤冈贵茶有限公司、贵州久安古茶树茶业有限公司。这是第三方转载的公司介绍，不是年报。", "source": [{ "title": "贵州人才信息网：贵茶集团介绍", "url": "https://ylt.gzrc.com.cn/company/cm1650886807311/" }] }
+        ]
+      },
+      {
+        "id": "gc-rd",
+        "name": "研发与检测",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "public",
+        "plain": "铜仁日报称产业园有抹茶研究中心、欧标抹茶研究所和江南大学国家技术转移中心江口分中心。这些是公开报道中的平台名称。",
+        "source": [{ "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }],
+        "children": [
+          { "id": "gc-lab", "name": "检测实验室", "type": "internal", "level": 2, "category": "function", "conf": "public", "plain": "公司 LinkedIn 称 2026-10-09 启用约 1800 平方米检测实验室，并称获得 CMA 和 CNAS。招聘有 CNAS 实验室技术负责人，挂牌 8000–12000 元/月。", "roles": ["CNAS 实验室技术负责人"], "source": [{ "title": "贵茶 CNAS 实验室技术负责人招聘", "url": "https://www.quanzhi.com/job/6a0bae5ba35f11329353cc5a" }] },
+          { "id": "gc-app", "name": "抹茶应用与食品研发岗位", "type": "internal", "level": 2, "category": "function", "conf": "public", "plain": "2026 年招聘烘焙食品研发经理/总监，职责包括给 B 端烘焙客户打样和应用方案，挂牌 10000–18000 元/月。另有江口研发技术员，挂牌 4000–5000 元/月。根据招聘整理。", "roles": ["烘焙食品研发", "研发技术员"], "source": [{ "title": "贵茶烘焙食品研发经理招聘", "url": "https://zhaodagong.com/job/26694817" }] }
         ]
       },
       {
@@ -59,12 +99,13 @@
         "level": 1,
         "category": "business",
         "conf": "public",
-        "plain": "贵州日报采访销售总监李云，谈的是 C 端网点和零售。B 端销售架构没有官方组织图，下面按招聘岗位还原。",
+        "plain": "贵州日报采访销售总监李云，谈的是 C 端网点和零售。B 端销售没有官方组织图。",
         "source": [{ "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }],
         "children": [
-          { "id": "gc-b2b", "name": "抹茶原料区域销售", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "招聘职责：负责区域餐饮渠道里的饮品、烘焙、工业经销客户和龙头餐饮客户，并为经销商及大客户提供销售支持和应用服务。南昌挂牌 7–9 千/月，北京挂牌 1–1.5 万/月。", "roles": ["抹茶原料销售经理", "抹茶销售代表"], "source": [{ "title": "贵茶抹茶原料销售经理（南昌）", "url": "https://www.liepin.com/job/1982943275.shtml" }, { "title": "贵茶抹茶销售经理（北京）", "url": "https://zhaodagong.com/job/24168164" }] },
-          { "id": "gc-export", "name": "出口与海外客户", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "报道称产品出口到 50 多个国家和地区，并在洛杉矶、巴黎、吉隆坡设销售办事处。海外销售编制未公开。", "source": [{ "title": "贵州日报：再不扩产就要欠货", "url": "https://szb.eyesnews.cn/pc/cont/202603/26/content_176230.html" }] },
-          { "id": "gc-c", "name": "C 端零售", "type": "internal", "level": 2, "category": "china", "conf": "public", "plain": "2025 年 C 端营收同比翻倍，零售网点突破 500 家。这是另一条销售线，本图谱只作对照。", "source": [{ "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }] }
+          { "id": "gc-b2b", "name": "抹茶原料区域销售", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "招聘职责：区域餐饮渠道里的饮品、烘焙、工业经销客户和龙头餐饮客户，并为经销商及大客户提供销售支持和应用服务。南昌挂牌 7000–9000 元/月，北京挂牌 10000–15000 元/月。根据招聘整理。", "roles": ["抹茶原料销售经理", "抹茶销售代表"], "source": [{ "title": "贵茶抹茶原料销售经理（南昌）", "url": "https://www.liepin.com/job/1982943275.shtml" }] },
+          { "id": "gc-export", "name": "出口与海外客户", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "报道称产品出口到 50 多个国家和地区，并在洛杉矶、巴黎、吉隆坡设销售办事处。海外编制未公开。LinkedIn 公司页能看到外贸和区域销售职务，这不是官方编制。", "source": [{ "title": "贵州日报：再不扩产就要欠货", "url": "https://szb.eyesnews.cn/pc/cont/202603/26/content_176230.html" }] },
+          { "id": "gc-c", "name": "C 端零售", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "2025 年 C 端营收同比翻倍，零售网点突破 500 家。销售总监李云在报道中谈这条线。", "source": [{ "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }] },
+          { "id": "gc-gap", "name": "还能核对到的组织深度", "type": "internal", "level": 2, "category": "function", "conf": "public", "plain": "采购部门、区域销售编制、客户集中度和审计收入都没有公开。招聘能看到销售、研发和检测岗位，但不能据此画出完整部门图。", "source": [{ "title": "2024 贵州贵茶集团招聘公告转载", "url": "https://duyun.huatu.com/2024/0125/1852212.html" }] }
         ]
       }
     ]
@@ -76,15 +117,15 @@
       { "metric": "抹茶销量", "value": "2500 吨", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "2024 年为 1200 吨" },
       { "metric": "出口量", "value": "1300 吨", "period": "2025", "accuracy": "公开披露/媒体估算" },
       { "metric": "综合产值", "value": "7.5 亿元", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "产值不是营业收入" },
-      { "metric": "年产能", "value": "超过 4000 吨", "period": "2025–2026 报道", "accuracy": "公开披露/媒体估算" }
+      { "metric": "抹茶年产能", "value": "4000 吨", "period": "2026 年铜仁日报", "accuracy": "公开披露/媒体估算" }
     ],
     "source": [
       { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" },
-      { "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }
+      { "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }
     ]
   },
   "headcount": {
-    "company_wide": { "value": "未公开", "accuracy": "未公开", "note": "第三方招聘页写 500–999 人，未采用为官方人数。" },
+    "company_wide": { "value": "未公开", "accuracy": "未公开", "note": "第三方招聘页写 500–999 人，未采用为官方人数。LinkedIn 显示的员工数明显偏低，也不采用。" },
     "china": { "value": "未公开", "accuracy": "未公开" }
   },
   "compensation": {
@@ -97,10 +138,11 @@
       "bands": [
         { "role": "抹茶原料销售经理", "cities": "南昌", "range": "7,000–9,000 元/月", "note": "猎聘" },
         { "role": "抹茶销售经理", "cities": "北京", "range": "10,000–15,000 元/月", "note": "前程无忧转载" },
-        { "role": "抹茶销售经理", "cities": "南宁、南京", "range": "7,000–9,000 元/月", "note": "招聘汇总页" },
-        { "role": "抹茶零售食品销售经理", "cities": "毕节", "range": "6,000–8,000 元/月", "note": "2026-11-25，偏零售渠道" }
+        { "role": "烘焙食品研发经理/总监", "cities": "铜仁", "range": "10,000–18,000 元/月", "note": "2026-11-24" },
+        { "role": "CNAS 实验室技术负责人", "cities": "铜仁江口", "range": "8,000–12,000 元/月", "note": "2026-08-12" },
+        { "role": "研发技术员", "cities": "铜仁江口", "range": "4,000–5,000 元/月", "note": "鱼泡网转载" }
       ],
-      "note": "提成比例未公开。北京岗位明显高于其他城市。"
+      "note": "提成比例未公开。"
     }
   },
   "work_intensity": {
@@ -110,17 +152,17 @@
   },
   "china_footprint": {
     "cities": ["铜仁", "江口", "贵阳", "北京", "南昌", "南京", "南宁"],
-    "summary": "生产在江口。销售城市来自招聘地点，不是完整网点。",
+    "summary": "生产和检测在江口。销售城市来自招聘地点。",
     "source": [{ "title": "贵茶抹茶原料销售经理（南昌）", "url": "https://www.liepin.com/job/1982943275.shtml" }]
   },
   "sources": [
-    { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" },
-    { "title": "贵州日报：贵茶集团销售与 C 端", "url": "https://szb.eyesnews.cn/pc/cont/202605/31/content_181134.html" }
+    { "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" },
+    { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" }
   ],
   "footer": {
-    "reading": "销量和产值来自 2026 年采访。销售分工主要来自招聘，已标明是推断。两个公司名称并存，主体关系未完全核实。客户集中度未公开。",
+    "reading": "销量和产值来自采访。工厂产线来自铜仁日报。销售分工主要来自招聘。两个公司名称的控股关系来自铜仁日报，股权比例未再核。没有年报，所以组织树到不了佳禾、天骄那种部门深度。",
     "sources": [
-      { "title": "中新网：2025 年贵州铜仁抹茶销量翻倍", "url": "https://www.chinanews.com.cn/cj/2026/01-16/10553131.shtml" }
+      { "title": "铜仁日报：梵净星图", "url": "https://szb.tongren.gov.cn/trrb/content/202606/02/content_77044.html" }
     ],
     "careers": true
   }

@@ -6,85 +6,126 @@
   "nav_sub": "奥兰 · 可可原料",
   "sort": 24,
   "atlas_group": "food",
-  "country_hq": "集团源自 Olam；中国销售主体在上海",
+  "country_hq": "母公司 Olam Group 在新加坡；中国销售主体在上海",
   "industry": "食品原料：可可粉、可可脂、可可液块，并有咖啡、乳原料、坚果和香辛料",
-  "ownership": "ofi（Olam Food Ingredients）在华业务；中国区财务未公开",
+  "ownership": "Olam Group 旗下 ofi；中国可可收入未公开",
   "listed": false,
-  "one_liner": "讨论稿里的“奥兰”对应现在的 ofi。本页只看中国可可销售：上海主体、客户解决方案中心，以及公开招聘里能看到的连锁大客户打法。中国收入和完整销售架构未公开。",
+  "one_liner": "先看 ofi 在 Olam Group 里的位置，再看可可平台、亚太加工和上海销售与应用中心。中国团队编制没有官方组织图，能核对的岗位单独标明。",
   "careers_url": "https://careers.ofi.com/",
   "careers_label": "ofi 招聘",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "集团" },
+    { "id": "business", "label": "业务" },
+    { "id": "function", "label": "应用与创新" },
+    { "id": "region", "label": "区域与中国落地" }
+  ],
   "chain": {
     "industry_id": "food",
     "position": "进口可可原料并在中国做工业客户销售与应用共创",
     "stages": ["raw", "formula", "channel", "customer"],
     "cluster": "上海",
-    "legal_entity": "翱兰食品（上海）有限公司",
-    "legal_note": "工商与海关信息来自第三方企业库，参保人数等不是公司年报。官网确认上海有客户解决方案中心。"
+    "legal_entity": "翱兰食品（上海）有限公司；Olam Group 年报另列 Olam Shanghai Limited",
+    "legal_note": "两个上海主体的关系本次没有用工商档案核完。海关进口记录来自第三方企业库，对应翱兰食品（上海）。"
   },
   "filter_mode": "category",
-  "search_placeholder": "搜索可可、上海、大客户、解决方案中心",
+  "search_placeholder": "搜索可可、上海解决方案中心、deZaan、大客户",
   "header_layout": "foreign",
   "finance_layout": "foreign",
   "people_layout": "foreign",
   "org_tree": {
     "id": "ofi-root",
-    "name": "ofi 中国食品原料业务",
+    "name": "ofi（Olam Food Ingredients）",
     "type": "group",
     "level": 0,
-    "category": "china",
-    "conf": "public",
-    "plain": "ofi 官网把可可、咖啡、乳原料、坚果和香辛料作为主要配料，并在上海设客户解决方案中心。中国可可收入未公开。",
-    "source": [
-      { "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" },
-      { "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }
-    ],
+    "category": "governance",
+    "conf": "official",
+    "plain": "Olam Group 2025 年报：ofi 收入 284.96 亿新加坡元，销量 330.23 万吨，EBIT 10.70 亿新加坡元。中国可可收入未公开。Olam Group 披露的中国/香港对外销售是集团口径，不能当成 ofi 中国收入。",
+    "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }],
     "children": [
       {
-        "id": "ofi-cocoa",
-        "name": "可可产品",
-        "type": "internal",
+        "id": "ofi-parent",
+        "name": "Olam Group",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "新加坡上市集团。ofi 的直接和最终母公司是 Olam Group。法律主体披露为 OFI Group Limited，注册在英国。",
+        "source": [{ "title": "ofi 2025 年可持续发展补充披露", "url": "https://assets.ctfassets.net/yzlb24ni1fxz/qOYemDAMa7ZdN1TqUZzl4/a506090be00028a5c1ae40efa90a7aed/ofi_Additional_Sustainability_Disclosures_2025.pdf" }]
+      },
+      {
+        "id": "ofi-seg",
+        "name": "ofi 两个报告分部",
+        "type": "group",
         "level": 1,
         "category": "business",
         "conf": "official",
-        "plain": "官网列出可可粉、可可液块、可可脂和可可豆，品牌包括 deZaan。采购足迹覆盖科特迪瓦、加纳、印尼等地。",
-        "source": [{ "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" }]
+        "plain": "年报把 ofi 分成 Global Sourcing 和 Ingredients & Solutions。可可原料采购和可可粉加工分属这两条线。",
+        "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }],
+        "children": [
+          { "id": "ofi-gs", "name": "Global Sourcing", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2025 年销量 244.28 万吨，收入 155.88 亿新加坡元。可可、咖啡、乳原料采购量下降，集团称把原料优先给更高附加值加工。", "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }] },
+          { "id": "ofi-is", "name": "Ingredients & Solutions", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2025 年销量 142.42 万吨，收入 175.02 亿新加坡元。可可配料销量改善。", "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }] }
+        ]
+      },
+      {
+        "id": "ofi-cocoa",
+        "name": "可可平台与亚太加工",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "官网列出可可粉、液块、可可脂和可可豆。品牌包括 deZaan。可可卓越中心和产地采购不在中国。",
+        "source": [{ "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" }],
+        "children": [
+          { "id": "ofi-dezaan", "name": "deZaan 可可粉", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "年报称 deZaan 提供 60 多种可可粉。2025 年在印尼投产新的 deZaan 工厂，服务亚太等市场。中国没有披露自有可可粉工厂。", "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }] },
+          { "id": "ofi-origin", "name": "可可采购产地", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "Cocoa Compass 列出科特迪瓦、加纳、喀麦隆、尼日利亚、巴西、厄瓜多尔、印尼、巴布亚新几内亚等采购国。", "source": [{ "title": "ofi Cocoa Compass 2025", "url": "http://assets.ctfassets.net/yzlb24ni1fxz/701vWnha1u6CIE8r8kHL6b/a27daac5d82c54c512dcea36ef70d960/ofi_Cocoa_Compass_Report_FINAL_09_Dec_2025.pdf" }] }
+        ]
       },
       {
         "id": "ofi-cn",
         "name": "中国销售与应用",
         "type": "group",
         "level": 1,
-        "category": "china",
+        "category": "region",
         "conf": "public",
-        "plain": "公开职业资料显示中国可可商务负责人驻上海。完整团队名单未公开，下面只保留能核对的节点。",
+        "plain": "中国业务以进口和销售为主。完整团队名单未公开。",
         "children": [
-          { "id": "ofi-sh", "name": "翱兰食品（上海）有限公司", "type": "company", "level": 2, "category": "china", "conf": "public", "plain": "第三方企业库记载的中国主体，经营范围包括食品销售、进出口和配方技术服务。2025 年参保人数 58 人，这是社保口径，不是官方员工数。", "source": [{ "title": "翱兰食品（上海）有限公司企业库页面", "url": "https://www.mzhaozhao.com/a/company/8fd31bc7a43ab8a98fae9b2d037a3cb4" }] },
-          { "id": "ofi-csc", "name": "上海客户解决方案中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "官网称中心有演示厨房、应用实验室、中试和感官分析，由食品科学家、厨师和品类人员支持客户共创。", "source": [{ "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }] },
-          { "id": "ofi-ka", "name": "连锁大客户销售", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "2026-11-09 上海招聘 Business Development Manager, Seasoning，要求连锁大客户经验，并与质量、运营一起对齐客户需求。该岗位主责香辛料方案，但写明可交叉销售可可等五类原料。薪资未公开。", "roles": ["Business Development Manager", "连锁客户"], "source": [{ "title": "ofi 上海商务拓展招聘", "url": "https://careers.ofi.com/job/Shanghai-Office-Business-Development-Manager%2C-Seasoning-%28Shanghai%2C-China%29/1370112266/" }] }
+          { "id": "ofi-sh", "name": "翱兰食品（上海）有限公司", "type": "company", "level": 2, "category": "region", "conf": "public", "plain": "第三方企业库记载的进口和销售主体，进口可可膏、可可脂和可可粉。2025 年参保 58 人，这是社保口径。", "source": [{ "title": "翱兰食品（上海）有限公司企业库页面", "url": "https://www.mzhaozhao.com/a/company/8fd31bc7a43ab8a98fae9b2d037a3cb4" }] },
+          { "id": "ofi-olamsh", "name": "Olam Shanghai Limited", "type": "company", "level": 2, "category": "region", "conf": "official", "plain": "Olam Group 2025 年财务报告子公司名单中的中国公司，集团持股 100%。与翱兰食品（上海）是否同一主体，本次未核完。", "source": [{ "title": "Olam Group 2025 年财务报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025_financial_report.pdf" }] },
+          { "id": "ofi-csc", "name": "上海客户解决方案中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "年报列上海为五个客户解决方案中心之一，与阿姆斯特丹、班加罗尔、芝加哥、新加坡并列。中心做应用、感官和共创。", "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }] },
+          { "id": "ofi-sgcsc", "name": "新加坡客户解决方案中心", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "年报把新加坡列为五个客户解决方案中心之一。上海中心如何调用新加坡团队，年报没有写编制关系。", "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }] },
+          { "id": "ofi-cocoapte", "name": "Olam Cocoa Pte Ltd", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "Olam Group 财务报告子公司名单中的新加坡可可公司，持股 100%。中国进口合同是否由这家公司签署，年报没有写。", "source": [{ "title": "Olam Group 2025 年财务报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025_financial_report.pdf" }] },
+          { "id": "ofi-fb", "name": "Food & Beverage Solutions", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2024 年 1 月成立的商业平台，整合品类方案和应用能力。上海招聘岗位向该平台负责人汇报。", "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }] },
+          { "id": "ofi-cocoa-sales", "name": "中国可可商务", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "公开职业资料显示上海有中国可可商务负责人。这不是年报披露的编制，只说明中国可可销售有驻上海的商务岗位。姓名不写入组织图。", "roles": ["可可商务"], "source": [{ "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" }] },
+          { "id": "ofi-ka", "name": "连锁大客户岗位", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "2026-11-09 上海招聘 Business Development Manager, Seasoning，要求连锁大客户经验，并可交叉销售可可等原料。薪资未公开。根据招聘整理。", "roles": ["Business Development Manager"], "source": [{ "title": "ofi 上海商务拓展招聘", "url": "https://careers.ofi.com/job/Shanghai-Office-Business-Development-Manager%2C-Seasoning-%28Shanghai%2C-China%29/1370112266/" }] },
+          { "id": "ofi-gap", "name": "中国销售架构缺口", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "没有找到中国区按区域、经销商或工业客户拆分的官方名单。经销商占比、客户集中度和销售薪资均未公开。", "source": [{ "title": "ofi 招聘页", "url": "https://careers.ofi.com/" }] }
         ]
       }
     ]
   },
   "financials": {
     "status": "未公开",
-    "summary": "ofi 中国可可业务不公开收入、成本和利润。第三方海关统计能看到该上海主体进口可可膏、可可脂和可可粉，但不能还原完整销售额。",
+    "summary": "中国可可业务不公开收入。下面是 ofi 集团数字，不能当成中国销售额。",
     "public_figures": [
-      { "metric": "中国区收入", "value": "未公开", "period": "2025–2026", "accuracy": "未公开" },
-      { "metric": "上海主体参保人数", "value": "58 人", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "第三方企业库，不是年报" }
-    ]
+      { "metric": "ofi 收入", "value": "284.96 亿新加坡元", "period": "2025", "accuracy": "官方年报", "note": "同比 +30.6%，年报称主要是原料价格传导" },
+      { "metric": "ofi 销量", "value": "330.23 万吨", "period": "2025", "accuracy": "官方年报", "note": "同比 -1.5%" },
+      { "metric": "ofi EBIT", "value": "10.70 亿新加坡元", "period": "2025", "accuracy": "官方年报" },
+      { "metric": "中国可可收入", "value": "未公开", "period": "2025", "accuracy": "未公开" },
+      { "metric": "翱兰食品（上海）参保人数", "value": "58 人", "period": "2025", "accuracy": "公开披露/媒体估算", "note": "第三方企业库" }
+    ],
+    "source": [{ "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" }]
   },
   "headcount": {
-    "company_wide": { "value": "未公开", "accuracy": "未公开" },
-    "china": { "value": "未公开", "accuracy": "未公开", "note": "第三方企业库写人员规模 50–99 人、2025 年参保 58 人，只作参考。" }
+    "company_wide": { "value": "主要员工 18,556 人", "as_of": "2025", "accuracy": "官方年报", "note": "ofi 可持续发展披露：主要员工 18,556 人，含季节性和合同工的总劳动力 40,482 人。投资者材料另写约 18,000 名员工。" },
+    "china": { "value": "未公开", "accuracy": "未公开", "note": "上海主体参保人数见财务页，不是官方员工数。" },
+    "regions": [
+      { "unit": "亚洲、中东和澳大利亚主要员工", "value": 8597, "accuracy": "官方年报", "note": "ofi 可持续发展披露，不是中国人数" }
+    ]
   },
   "compensation": {
     "company_level": { "value": "未公开", "accuracy": "未公开" },
     "departments": "中国销售薪资未公开。",
-    "china": {
-      "accuracy": "未公开",
-      "bands": [],
-      "note": "2026 年 11 月上海商务拓展岗位未标薪资。"
-    }
+    "china": { "accuracy": "未公开", "bands": [], "note": "2026 年 11 月上海商务拓展岗位未标薪资。" }
   },
   "work_intensity": {
     "overall": { "rating": "反馈不足", "rationale": "招聘要求每日拜访连锁客户，没有员工强度评价。" },
@@ -93,17 +134,17 @@
   },
   "china_footprint": {
     "cities": ["上海"],
-    "summary": "公开资料能确认上海办公室和解决方案中心。",
+    "summary": "公开资料能确认上海销售主体和解决方案中心。",
     "source": [{ "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }]
   },
   "sources": [
-    { "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" },
-    { "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }
+    { "title": "Olam Group 2025 年年度报告", "url": "https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025.pdf" },
+    { "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" }
   ],
   "footer": {
-    "reading": "产品和应用中心来自 ofi 官网。中国主体名称和参保人数来自第三方企业库，已降级标注。销售负责人姓名出现在职业社交页面，本页不把个人履历写成官方组织架构。",
+    "reading": "集团分部和上海解决方案中心来自 Olam Group 年报和 ofi 官网。中国销售编制、经销结构和薪资没有公开来源。两个上海公司名称并列保留。",
     "sources": [
-      { "title": "ofi 可可业务页", "url": "https://www.ofi.com/zh-cn/cocoa" }
+      { "title": "ofi Customer Solution Centers", "url": "https://www.ofi.com/zh-cn/cocreate/customer-solution-centers" }
     ],
     "careers": true
   }

@@ -24,7 +24,7 @@ const maxMargin = Math.max(...food.margins.jiahe2025.map((p) => p.grossMargin));
 
   <section class="panel" id="chain">
     <h2>三条产业链</h2>
-    <p class="lead">讨论稿的初步对比已按公开资料改过。点选一种原料，看它自己的链路；下面的对照表可以同时看三种。</p>
+    <p class="lead">点选一种原料，看它自己的链路；下面的对照表可以同时看三种。</p>
     <div class="seg" id="ingSeg">
       <button type="button" class="on" data-ing="creamer">植脂末</button>
       <button type="button" data-ing="cocoa">可可粉</button>
@@ -39,7 +39,7 @@ const maxMargin = Math.max(...food.margins.jiahe2025.map((p) => p.grossMargin));
           <li><strong>客户：</strong>{ing.customers}</li>
           <li><strong>销售：</strong>{ing.salesNote}</li>
           <li><strong>利润：</strong>{ing.marginNote}</li>
-          <li><strong>核对讨论稿：</strong>{ing.correction}</li>
+          <li><strong>核对说明：</strong>{ing.correction}</li>
         </ul>
       </article>
     ))}
