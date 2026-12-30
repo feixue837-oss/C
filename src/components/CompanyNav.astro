@@ -1,6 +1,6 @@
 ---
 import type { Company } from "../data/schema";
-import { loadIndustries } from "../data/load";
+import { companyGroup, loadIndustries } from "../data/load";
 import { companyHref, compareHref, industryHref, withBase } from "../lib/paths";
 
 interface Props {
@@ -8,33 +8,201 @@ interface Props {
   active: string;
 }
 
+interface NavGroup {
+  id: string;
+  label: string;
+  overviewHref: string;
+  overviewLabel: string;
+  overviewActive: boolean;
+  companies: Company[];
+}
+
 const { companies, active } = Astro.props;
-const core = companies.filter((c) => (c.atlas_group || "core") === "core");
+const core = companies.filter((c) => companyGroup(c) === "core");
 const industries = loadIndustries();
+const knownGroups = new Set(["core", ...industries.map((industry) => industry.meta.id)]);
+
+const groups: NavGroup[] = [
+  {
+    id: "core",
+    label: `原 ${core.length} 家公司`,
+    overviewHref: compareHref(),
+    overviewLabel: `${core.length} 家公司对比`,
+    overviewActive: active === "compare",
+    companies: core,
+  },
+  ...industries.map((industry) => ({
+    id: industry.meta.id,
+    label: industry.meta.nav_label,
+    overviewHref: industryHref(industry.meta.id),
+    overviewLabel: `${industry.meta.nav_label}图谱`,
+    overviewActive: active === industry.meta.id,
+    companies: companies.filter((c) => companyGroup(c) === industry.meta.id),
+  })),
+];
+
+const orphanCompanies = companies.filter((c) => !knownGroups.has(companyGroup(c)));
+if (orphanCompanies.length) {
+  groups.push({
+    id: "other",
+    label: "其他公司",
+    overviewHref: withBase(),
+    overviewLabel: "回到首页",
+    overviewActive: false,
+    companies: orphanCompanies,
+  });
+}
+
+const activeCompany = companies.find((c) => c.id === active);
+const activeGroupId = active === "compare"
+  ? "core"
+  : activeCompany
+    ? (knownGroups.has(companyGroup(activeCompany)) ? companyGroup(activeCompany) : "other")
+    : groups.some((g) => g.id === active)
+      ? active
+      : "";
+
+function groupIsCurrent(group: NavGroup): boolean {
+  return group.id === activeGroupId || group.overviewActive || group.companies.some((c) => c.id === active);
+}
+
+function locationText(): string {
+  if (active === "home") return "首页";
+  if (active === "compare") return `原 ${core.length} 家公司 · ${core.length} 家公司对比`;
+  const industry = industries.find((item) => item.meta.id === active);
+  if (industry) return industry.meta.nav_label;
+  if (activeCompany) {
+    const group = groups.find((item) => item.id === companyGroup(activeCompany) || (item.id === "other" && !knownGroups.has(companyGroup(activeCompany))));
+    return `${group?.label || "公司"} · ${activeCompany.name_zh}`;
+  }
+  return "首页";
+}
+
+const searchItems = companies.map((c) => {
+  const group = groups.find((item) => item.companies.some((company) => company.id === c.id));
+  return {
+    id: c.id,
+    href: companyHref(c.id),
+    name_zh: c.name_zh,
+    name_en: c.name_en,
+    nav_label: c.nav_label,
+    nav_sub: c.nav_sub,
+    group: group?.label || "",
+    haystack: [c.id, c.name_zh, c.name_en, c.nav_label, c.nav_sub, c.industry, group?.label || ""].join(" ").toLowerCase(),
+  };
+});
+
+const homeHref = withBase();
+const here = locationText();
 ---
-<nav class="conav" id="coNav" aria-label="公司切换">
+<nav class="conav" id="coNav" aria-label="站点导航">
   <div class="inner">
-    <a class="brand" href={withBase()}>公司图谱</a>
-    <a class:list={["cobtn", "cmp", { on: active === "home" }]} href={withBase()}>首页</a>
-    <a class:list={["cobtn", "cmp", { on: active === "compare" }]} href={compareHref()}>7 家公司对比</a>
-    {industries.map((industry) => (
-      <a class:list={["cobtn", "cmp", { on: active === industry.meta.id }]} href={industryHref(industry.meta.id)}>{industry.meta.nav_label}</a>
+    <a class="brand" href={homeHref}>公司图谱</a>
+
+    <div class="nav-desktop">
+      <a
+        class:list={["navlink", { on: active === "home" }]}
+        href={homeHref}
+        aria-current={active === "home" ? "page" : undefined}
+      >首页</a>
+      {groups.map((group) => (
+        <div class="navgroup" data-group={group.id}>
+          <button
+            type="button"
+            class:list={["navbtn", group.id, { on: groupIsCurrent(group) }]}
+            id={`navbtn-${group.id}`}
+            aria-expanded="false"
+            aria-controls={`navmenu-${group.id}`}
+            aria-haspopup="true"
+          >
+            <span>{group.label}</span>
+            <span class="caret" aria-hidden="true"></span>
+          </button>
+          <div class="navmenu" id={`navmenu-${group.id}`} hidden>
+            <a
+              class:list={["navmenu-overview", { on: group.overviewActive }]}
+              href={group.overviewHref}
+              aria-current={group.overviewActive ? "page" : undefined}
+            >{group.overviewLabel}</a>
+            <div class="navmenu-list">
+              {group.companies.map((c) => (
+                <a
+                  class:list={["navmenu-item", { on: active === c.id }]}
+                  href={companyHref(c.id)}
+                  aria-current={active === c.id ? "page" : undefined}
+                >
+                  <strong>{c.nav_label}</strong>
+                  <small>{c.nav_sub}</small>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="nav-search" id="navSearch">
+      <label class="sr-only" for="navSearchInput">搜索全部公司</label>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input
+        id="navSearchInput"
+        type="search"
+        placeholder="搜索公司"
+        autocomplete="off"
+        role="combobox"
+        aria-expanded="false"
+        aria-controls="navSearchList"
+        aria-autocomplete="list"
+        aria-haspopup="listbox"
+      />
+      <ul id="navSearchList" class="nav-search-list" role="listbox" hidden></ul>
+    </div>
+
+    <button
+      class="nav-toggle"
+      type="button"
+      id="navToggle"
+      aria-expanded="false"
+      aria-controls="navMobile"
+    >菜单</button>
+  </div>
+
+  <p class="nav-here">当前位置：<strong>{here}</strong></p>
+
+  <div class="nav-mobile" id="navMobile" hidden>
+    <a
+      class:list={["nav-mobile-home", { on: active === "home" }]}
+      href={homeHref}
+      aria-current={active === "home" ? "page" : undefined}
+    >首页</a>
+    {groups.map((group) => (
+      <section class:list={["nav-mobile-group", group.id, { on: groupIsCurrent(group) }]}>
+        <div class="nav-mobile-head">
+          <h2>{group.label}</h2>
+          <a
+            class:list={[{ on: group.overviewActive }]}
+            href={group.overviewHref}
+            aria-current={group.overviewActive ? "page" : undefined}
+          >{group.overviewLabel}</a>
+        </div>
+        <div class="nav-mobile-list">
+          {group.companies.map((c) => (
+            <a
+              class:list={[{ on: active === c.id }]}
+              href={companyHref(c.id)}
+              aria-current={active === c.id ? "page" : undefined}
+            >
+              <strong>{c.nav_label}</strong>
+              <small>{c.nav_sub}</small>
+            </a>
+          ))}
+        </div>
+      </section>
     ))}
-    {core.map((c) => (
-      <a class:list={["cobtn", { on: active === c.id }]} href={companyHref(c.id)}>
-        {c.nav_label}
-        <small>{c.nav_sub}</small>
-      </a>
-    ))}
-    {industries.map((industry) =>
-      companies
-        .filter((c) => c.atlas_group === industry.meta.id)
-        .map((c) => (
-          <a class:list={["cobtn", industry.meta.id, { on: active === c.id }]} href={companyHref(c.id)}>
-            {c.nav_label}
-            <small>{c.nav_sub}</small>
-          </a>
-        )),
-    )}
   </div>
 </nav>
+<script type="application/json" id="nav-search-data" set:html={JSON.stringify(searchItems).replace(/</g, "\\u003c")} />
+<script>
+  import { bootSiteNav } from "../scripts/site-nav";
+  bootSiteNav();
+</script>
