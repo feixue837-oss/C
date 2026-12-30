@@ -94,7 +94,7 @@ export function loadIndustries(): Industry[] {
     }
     return industry;
   });
-  const order = ["wig", "food"];
+  const order = ["wig", "food", "edu"];
   industries.sort((a, b) => {
     const ai = order.indexOf(a.meta.id);
     const bi = order.indexOf(b.meta.id);

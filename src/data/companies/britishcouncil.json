@@ -1,0 +1,172 @@
+{
+  "id": "britishcouncil",
+  "name_zh": "英国文化教育协会中国",
+  "name_en": "British Council China",
+  "nav_label": "英国文化教育协会",
+  "nav_sub": "雅思 · 中国考试",
+  "sort": 35,
+  "atlas_group": "edu",
+  "country_hq": "英国伦敦；中国办公室在北京、上海、广州、重庆、武汉",
+  "industry": "英语考试与文化教育：雅思在华运营",
+  "ownership": "英国注册慈善机构。中国考试业务由全资子公司培生教育咨询（北京）有限公司等主体承担。中国区收入未单独披露。",
+  "listed": false,
+  "one_liner": "雅思的共同拥有方，也是中国内地雅思考试的长期合作方。中国管理团队和考试团队人数有官方页面。中国区财务报表不公开。",
+  "careers_url": "https://www.britishcouncil.cn/en/about/management",
+  "careers_label": "英国文化教育协会中国招聘",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "考试与教育" },
+    { "id": "function", "label": "职能" },
+    { "id": "region", "label": "区域办公室" }
+  ],
+  "chain": {
+    "industry_id": "edu",
+    "position": "下游考试机构：与教育部教育考试院合作举办内地雅思",
+    "stages": ["exams", "services"],
+    "cluster": "北京 / 上海 / 广州 / 重庆 / 武汉",
+    "legal_entity": "British Council；中国考试服务主体包括 BC Education Consulting (Beijing) Company Ltd",
+    "legal_note": "协会中国考试页写该北京公司员工超过 600 人。考试总监页面写其带领约 600 名学术和运营人员。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索雅思、教育考试院、广州、上海、考试运营",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "bc-root",
+    "name": "英国文化教育协会中国",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "协会全球截至 2025 年 3 月 31 日收入 10.10 亿英镑，员工 9,446 人。中国区收入未公开。中国业务覆盖考试、教育、艺术和运营。",
+    "scale": ["全球员工 9,446 人", "中国考试相关团队约 600 人"],
+    "source": [
+      { "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" },
+      { "title": "英国慈善委员会：British Council", "url": "https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities/-/charity-details/209131/full-print" }
+    ],
+    "children": [
+      {
+        "id": "bc-lead",
+        "name": "中国管理团队",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "官网列出中国主任、副主任，以及华东、华南、西南、英语与考试、教育、艺术负责人。",
+        "source": [{ "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" }],
+        "children": [
+          { "id": "bc-dir", "name": "中国主任", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "官网现任中国主任为 Nick Thomas，同时任英国驻华使馆文化教育公使。", "source": [{ "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" }] },
+          { "id": "bc-examdir", "name": "英语与考试总监", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "官网现任为 Tiffany You。页面写其负责中国内地英国资格与考试，带领约 600 名学术和运营人员。", "source": [{ "title": "英语与考试总监介绍", "url": "https://www.britishcouncil.cn/en/about/management/tiffany-you" }] },
+          { "id": "bc-edu", "name": "教育总监", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "官网现任教育总监为 Leina Shi。教育项目和考试运营分开管理。", "source": [{ "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" }] }
+        ]
+      },
+      {
+        "id": "bc-ielts",
+        "name": "雅思考试运营",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "雅思由协会、IDP 和剑桥共同拥有。内地考试由教育考试院和协会合作举办。",
+        "source": [
+          { "title": "IDP：IELTS 权属", "url": "https://ielts.idp.com/about" },
+          { "title": "中国教育考试网：雅思介绍", "url": "https://ielts-main.neea.cn/xhtml1/folder/1507/1404-1.htm" }
+        ],
+        "children": [
+          { "id": "bc-neea", "name": "与教育考试院的合作", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2004 年 2 月 23 日签约。报名、考生咨询和考点设立由教育考试院负责。协会负责资料、监考和评分相关工作。", "source": [{ "title": "中国教育考试网：雅思介绍", "url": "https://ielts-main.neea.cn/xhtml1/folder/1507/1404-1.htm" }] },
+          { "id": "bc-centers", "name": "考点网络", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "协会 2024 年 11 月称考点合作方 169 个、覆盖 44 个城市，形成机考加纸笔的网络。教育考试网较早页面写 40 个城市、75 个考点，口径不同。", "source": [{ "title": "协会 2024 年英语测评研讨会", "url": "https://www.britishcouncil.cn/en/about/press/british-council-empowers-english-language-teaching-and-assessment-development-through" }] },
+          { "id": "bc-wfoe", "name": "培生教育咨询（北京）有限公司", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "协会全资子公司。官网称员工超过 600 人，注册资本 336 万英镑，主要提供雅思等英语测评服务。", "source": [{ "title": "英国文化教育协会中国考试页", "url": "https://www.britishcouncil.cn/en/exams" }] },
+          { "id": "bc-cambridge", "name": "剑桥：命题与评分", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "剑桥负责雅思学术设计和质量保证，不是协会中国办公室的内部部门。", "source": [{ "title": "IDP：IELTS 权属", "url": "https://ielts.idp.com/about" }] }
+        ]
+      },
+      {
+        "id": "bc-region",
+        "name": "区域办公室",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "公开组织图列出北京、上海、广州、重庆、武汉办公室。",
+        "source": [{ "title": "British Council China organisational chart", "url": "https://www.britishcouncil.org/sites/default/files/china_organogram.pdf" }],
+        "children": [
+          { "id": "bc-east", "name": "华东", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "官网现任华东主任为 Cat Sinclair-Jones，办公地在上海。", "source": [{ "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" }] },
+          { "id": "bc-south", "name": "华南", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "官网现任华南主任为 Cathy He，办公地在广州，并负责高等教育。", "source": [{ "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" }] },
+          { "id": "bc-sw", "name": "西南与武汉", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "官网现任西南主任为 Li Rui。组织图另列武汉办公室主任。", "source": [{ "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" }] }
+        ]
+      },
+      {
+        "id": "bc-func",
+        "name": "运营与职能",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "公开组织图列出运营、人力资源、采购和财务资源岗位。各部门人数未公开。",
+        "source": [{ "title": "British Council China organisational chart", "url": "https://www.britishcouncil.org/sites/default/files/china_organogram.pdf" }],
+        "children": [
+          { "id": "bc-ops", "name": "中国运营", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "组织图设中国运营总监，驻北京。", "source": [{ "title": "British Council China organisational chart", "url": "https://www.britishcouncil.org/sites/default/files/china_organogram.pdf" }] },
+          { "id": "bc-hr", "name": "人力资源", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "组织图列出人力资源负责人、招聘和考试业务的人力资源伙伴。考试业务销售编制未单列。", "source": [{ "title": "British Council China organisational chart", "url": "https://www.britishcouncil.org/sites/default/files/china_organogram.pdf" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "英国文化教育协会不单独公布中国区收入、考试收入或利润。中国雅思报名费和协会分成未公开。",
+    "parent_context": {
+      "parent": "British Council",
+      "fiscal_year": "截至 2025-03-31",
+      "currency": "英镑",
+      "revenue": "10.10 亿英镑",
+      "accuracy": "官方年报",
+      "note": "这是协会全球收入，含各国考试、英语教学、艺术和教育项目，不能当成中国雅思收入。全球支出 10.54 亿英镑。",
+      "source": [{ "title": "英国慈善委员会：British Council 截至 2025-03-31", "url": "https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities/-/charity-details/209131/full-print" }]
+    },
+    "public_figures": [
+      { "metric": "中国内地考试服务人次", "value": "超过 100 万", "period": "2023", "accuracy": "官方年报", "note": "协会中国新闻稿，含其在华考试服务，不单是雅思" },
+      { "metric": "考点合作方", "value": "169 个，覆盖 44 城", "period": "2024-11", "accuracy": "官方年报", "note": "协会口径" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": 9446, "as_of": "2025-03-31", "accuracy": "官方年报", "note": "协会全球员工，不是中国人数。" },
+    "china": { "value": "考试相关约 600 人", "accuracy": "官方年报", "note": "考试总监页面写约 600 名学术和运营人员；北京考试公司页面写员工超过 600 人。两个口径接近，但不是协会中国全部员工。" },
+    "departments": [
+      { "unit": "英语与考试团队", "value": "约 600", "accuracy": "官方年报" },
+      { "unit": "教育、艺术及其他中国员工", "value": null, "accuracy": "未公开" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "中国区薪资未公开", "accuracy": "未公开", "note": "慈善委员会披露的是全球高薪人数分布，不能折成中国岗位工资。" },
+    "departments": "没有找到可核对的中国考试运营或商务岗位挂牌薪资。",
+    "china": {
+      "accuracy": "未公开",
+      "bands": [],
+      "note": "考试机构的商务合作岗位如果存在，本次没有采用无法打开核对的薪资。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有足够的中国员工公开评价。" },
+    "departments": [
+      { "unit": "考试运营", "rating": "反馈不足", "rationale": "考点排期和监考强度未公开。" }
+    ],
+    "caveat": "工作强度缺少可靠公开反馈。"
+  },
+  "china_footprint": {
+    "cities": ["北京", "上海", "广州", "重庆", "武汉"],
+    "summary": "办公室城市来自协会中国管理页和公开组织图。考点城市多于办公室城市。",
+    "entities": ["BC Education Consulting (Beijing) Company Ltd"],
+    "source": [{ "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" }]
+  },
+  "sources": [
+    { "title": "英国文化教育协会中国管理团队", "url": "https://www.britishcouncil.cn/en/about/management" },
+    { "title": "英国文化教育协会中国考试页", "url": "https://www.britishcouncil.cn/en/exams" },
+    { "title": "英国慈善委员会：British Council", "url": "https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities/-/charity-details/209131/full-print" }
+  ],
+  "footer": {
+    "reading": "中国管理团队、考试合作和考点数字来自协会官网与教育考试院公开页。中国区收入未公开。组织图依据官网管理层和公开组织图整理，考点合作方不是协会内部部门。",
+    "sources": [{ "title": "英国文化教育协会中国考试页", "url": "https://www.britishcouncil.cn/en/exams" }],
+    "careers": true
+  }
+}

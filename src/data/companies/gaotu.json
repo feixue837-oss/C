@@ -1,0 +1,185 @@
+{
+  "id": "gaotu",
+  "name_zh": "高途",
+  "name_en": "Gaotu Techedu",
+  "nav_label": "高途",
+  "nav_sub": "GOTU · 在线学习",
+  "sort": 33,
+  "atlas_group": "edu",
+  "country_hq": "北京",
+  "industry": "教培：在线与线下学习服务",
+  "ownership": "纽交所上市，GOTU。陈向东为董事长兼首席执行官，持有境内运营主体北京高途 98.28% 股权。",
+  "listed": true,
+  "one_liner": "以在线课为主、同时铺线下学习中心的竞争对手。年报按职能披露了员工人数，销售及营销人员多于教师。2025 年仍在亏损。",
+  "careers_url": "https://www.gaotu.cn/",
+  "careers_label": "高途官网",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "业务" },
+    { "id": "function", "label": "教学与销售" },
+    { "id": "region", "label": "学习中心" }
+  ],
+  "chain": {
+    "industry_id": "edu",
+    "position": "竞争对手：传统学习、素养课、大学生与成人学习服务",
+    "stages": ["rivals"],
+    "cluster": "北京总部，线下学习中心在多地",
+    "legal_entity": "Gaotu Techedu Inc.；境内运营主要通过北京高途及其关联主体",
+    "legal_note": "课程顾问节点来自公开招聘。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索课程顾问、辅导老师、主讲、学习中心",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "gt-root",
+    "name": "高途集团",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "2025 年净收入 61.47 亿元，净亏损 3.23 亿元。员工 17,483 人，其中销售及营销 7,762 人。采用主讲加辅导老师的双师模式。",
+    "scale": ["净收入 61.47 亿元", "员工 17,483 人", "销售及营销 7,762 人"],
+    "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }],
+    "children": [
+      {
+        "id": "gt-gov",
+        "name": "治理",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "陈向东持有北京高途 98.28% 股权，另一名员工股东持有 1.72%。",
+        "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }],
+        "children": [
+          { "id": "gt-ceo", "name": "董事长兼首席执行官 陈向东", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "创始人。境内运营主体的控股股东。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] }
+        ]
+      },
+      {
+        "id": "gt-biz",
+        "name": "学习服务",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "2025 年学习服务收入 60.39 亿元，占 98.2%。包括传统学习、素养课、大学生和成人学习。",
+        "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }],
+        "children": [
+          { "id": "gt-online", "name": "在线直播课", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "课程费预收，多数课程在 1 到 6 个月内交付。全职主讲在北京总部授课。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] },
+          { "id": "gt-offline", "name": "线下学习中心", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "年报称已在全国铺设学习中心，提供面授和个性化学习。学习中心数量本次没有从年报正文摘到单一总数。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] },
+          { "id": "gt-content", "name": "教育内容与数字化产品", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2025 年收入 0.77 亿元，占 1.3%，主要是图书和数字化学习工具。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] }
+        ]
+      },
+      {
+        "id": "gt-teach",
+        "name": "主讲、辅导与教研",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "双师：主讲负责授课，辅导老师负责答疑、批改和督促上课。",
+        "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }],
+        "children": [
+          { "id": "gt-inst", "name": "主讲教师", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "全职主讲 2,576 人，合同主讲 2,413 人。全职主讲同时参与内容开发。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] },
+          { "id": "gt-tutor", "name": "辅导老师", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "全职辅导老师 3,928 人，合同辅导老师 1,395 人。职责包括课中答疑、课后练习和督促到课。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] },
+          { "id": "gt-rd", "name": "技术与内容研发", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "1,432 人。内容团队和主讲一起更新教材。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] }
+        ]
+      },
+      {
+        "id": "gt-sales",
+        "name": "销售及营销",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "2025 年末销售及营销人员 7,762 人，占员工 44.4%。年报称销售人员拿佣金。销售费用 32.89 亿元，占净收入 53.5%。",
+        "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }],
+        "children": [
+          { "id": "gt-cc", "name": "课程顾问", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "招聘页写公司提供体验课名单，顾问做社群、跟课和转正价。郑州岗位写无责底薪 3.5k 加提成，综合 8–13k。AI 项目岗位写提成 5%–11%。工作时间多为下午到晚上。", "roles": ["课程顾问"], "source": [{ "title": "高途郑州课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC475394730J40996204302.htm" }, { "title": "高途 AI 教育项目课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC475394730J40964210402.htm" }] },
+          { "id": "gt-mkt", "name": "流量与市场投放", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "销售费用占收入一半以上，但年报没有把投放费用和销售人员薪酬拆开。", "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }] }
+        ]
+      },
+      {
+        "id": "gt-ga",
+        "name": "一般及行政",
+        "type": "internal",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "1,785 人。财务、人力没有再拆。",
+        "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2025 年",
+    "currency": "人民币",
+    "accounting": "美国公认会计原则",
+    "accuracy": "官方年报",
+    "total_revenue": { "display": "61.47 亿元", "yoy": "+35.0%" },
+    "segments": [
+      { "name": "学习服务", "value": 6039.0, "display": "60.39 亿元", "share": "占 98.2%" },
+      { "name": "教育内容与数字化产品", "value": 77.1, "display": "0.77 亿元", "share": "占 1.3%" },
+      { "name": "其他", "value": 30.7, "display": "0.31 亿元", "share": "占 0.5%" }
+    ],
+    "segments_note": "分部金额按年报千元四舍五入到亿元。毛利率 67.4%。",
+    "cost_breakdown": [
+      { "item": "营收成本", "amount": "20.02 亿元", "pct_of_revenue": "32.6%" },
+      { "item": "毛利", "amount": "41.45 亿元", "pct_of_revenue": "67.4%" },
+      { "item": "销售费用", "amount": "32.89 亿元", "pct_of_revenue": "53.5%" },
+      { "item": "经营亏损", "amount": "5.03 亿元", "pct_of_revenue": "8.2%" },
+      { "item": "净亏损", "amount": "3.23 亿元", "pct_of_revenue": "5.3%" }
+    ],
+    "note": "毛利高，但销售费用超过毛利的一半以上，所以全年仍亏损。",
+    "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }]
+  },
+  "headcount": {
+    "company_wide": { "value": 17483, "as_of": "2025-12-31", "accuracy": "官方年报", "note": "全职员工，均在中国内地。合同主讲和合同辅导老师另计。" },
+    "china": { "value": 17483, "as_of": "2025-12-31", "accuracy": "官方年报" },
+    "departments": [
+      { "unit": "主讲教师", "value": 2576, "share": "全职", "accuracy": "官方年报" },
+      { "unit": "辅导老师", "value": 3928, "accuracy": "官方年报" },
+      { "unit": "技术与内容研发", "value": 1432, "accuracy": "官方年报" },
+      { "unit": "销售及营销", "value": 7762, "accuracy": "官方年报" },
+      { "unit": "一般及行政", "value": 1785, "accuracy": "官方年报" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "未披露人均工资", "accuracy": "未公开", "note": "年报称全职员工有绩效奖金，销售人员有佣金。" },
+    "departments": "年报不披露课程顾问平均收入。",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年公开招聘",
+      "bands": [
+        { "role": "课程顾问", "cities": "郑州", "range": "综合 8,000–13,000 元/月", "note": "无责底薪 3.5k + 提成" },
+        { "role": "课程顾问", "cities": "武汉", "range": "7,000–14,000 元/月", "note": "无责底薪 4000 + 提成" },
+        { "role": "AI 教育课程顾问", "cities": "招聘页未单列城市结论", "range": "底薪 4,500–5,000 元 + 提成 5%–11%", "note": "智联招聘" }
+      ],
+      "note": "提成按当月销售额乘以提点，具体阶梯以录用说明为准。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有足够员工评价。销售岗位班次来自招聘页。" },
+    "departments": [
+      { "unit": "课程顾问", "rating": "反馈不足", "rationale": "多条招聘写 13:00 或 13:30 到 22:30，周一二休息。晚上 11 点后有的岗位提供打车补贴。" }
+    ],
+    "caveat": "工作强度缺少可靠公开反馈。"
+  },
+  "china_footprint": {
+    "cities": ["北京", "郑州", "成都", "武汉", "西安"],
+    "summary": "总部和全职主讲在北京。招聘城市覆盖多个区域中心。",
+    "source": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }]
+  },
+  "sources": [
+    { "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }
+  ],
+  "footer": {
+    "reading": "收入、亏损和分职能人数来自 2025 年 20-F。课程顾问薪资和工时来自公开招聘。学习中心总数本次未从年报摘到单一数字。",
+    "sources": [{ "title": "高途 2025 年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm" }],
+    "careers": true
+  }
+}
