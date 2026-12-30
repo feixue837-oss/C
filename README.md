@@ -10,10 +10,11 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `/C/` | 首页：进入原 7 家公司、假发供应链或食品原料产业链 |
+| `/C/` | 首页：进入原 7 家公司、假发供应链、食品原料产业链或教培（新东方） |
 | `/C/compare/` | 原 7 家公司并排对比表 |
 | `/C/wig/` | 中国假发供应链图谱，可下钻到已建档公司 |
 | `/C/food/` | 植脂末、可可粉、抹茶粉产业链图谱，可下钻到已建档公司 |
+| `/C/edu/` | 教培产业链图谱，以新东方为中心，可下钻到已建档公司 |
 | `/C/huawei/` | 华为 Huawei |
 | `/C/kuoni-tumlare/` | Kuoni Tumlare |
 | `/C/ricoh/` | Ricoh 理光 |
@@ -51,7 +52,7 @@ npm run preview
 1. 在 `src/data/companies/` 下新增一个 JSON 文件，文件名就是路由 slug，例如 `src/data/companies/example-co.json`。
 2. 保证 JSON 里的 `id` 与文件名一致，并填写共享字段：`name_zh`、`name_en`、`nav_label`、`nav_sub`、`sort`、`org_tree`、`financials`、`headcount`、`compensation`、`work_intensity`、`careers_url`。
 3. 字段约定见 `src/data/schema.ts`。构建时会自动生成 `/C/example-co/`，顶部导航的对应分组菜单和公司搜索也会读到这家公司。原 7 家对比表只读取未设置 `atlas_group` 的公司。
-4. 若这家公司属于某个行业，设置 `"atlas_group"` 为行业 id（例如 `wig`、`food`），并填写 `chain`（所在环节、产业集群、法律主体）。行业 JSON 放在 `src/data/industries/`，文件名必须等于 `meta.id`。首页和顶部导航会自动读到新行业；行业页本身仍按该行业的内容来写。
+4. 若这家公司属于某个行业，设置 `"atlas_group"` 为行业 id（例如 `wig`、`food`、`edu`），并填写 `chain`（所在环节、产业集群、法律主体）。行业 JSON 放在 `src/data/industries/`，文件名必须等于 `meta.id`。首页和顶部导航会自动读到新行业；行业页本身仍按该行业的内容来写。
 
 不需要改页面组件。数字请继续带来源和精确度标注（`官方年报`、`官方年报推算`、`公开披露/媒体估算`、`公开招聘/职场参考`、`职场公开反馈`、`未公开`、`反馈不足`）；无法核实的内容标为“未公开”，不要推测。
 
@@ -83,6 +84,16 @@ npm run preview
 - `src/data/companies/guicha.json`：贵州贵茶，抹茶
 - `src/data/companies/xiangyu.json`：浙江乡雨茶业，武义抹茶
 - `src/data/industries/food.json`：食品原料产业链数据
+
+教培第一批公司：
+
+- `src/data/companies/neworiental.json`：新东方，集团中心
+- `src/data/companies/tal.json`：好未来，竞争对手
+- `src/data/companies/gaotu.json`：高途，竞争对手
+- `src/data/companies/eastbuy.json`：东方甄选，新东方控股的直播电商
+- `src/data/companies/britishcouncil.json`：英国文化教育协会中国，雅思考试
+- `src/data/companies/fltrp.json`：外研社，外语教材出版
+- `src/data/industries/edu.json`：教培产业链数据
 
 外企原始调研口径仍来自 2026-12-24 的结构化数据集；华为数字来自 2025 年年报及原页面已核实口径。
 

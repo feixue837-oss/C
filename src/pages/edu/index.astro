@@ -1,0 +1,307 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AccuracyBadge from "../../components/AccuracyBadge.astro";
+import { loadCompanies, loadIndustry } from "../../data/load";
+import { companyHref } from "../../lib/paths";
+
+const companies = loadCompanies();
+const edu = loadIndustry("edu") as typeof import("../../data/industries/edu.json");
+const sourceById = Object.fromEntries(edu.sources.map((s) => [s.id, s]));
+
+function srcs(ids: string[] | undefined) {
+  return (ids || []).map((id) => sourceById[id]).filter(Boolean);
+}
+
+const maxMargin = Math.max(...edu.margins.edu2026.map((p) => p.grossMargin));
+---
+<BaseLayout title={`${edu.meta.title} · 公司图谱`} companies={companies} active="edu">
+  <header class="hero">
+    <div class="eyebrow">行业产业链 · 可下钻到公司</div>
+    <h1>{edu.meta.title}</h1>
+    <p class="sub">先切换上游、竞争对手、考试留学出口和集团其他业务，再进入销售岗位和公司页。已核实的合作写明来源；只用来说明环节的公司标为代表性公司。</p>
+    <p class="kpi-note">{edu.meta.notes.join(" ")} 调研日期 {edu.meta.preparedOn}。</p>
+  </header>
+
+  <section class="panel" id="chain">
+    <h2>四个方向</h2>
+    <p class="lead">点选一个方向，看它自己的链路。已核实合作和代表性公司在卡片里分开写。</p>
+    <div class="seg" id="dirSeg">
+      <button type="button" class="on" data-dir="upstream">上游供应</button>
+      <button type="button" data-dir="compete">竞争对手</button>
+      <button type="button" data-dir="downstream">考试与留学</button>
+      <button type="button" data-dir="own">新东方其他业务</button>
+    </div>
+    {edu.directions.map((dir, i) => (
+      <article class="card" data-dir-panel={dir.id} hidden={i !== 0} style="margin-top:14px">
+        <h3>{dir.name}</h3>
+        <p>{dir.oneLiner}</p>
+        <ul class="scale">
+          <li><strong>已核实：</strong>{dir.verified}</li>
+          <li><strong>代表性公司：</strong>{dir.representative}</li>
+          <li><strong>销售：</strong>{dir.salesNote}</li>
+          <li><strong>缺口：</strong>{dir.gap}</li>
+        </ul>
+      </article>
+    ))}
+    <ol class="route-list" id="routeList"></ol>
+  </section>
+
+  <section class="panel">
+    <h2>环节详情</h2>
+    <p class="lead">点选一个环节，查看说明、代表公司和来源。有组织架构页的公司可以直接进入。没有链接的名称是代表性机构，尚未建档。</p>
+    <div class="stage-pills" id="stagePills">
+      {edu.stages.map((s, i) => (
+        <button type="button" class:list={["pill", { on: i === 0 }]} data-stage={s.id}>{s.level} · {s.name}</button>
+      ))}
+    </div>
+    {edu.stages.map((s, i) => (
+      <article class="card stage-card" id={`stage-${s.id}`} data-stage-panel={s.id} hidden={i !== 0}>
+        <h3>{s.name}</h3>
+        <p class="lead">{s.summary}</p>
+        <ul class="scale">
+          {s.items.map((item) => (
+            <li>
+              <strong>{item.name}</strong>：{item.detail}
+              {" "}<AccuracyBadge label={item.precision} />
+              <div class="src-inline">
+                {srcs(item.sources).map((src) => (
+                  <a href={src.url} target="_blank" rel="noopener">{src.title}</a>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ul>
+        <h3 style="margin-top:14px">相关公司</h3>
+        {(s.companyLinks || []).length === 0 ? (
+          <p class="note">这一环节暂未列出可核对的代表公司。</p>
+        ) : (
+          <div class="home-list">
+            {s.companyLinks.map((co) => (
+              co.slug ? (
+                <a class="home-item" href={companyHref(co.slug)}>
+                  <strong>{co.name}</strong>
+                  <span>查看组织架构</span>
+                </a>
+              ) : (
+                <div class="home-item muted-item">
+                  <strong>{co.name}</strong>
+                  <span>尚未建立组织架构页</span>
+                </div>
+              )
+            ))}
+          </div>
+        )}
+      </article>
+    ))}
+  </section>
+
+  <section class="panel" id="sales">
+    <h2>销售工作</h2>
+    <div class="sales-hero">
+      <p>教培销售通常不是把课发出去就结束。课程顾问要邀约、试听和续费；留学顾问要做方案和签约；出版社销售要维护经销商和账期。下面的评价是判断，依据是复购、利润与增长、团队支持、可迁移的知识。</p>
+    </div>
+    <p class="lead">评价维度：{edu.salesCriteria.join("；")}。</p>
+    <h3>一笔报名通常怎么走</h3>
+    <ol class="deal-steps">
+      {edu.dealFlow.map((step, i) => (
+        <li><span>{i + 1}</span><div><strong>{step.step}</strong>：{step.detail}</div></li>
+      ))}
+    </ol>
+    <h3 style="margin-top:18px">岗位、公开薪资与判断</h3>
+    <div class="cards">
+      {edu.salesRoles.map((role) => (
+        <div class="card">
+          <h3>{role.role}</h3>
+          <p class="note">对应环节：{edu.stages.find((s) => s.id === role.stage)?.name || role.stage}{role.date ? ` · ${role.date}` : ""}</p>
+          {role.postings.length === 0 ? (
+            <p>{role.payNote || "未找到公开招聘薪资"}</p>
+          ) : (
+            <ul class="scale">
+              {role.postings.map((p) => (
+                <li>{p.title} · {p.company} · {p.pay}</li>
+              ))}
+            </ul>
+          )}
+          {role.payNote && role.postings.length > 0 && <p class="note">{role.payNote}</p>}
+          <p><strong>判断：</strong>{role.assessment.verdict}</p>
+          <p class="note">复购 {role.assessment.repeat}；利润 {role.assessment.profit}；支持 {role.assessment.support}；可迁移 {role.assessment.transferable}</p>
+        </div>
+      ))}
+    </div>
+    <div class="card full" style="margin-top:16px">
+      <h3>班次与强度</h3>
+      <ul class="scale">{edu.travel.map((t) => <li>{t}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>已披露的公司规模</h2>
+    <div class="cards">
+      {edu.industryScale.map((m) => (
+        <div class="card">
+          <h3>{m.metric}</h3>
+          <div class="wig-metric">{m.value == null ? "未公开" : `${m.value}${m.unit ? ` ${m.unit}` : ""}`}</div>
+          <p class="note">{m.period}{m.yoy ? ` · ${m.yoy}` : ""}</p>
+          <p>{m.detail}</p>
+          <AccuracyBadge label={m.precision} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>网点较多的城市</h2>
+    <p class="lead">示意图按经纬度放置，只用于对照位置，不是精确地图。数字来自新东方 2026 财年年报的城市网点表。</p>
+    <div class="cluster-layout">
+      <svg class="china-map" viewBox="0 0 640 520" role="img" aria-label="新东方主要城市示意图">
+        <rect x="0" y="0" width="640" height="520" fill="#f4f1ea"></rect>
+        <path d="M168 78 L250 52 L338 70 L430 58 L512 96 L548 168 L530 230 L562 292 L520 348 L468 392 L430 448 L360 470 L292 438 L248 470 L196 430 L150 372 L118 318 L96 250 L112 188 L132 132 Z" fill="#fff" stroke="#cfc6b6" stroke-width="2"></path>
+        {edu.clusters.map((c) => {
+          const x = ((c.lng - 100) / 24) * 420 + 110;
+          const y = ((42 - c.lat) / 22) * 340 + 70;
+          return (
+            <g class="cluster-dot" data-cluster={c.id} transform={`translate(${x} ${y})`}>
+              <circle r="7" fill="#1f4f8a"></circle>
+              <text x="10" y="4">{c.name}</text>
+            </g>
+          );
+        })}
+      </svg>
+      <div>
+        {edu.clusters.map((c, i) => (
+          <article class="card cluster-card" data-cluster-panel={c.id} hidden={i !== 0}>
+            <h3>{c.name}</h3>
+            <p>{c.specialty}</p>
+            <ul class="scale">{c.facts.map((f) => <li>{f}</li>)}</ul>
+            <AccuracyBadge label={c.precision} />
+            <div class="src-inline">
+              {srcs(c.sources).map((src) => (
+                <a href={src.url} target="_blank" rel="noopener">{src.title}</a>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>新东方 2026 财年分部毛利率</h2>
+    <p class="lead">毛利率由年报分部净收入和分部营收成本计算，标为估算。其他分部仍在亏损。</p>
+    <div class="cards">
+      <div class="card full">
+        <h3>分业务毛利率</h3>
+        <div class="bars">
+          {edu.margins.edu2026.map((p) => (
+            <div class="bar">
+              <div class="bl">{p.product}</div>
+              <div class="bt"><div class="bf" style={`width:${(p.grossMargin / maxMargin) * 100}%;background:#1f4f8a`}></div></div>
+              <div class="bv">{p.grossMargin}%<small>{p.revenueYi} 亿美元</small></div>
+            </div>
+          ))}
+        </div>
+        <ul class="scale" style="margin-top:12px">
+          {edu.margins.notes.map((n) => (
+            <li>{n.point} <AccuracyBadge label={n.precision} /></li>
+          ))}
+        </ul>
+        <p><a href={companyHref("neworiental")}>查看新东方组织架构与财务 →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>风险与缺口</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>风险</h3>
+        <ul class="scale">
+          {edu.risks.map((r) => (
+            <li><strong>{r.risk}</strong>：{r.detail} <AccuracyBadge label={r.precision} /></li>
+          ))}
+        </ul>
+      </div>
+      <div class="card">
+        <h3>仍未找到的数据</h3>
+        <ul class="scale">{edu.gaps.map((g) => <li>{g}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>已建档公司</h2>
+    <div class="home-list">
+      {edu.atlasCompanies.map((c) => (
+        <a class="home-item" href={companyHref(c.slug)}>
+          <strong>{c.name}</strong>
+          <span>{c.role}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>来源</h2>
+    <ul class="src">
+      {edu.sources.map((s) => (
+        <li>
+          <AccuracyBadge label={s.precision} />
+          {" "}
+          <a href={s.url} target="_blank" rel="noopener">{s.title}</a>
+          <span class="note"> · {s.publisher} · {s.date}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <script type="application/json" id="edu-routes" set:html={JSON.stringify(edu.chains).replace(/</g, "\\u003c")} />
+  <script>
+    const routes = JSON.parse(document.getElementById("edu-routes")?.textContent || "{}");
+    const list = document.getElementById("routeList");
+    const dirSeg = document.getElementById("dirSeg");
+    function drawRoute(key) {
+      if (!list) return;
+      const steps = routes[key] || [];
+      list.innerHTML = steps.map((step, i) => `<li><span>${i + 1}</span>${step}</li>`).join("");
+      document.querySelectorAll("[data-dir-panel]").forEach((el) => {
+        el.hidden = el.dataset.dirPanel !== key;
+      });
+    }
+    dirSeg?.querySelectorAll("button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        dirSeg.querySelectorAll("button").forEach((b) => b.classList.remove("on"));
+        btn.classList.add("on");
+        drawRoute(btn.dataset.dir || "upstream");
+      });
+    });
+    drawRoute("upstream");
+
+    const pills = document.getElementById("stagePills");
+    function showStage(id) {
+      document.querySelectorAll("[data-stage-panel]").forEach((el) => {
+        el.hidden = el.dataset.stagePanel !== id;
+      });
+      pills?.querySelectorAll("button").forEach((b) => {
+        b.classList.toggle("on", b.dataset.stage === id);
+      });
+    }
+    pills?.querySelectorAll("button").forEach((btn) => {
+      btn.addEventListener("click", () => showStage(btn.dataset.stage || ""));
+    });
+    const hash = location.hash.replace("#stage-", "");
+    if (hash) showStage(hash);
+
+    function showCluster(id) {
+      document.querySelectorAll("[data-cluster-panel]").forEach((el) => {
+        el.hidden = el.dataset.clusterPanel !== id;
+      });
+      document.querySelectorAll(".cluster-dot").forEach((el) => {
+        el.classList.toggle("on", el.dataset.cluster === id);
+      });
+    }
+    document.querySelectorAll(".cluster-dot").forEach((dot) => {
+      dot.addEventListener("click", () => showCluster(dot.dataset.cluster || ""));
+    });
+    showCluster("beijing");
+  </script>
+</BaseLayout>

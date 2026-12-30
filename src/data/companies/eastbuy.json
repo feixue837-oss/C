@@ -1,0 +1,184 @@
+{
+  "id": "eastbuy",
+  "name_zh": "东方甄选",
+  "name_en": "East Buy",
+  "nav_label": "东方甄选",
+  "nav_sub": "1797 · 直播电商",
+  "sort": 34,
+  "atlas_group": "edu",
+  "country_hq": "北京",
+  "industry": "自营产品与直播电商",
+  "ownership": "港交所上市，1797。新东方为最终控股股东，2026 财年年报披露持股 55.61%。俞敏洪为新东方及东方甄选相关控制人。",
+  "listed": true,
+  "one_liner": "新东方体系里已经离开课堂的业务。2026 财年靠自营产品扭亏。组织架构按年报的直播、供应链、产品和人员披露整理，销售更接近电商而不是课程顾问。",
+  "careers_url": "https://www.eastbuy.com/",
+  "careers_label": "东方甄选",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "业务" },
+    { "id": "function", "label": "供应链与职能" },
+    { "id": "region", "label": "渠道" }
+  ],
+  "chain": {
+    "industry_id": "edu",
+    "position": "新东方控股的自营产品与直播电商，不是培训招生部门",
+    "stages": ["adjacent"],
+    "cluster": "北京",
+    "legal_entity": "东方甄选控股有限公司",
+    "legal_note": "2024 年 3 月在线教育业务已出售并入新东方，此后东方甄选主要做电商。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索自营产品、供应链、主播、会员、抖音",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "eb-root",
+    "name": "东方甄选控股有限公司",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "2026 财年总营收 57.01 亿元，年内溢利 5.44 亿元。自营产品收入 48.39 亿元，占 85%。全职 1,233 人，兼职 579 人。年报没有完整部门图。",
+    "scale": ["总营收 57.01 亿元", "全职员工 1,233 人", "GMV 102 亿元"],
+    "source": [
+      { "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" },
+      { "title": "东方甄选 2026 年度报告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091500654_c.pdf" }
+    ],
+    "children": [
+      {
+        "id": "eb-gov",
+        "name": "控股股东与董事会",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "年报写明新东方是最终控股股东。2026 年 6 月与新东方续签持续关连交易框架协议。",
+        "source": [{ "title": "东方甄选 2026 年度报告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091500654_c.pdf" }],
+        "children": [
+          { "id": "eb-parent", "name": "新东方集团", "type": "company", "level": 2, "category": "governance", "conf": "official", "plain": "持股 55.61%。2026 财年向东方甄选采购 6,127.5 万元，销售 298.2 万元。", "source": [{ "title": "东方甄选 2026 年度报告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091500654_c.pdf" }] }
+        ]
+      },
+      {
+        "id": "eb-biz",
+        "name": "自营产品与直播",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "集团只有一个经营分部：线上商务。产品销售和服务收益在收入里分开。",
+        "source": [{ "title": "东方甄选 2026 年度报告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091500654_c.pdf" }],
+        "children": [
+          { "id": "eb-pl", "name": "自营产品", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2026 财年收入 48.39 亿元，同比增长 37.4%。自营产品 GMV 54 亿元，占总 GMV 的 52.6%。截至 2026 年 5 月 31 日累计推出 1,009 个自营产品 SPU。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }, { "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "eb-live", "name": "直播与佣金服务", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "服务收益及其他 8.62 亿元，含直播佣金，与上年基本持平。业绩会称上播团队已有 80 余人，并计划继续扩充。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }] },
+          { "id": "eb-app", "name": "东方甄选应用与会员", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "来自应用程序的总营收由 11 亿元升至 13 亿元。应用上已付费会员订阅 35.33 万。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }] }
+        ]
+      },
+      {
+        "id": "eb-channel",
+        "name": "销售渠道",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "GMV 来自抖音、淘宝和自有应用等。抖音仍是主要成交场。",
+        "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }],
+        "children": [
+          { "id": "eb-dy", "name": "抖音", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "2026 财年抖音已付订单约 9,740 万单。平台规则和流量成本会影响销售费用。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }] },
+          { "id": "eb-otherch", "name": "淘宝、应用及其他店铺", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "新东方年报称还在天猫、京东、拼多多、小红书开店。各渠道收入未拆开。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] }
+        ]
+      },
+      {
+        "id": "eb-supply",
+        "name": "供应链、产品与品控",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "自营产品要自己管采购、品控和交付。这是人数增加最多的一块。",
+        "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }],
+        "children": [
+          { "id": "eb-scm", "name": "供应链与产品人员", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "截至 2026 年 5 月 31 日，供应链与产品专职人员 983 人，其中全职 715 人、兼职 268 人。上年合计 643 人。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }] },
+          { "id": "eb-qc", "name": "品控与食品安全", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "业绩公告把主播、产品研发、品控质检列为核心招聘方向。品控人数未单列。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }] }
+        ]
+      },
+      {
+        "id": "eb-func",
+        "name": "销售费用与行政",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "销售及营销开支 10.78 亿元。行政开支 1.89 亿元，同比下降，公告解释与上年股份酬金等因素有关。",
+        "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }],
+        "children": [
+          { "id": "eb-ads", "name": "广告投放", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "公告称销售费用增加，部分因为自营产品广告开支增加，并强调投放看回报。投放团队人数未公开。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }] },
+          { "id": "eb-rd", "name": "研发", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "研发开支 1.08 亿元。研发人数未公开。", "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2026 财年（截至 2026-05-31）",
+    "currency": "人民币",
+    "accounting": "国际财务报告准则",
+    "accuracy": "官方年报",
+    "total_revenue": { "display": "57.01 亿元", "yoy": "+29.8%" },
+    "segments": [
+      { "name": "产品销售", "value": 4839.4, "display": "48.39 亿元", "share": "占 85%" },
+      { "name": "服务收益及其他", "value": 861.6, "display": "8.62 亿元", "share": "含直播佣金" }
+    ],
+    "segments_note": "毛利率 35.8%，上年 32.0%。不要和新东方合并报表里的美元分部直接相加。",
+    "cost_breakdown": [
+      { "item": "营收成本", "amount": "36.62 亿元", "pct_of_revenue": "64.2%" },
+      { "item": "毛利", "amount": "20.39 亿元", "pct_of_revenue": "35.8%" },
+      { "item": "销售及营销开支", "amount": "10.78 亿元", "pct_of_revenue": "18.9%" },
+      { "item": "经营利润", "amount": "6.63 亿元", "pct_of_revenue": "11.6%" },
+      { "item": "年内溢利", "amount": "5.44 亿元", "pct_of_revenue": "9.5%" }
+    ],
+    "note": "薪酬开支总额由上年约 12 亿元降至约 8 亿元，同时员工人数上升。",
+    "source": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }]
+  },
+  "headcount": {
+    "company_wide": { "value": 1233, "as_of": "2026-05-31", "accuracy": "官方年报", "note": "全职员工。另有兼职 579 人。自营产品及直播电商团队合计 1,812 人。" },
+    "china": { "value": "未单列", "accuracy": "未公开" },
+    "departments": [
+      { "unit": "供应链与产品专职人员", "value": 983, "accuracy": "官方年报", "note": "全职 715，兼职 268" },
+      { "unit": "主播", "value": "80 余人", "accuracy": "公开披露/媒体估算", "note": "2026 年 8 月业绩会口径，不是年末审计人数" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "薪酬开支总额约 8 亿元", "accuracy": "官方年报", "note": "含股份酬金。按 1,812 名全职加兼职粗算，不能当成人均到手工资。" },
+    "departments": "年报不披露主播或供应链岗位的挂牌工资。本次也没有采用无法核对的主播收入传闻。",
+    "china": {
+      "accuracy": "未公开",
+      "currency": "人民币",
+      "as_of": "2026 财年",
+      "bands": [],
+      "note": "本次没有收录可核对的东方甄选销售岗位挂牌薪资。电商销售和教培课程顾问不是同一类岗位。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有足够员工公开评价。直播排班强度未公开。" },
+    "departments": [
+      { "unit": "直播", "rating": "反馈不足", "rationale": "业绩会只披露主播人数计划，没有工时。" }
+    ],
+    "caveat": "工作强度缺少可靠公开反馈。"
+  },
+  "china_footprint": {
+    "cities": ["北京"],
+    "summary": "年报没有列出全国办公城市。主要经营地按公开总部口径写北京。",
+    "source": [{ "title": "东方甄选 2026 年度报告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091500654_c.pdf" }]
+  },
+  "sources": [
+    { "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" },
+    { "title": "东方甄选 2026 年度报告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091500654_c.pdf" }
+  ],
+  "footer": {
+    "reading": "收入、利润、员工和供应链人数来自 2026 财年公告和年报。主播人数来自业绩会报道。部门图是按披露整理的，不是官方组织架构图。",
+    "sources": [{ "title": "东方甄选 2026 财年业绩公告", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf" }],
+    "careers": true
+  }
+}

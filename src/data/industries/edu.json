@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "id": "edu",
+    "title": "教培（新东方）：从供应商、对手到考试与留学出口",
+    "nav_label": "教培（新东方）",
+    "home_title": "教培产业链（新东方）",
+    "home_blurb": "以新东方为中心，分四个方向看上游供应、竞争对手、考试与留学出口，以及集团自己的其他业务。已核实合作和代表性公司分开标注。",
+    "companies_heading": "教培 · 第一批公司",
+    "companies_lead": "新东方组织架构拆得最细。另外五家分别是竞争对手、集团电商子公司、考试机构和教材出版社。每家公司页都标明它在这条链上的位置。",
+    "preparedFor": "Xue Fei",
+    "preparedOn": "2026-12-30",
+    "language": "zh-Hans",
+    "notes": [
+      "金额按原文保留。新东方、好未来用美元，高途、有道、东方甄选用人民币，不直接横比。",
+      "新东方财年截至 5 月 31 日，好未来截至 2 月 28 日，高途和有道截至 12 月 31 日。",
+      "销售岗位评价是基于公开招聘和年报的判断，不是统计结论。"
+    ]
+  },
+  "sources": [
+    { "id": "edu20f", "title": "新东方 2026 财年年报（港交所，摘录 20-F）", "publisher": "香港交易所", "date": "2026-09-22", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf", "precision": "官方/年报" },
+    { "id": "eduSec", "title": "New Oriental Form 20-F for the fiscal year ended May 31, 2026", "publisher": "美国证监会", "date": "2026-09-22", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm", "precision": "官方/年报" },
+    { "id": "eduQ4", "title": "新东方 2026 财年第四季度及全年业绩", "publisher": "新东方投资者关系", "date": "2026-07-29", "url": "https://investor.neworiental.org/news-releases/news-release-details/new-oriental-announces-results-fourth-fiscal-quarter-and-9/", "precision": "官方/年报" },
+    { "id": "eduFaq", "title": "新东方投资者常见问题：国际合作机构名单", "publisher": "新东方投资者关系", "date": "页面仍列出合作机构，访问于 2026-12-30；同页学校数量已落后于 2026 财年年报", "url": "https://investor.neworiental.org/zh-hans/shareholder-services/investor-faqs/", "precision": "官方/年报" },
+    { "id": "tal20f", "title": "好未来 2026 财年 20-F", "publisher": "美国证监会 / 好未来投资者关系", "date": "2026-06-12", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm", "precision": "官方/年报" },
+    { "id": "gotu20f", "title": "高途 2025 年 20-F", "publisher": "美国证监会", "date": "2026-04-22", "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526168211/gotu-20251231.htm", "precision": "官方/年报" },
+    { "id": "dao20f", "title": "有道 2025 年 20-F", "publisher": "美国证监会", "date": "2026-04-15", "url": "https://www.sec.gov/Archives/edgar/data/1781753/000119312526155933/dao-20251231.htm", "precision": "官方/年报" },
+    { "id": "ebFy26", "title": "东方甄选截至 2026 年 5 月 31 日止年度业绩公告", "publisher": "香港交易所", "date": "2026-08-21", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101262_c.pdf", "precision": "官方/年报" },
+    { "id": "ebAr", "title": "东方甄选 2026 年度报告", "publisher": "香港交易所", "date": "2026-09-15", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091500654_c.pdf", "precision": "官方/年报" },
+    { "id": "ieltsOwn", "title": "IELTS 由英国文化教育协会、IDP 与剑桥大学出版社及评估共同拥有", "publisher": "IDP IELTS", "date": "访问于 2026-12-30", "url": "https://ielts.idp.com/about", "precision": "官方/年报" },
+    { "id": "neeaIelts", "title": "教育部教育考试院与英国文化教育协会合作举办雅思考试", "publisher": "中国教育考试网", "date": "协议签署于 2004-02-23；页面考点数字早于协会 2024 年口径", "url": "https://ielts-main.neea.cn/xhtml1/folder/1507/1404-1.htm", "precision": "官方/年报" },
+    { "id": "bcChina", "title": "英国文化教育协会中国：2024 年英语测评研讨会", "publisher": "英国文化教育协会", "date": "2024-11-30", "url": "https://www.britishcouncil.cn/en/about/press/british-council-empowers-english-language-teaching-and-assessment-development-through", "precision": "官方/年报" },
+    { "id": "bcTeam", "title": "英国文化教育协会中国管理团队", "publisher": "英国文化教育协会", "date": "访问于 2026-12-30", "url": "https://www.britishcouncil.cn/en/about/management", "precision": "官方/年报" },
+    { "id": "bcExam", "title": "英国文化教育协会中国考试页：培生教育咨询（北京）", "publisher": "英国文化教育协会", "date": "访问于 2026-12-30", "url": "https://www.britishcouncil.cn/en/exams", "precision": "官方/年报" },
+    { "id": "bcTiffany", "title": "英国文化教育协会中国英语与考试总监介绍", "publisher": "英国文化教育协会", "date": "访问于 2026-12-30", "url": "https://www.britishcouncil.cn/en/about/management/tiffany-you", "precision": "官方/年报" },
+    { "id": "idpFy26", "title": "IDP Education 2026 财年年报", "publisher": "IDP Education", "date": "截至 2026-06-30", "url": "https://investors.idp.com/FormBuilder/_Resource/_module/v1AiEHYL20-_Rje11PzkYA/file/IDP_Annual_Report_FY26.pdf", "precision": "官方/年报" },
+    { "id": "idpAgm", "title": "IDP 2026 年股东大会主席与首席执行官讲话", "publisher": "IDP Education", "date": "2026-10-27", "url": "https://www.marketindex.com.au/data-api/api/v1/announcements/XASX:IEL:3A705039/pdf/inline/agm-chair-and-ceo-address", "precision": "官方/年报" },
+    { "id": "cambridgeNeea", "title": "剑桥与中国教育考试院设立创新中心", "publisher": "Cambridge English", "date": "2021-02-15", "url": "https://www.cambridgeenglish.org/news/view/innovation-centre-to-support-teaching-learning-and-assessment-in-china/", "precision": "官方/年报" },
+    { "id": "ets2006", "title": "ETS 与中国教育考试院签署托福、GRE 网考运营合同", "publisher": "中国网 / 新华社", "date": "2006-03-09", "url": "http://www.china.org.cn/archive/2006-03/09/content_1160742.htm", "precision": "行业或媒体" },
+    { "id": "etsXdf", "title": "ETS 与新东方签署 TPO 战略合作", "publisher": "新东方投资者关系", "date": "2007-11-26", "url": "https://investor.neworiental.org/node/7176/", "precision": "官方/年报" },
+    { "id": "jian21", "title": "《剑桥雅思官方真题集 21》由新东方大愚文化发行", "publisher": "新东方网", "date": "2026-07-06", "url": "https://www.xdf.cn/info/202607/15262219.html", "precision": "官方/年报" },
+    { "id": "zhejiangDayu", "title": "浙版传媒：浙江教育出版社与新东方大愚合作十余年", "publisher": "每日经济新闻", "date": "2023-12-26", "url": "https://www.nbd.com.cn/articles/2023-12-26/3181502.html", "precision": "行业或媒体" },
+    { "id": "fltrp2026", "title": "外研社 2026 财年经营总结会", "publisher": "外语教学与研究出版社", "date": "2026-12-23", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml", "precision": "官方/年报" },
+    { "id": "fltrpStaff", "title": "外研社社长文章：员工超过 2200 人", "publisher": "外语教学与研究出版社", "date": "2024-09-23", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml", "precision": "官方/年报" },
+    { "id": "fltrp2024", "title": "外研社 2024 财年经营总结会组织汇报", "publisher": "外语教学与研究出版社", "date": "2024-11-29", "url": "https://www.fltrp.com/c/2024-11-29/526297.shtml", "precision": "官方/年报" },
+    { "id": "bcCharity", "title": "英国文化教育协会慈善登记：截至 2025-03-31 收入与人数", "publisher": "英国慈善委员会", "date": "2026-03-26", "url": "https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities/-/charity-details/209131/full-print", "precision": "官方/年报" },
+    { "id": "jobXdfCc", "title": "新东方杭州课程顾问招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CC120002360J40985534502.htm", "precision": "行业或媒体" },
+    { "id": "jobXdfZz", "title": "新东方郑州初中课程顾问招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CC120002360J41001131402.htm", "precision": "行业或媒体" },
+    { "id": "jobXdfSy", "title": "新东方郑州少儿素养课程顾问招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CC120002360J40772248902.htm", "precision": "行业或媒体" },
+    { "id": "jobLxBj", "title": "新东方前途高端留学顾问（英联邦）招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CCL1482093140J40863267513.htm", "precision": "行业或媒体" },
+    { "id": "jobLxNc", "title": "新东方前途南昌留学顾问招聘", "publisher": "前程无忧，招大工转载", "date": "2026-12-11", "url": "https://zhaodagong.com/job/32536681", "precision": "行业或媒体" },
+    { "id": "jobXgNj", "title": "新东方南京学管班主任招聘", "publisher": "智联招聘，招大工转载", "date": "2026-11-01", "url": "https://zhaodagong.com/job/16944496", "precision": "行业或媒体" },
+    { "id": "jobTalBj", "title": "好未来北京课程顾问招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CC602273320J40851332001.htm", "precision": "行业或媒体" },
+    { "id": "jobTalCampus", "title": "学而思课程顾问 27 秋招", "publisher": "好未来招聘官网", "date": "2026-11-26", "url": "https://job.tal.com/campus/home/positions/3d64af44-b109-4cca-b4ed-f0e64bfae2a6?orgId=tal&route_code=kg8Meh", "precision": "行业或媒体" },
+    { "id": "jobGotuZz", "title": "高途郑州课程顾问招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CC475394730J40996204302.htm", "precision": "行业或媒体" },
+    { "id": "jobGotuAi", "title": "高途 AI 教育项目课程顾问招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CC475394730J40964210402.htm", "precision": "行业或媒体" },
+    { "id": "jobFltrp", "title": "外研社销售助理招聘", "publisher": "猎聘，全职招聘网转载", "date": "2026-08-15", "url": "https://www.quanzhi.com/job/6a7f59e9f87cf99210ca15b4", "precision": "行业或媒体" },
+    { "id": "jobFltrpMkt", "title": "外研社阅读分社市场经理招聘", "publisher": "智联招聘", "date": "访问于 2026-12-30", "url": "https://www.zhaopin.com/jobdetail/CC000385270J40864547701.htm", "precision": "行业或媒体" },
+    { "id": "seewoGz", "title": "集成商自述：广州新东方校区希沃一体机安装", "publisher": "广州鸿迈电子科技项目页", "date": "2026-11-12", "url": "http://szzs360.com/shop/1367/news-detail/news-detail-455164.html", "precision": "行业或媒体" },
+    { "id": "futai", "title": "湖北福泰：新东方襄阳校区装修工程", "publisher": "湖北福泰建筑装饰工程有限公司", "date": "2024-10-16", "url": "http://www.cyfutai.com/sys-nr/?g=14&mid=12", "precision": "行业或媒体" }
+  ],
+  "chains": {
+    "upstream": [
+      "教材编写、授权引进与印刷发行",
+      "教具、桌椅和教室装修进场",
+      "教学一体机、学习设备和教学系统",
+      "考试内容授权、招生系统和广告投放",
+      "校区场地租赁与师资培训",
+      "进入新东方学校和学习中心"
+    ],
+    "compete": [
+      "素质素养与学习机：好未来 / 学而思",
+      "在线大班、辅导老师与课程顾问：高途",
+      "学习硬件、词典和在线课：有道",
+      "出国考试与留学咨询：其他培训和中介",
+      "学员在品牌、老师和价格之间选择"
+    ],
+    "downstream": [
+      "学员报名出国或国内考试培训",
+      "雅思：剑桥命题，英国文化教育协会与教育考试院在华组织",
+      "IDP 自 2026 财年起在华开设雅思考点",
+      "托福、GRE 由 ETS 出题，教育考试院在华承接考试服务",
+      "成绩用于海外大学申请，留学咨询衔接申请和签证"
+    ],
+    "own": [
+      "留学咨询：前途出国",
+      "新东方文旅：游学、研学和中老年文旅",
+      "东方甄选：自营产品与直播电商",
+      "智慧学习设备与非学科素养课",
+      "大愚文化图书出版与教材分销"
+    ]
+  },
+  "directions": [
+    {
+      "id": "upstream",
+      "name": "上游供应",
+      "oneLiner": "新东方自己写教材、租场地、培训老师，也向外采购印刷、装修、硬件和系统。能对上合同或官方合作的，和只用来说明这个环节的公司，分开写。",
+      "verified": "2026 财年年报写明与剑桥大学出版社、牛津大学出版社、ETS、圣智等合作，在中国分销其教育材料。大愚文化 2026 年继续拥有《剑桥雅思官方真题集》在中国大陆的发行权。",
+      "representative": "校区装修、桌椅、一体机安装多由地方工程和集成商完成。公开页面能看到个案，看不到集团统一供应商名单和采购金额。",
+      "salesNote": "对培训机构卖货的是供应商自己的销售，不是新东方课程顾问。这条链上更值得看的，是谁掌握内容和考试授权。",
+      "gap": "教材印刷厂、课桌椅厂、全国装修承包商和广告投放平台的合同金额未公开。"
+    },
+    {
+      "id": "compete",
+      "name": "竞争对手",
+      "oneLiner": "同一批家庭会在新东方、好未来、高途、有道之间比较。四家都已转向素养、学习硬件或成人考试，收入口径并不相同。",
+      "verified": "四家都是上市公司，收入、成本和人数来自各自年报。年报把彼此列为竞争，但没有公布互相抢夺的学员份额。",
+      "representative": "地方培训机构和小型留学中介数量很多，没有可核对的全国名单，本页不逐家展开。",
+      "salesNote": "课程顾问是这几家共同的一线销售。底薪普遍不高，收入看提成、续费和线索质量。",
+      "gap": "各家课程顾问总人数、提成占收入的比例未公开。"
+    },
+    {
+      "id": "downstream",
+      "name": "考试与留学出口",
+      "oneLiner": "出国培训的下游是考试主办方和海外院校。考试机构卖的是考试本身，培训机构卖的是备考课，两者不是同一笔收入。",
+      "verified": "雅思由英国文化教育协会、IDP 和剑桥共同拥有。中国内地雅思长期由教育考试院与英国文化教育协会合作举办。IDP 2026 财年在华开设考点。新东方与剑桥的真题书合作、与 ETS 的 TPO 合作有公开来源。",
+      "representative": "海外大学是留学目的地，不是新东方的供应商。College Board 主办 SAT；本次没有找到新东方与 College Board 的现行授权合同，只把它列为考试环节的代表机构。",
+      "salesNote": "留学顾问卖的是申请服务，复购弱于课程续费，但客单价和专业门槛更高。",
+      "gap": "新东方学员中有多少人报考各考试、最终进入哪些大学，年报没有披露。"
+    },
+    {
+      "id": "own",
+      "name": "新东方其他业务",
+      "oneLiner": "集团收入不只是上课。留学咨询、文旅、东方甄选、智慧学习和图书，都在年报里有位置，利润差别很大。",
+      "verified": "2026 财年四个报告口径：教育服务及备考、自营产品及直播电商、留学咨询、其他。东方甄选是控股子公司，单独在港股披露。",
+      "representative": "文旅合作的康养基地、研学营地，业绩会提到合作数量，没有完整名单。",
+      "salesNote": "留学顾问、文旅顾问和课程顾问不是同一个岗位。东方甄选的销售更接近电商运营和主播，不是教培招生。",
+      "gap": "文旅收入含在“其他”里，没有单独金额。大愚文化收入也没有从教材分销里拆出。"
+    }
+  ],
+  "stages": [
+    {
+      "id": "content",
+      "level": "上游",
+      "name": "教材、授权与印刷发行",
+      "summary": "出国考试培训依赖官方或授权材料。新东方既自己编写，也引进海外内容，再通过书店和经销商发出去。",
+      "items": [
+        { "name": "自编与发行量", "detail": "2026 财年编写约 234 种图书，在中国发行约 1330 万册自有或授权图书。截至 2026 年 5 月 31 日有 8 家自营书店、350 家第三方经销商。", "precision": "官方/年报", "sources": ["eduSec"] },
+        { "name": "已核实的内容合作", "detail": "年报写明与剑桥大学出版社、牛津大学出版社、ETS、圣智等合作，在中国分销其教育材料。投资者关系页还列出培生、牛津、麦克米伦、哈珀柯林斯等教学合作机构。", "precision": "官方/年报", "sources": ["eduSec", "eduFaq"] },
+        { "name": "剑桥雅思真题", "detail": "新东方网 2026 年 7 月称，自 2006 年起与剑桥雅思官方合作，2026 年再次续约，大愚文化继续拥有《剑桥雅思官方真题集》在中国大陆的出版发行权。", "precision": "官方/年报", "sources": ["jian21"] },
+        { "name": "国内出版社合作", "detail": "浙版传媒 2023 年在互动平台表示，旗下浙江教育出版社与北京新东方大愚文化传播有限公司图书合作已十余年。这是对方披露，不是新东方年报原文。", "precision": "行业或媒体", "sources": ["zhejiangDayu"] },
+        { "name": "印刷环节", "detail": "没有找到新东方指定印刷厂的合同或年报披露。印刷是教材链路的必要环节，具体工厂按代表性环节处理，不写成已核实供应商。", "precision": "未公开", "sources": [] }
+      ],
+      "companyLinks": [
+        { "name": "新东方 / 大愚文化", "slug": "neworiental" },
+        { "name": "外研社", "slug": "fltrp" },
+        { "name": "剑桥大学出版社及评估机构" },
+        { "name": "浙江教育出版社" }
+      ]
+    },
+    {
+      "id": "campus",
+      "level": "上游",
+      "name": "教具、桌椅、装修与场地",
+      "summary": "学校和学习中心以租赁为主。装修、桌椅和教具随开校发生，集团年报没有列出承包商。",
+      "items": [
+        { "name": "网点", "detail": "截至 2026 年 5 月 31 日，新东方有 75 所学校、1459 个学习中心，分布在 69 个城市。学校通常带教室和行政服务，学习中心以教室为主。", "precision": "官方/年报", "sources": ["eduSec"] },
+        { "name": "租金进入成本", "detail": "年报称教育服务及备考课程的营收成本，主要包括教师课酬和绩效奖金，以及学校和学习中心的租金，其次是物业设备折旧。", "precision": "官方/年报", "sources": ["edu20f"] },
+        { "name": "装修个案", "detail": "湖北福泰建筑装饰公司页面写明 2024 年承建新东方襄阳校区室内装修。这是施工方自己的项目介绍，不能推广成集团指定装修商。", "precision": "行业或媒体", "sources": ["futai"] },
+        { "name": "桌椅与教具供应商", "detail": "没有找到可核对的全国供应商名单、采购额或合同。", "precision": "未公开", "sources": [] }
+      ],
+      "companyLinks": [
+        { "name": "新东方", "slug": "neworiental" },
+        { "name": "湖北福泰建筑装饰" }
+      ]
+    },
+    {
+      "id": "hardware",
+      "level": "上游",
+      "name": "教学硬件、学习设备与系统",
+      "summary": "教室里有交互屏和直播系统，学习机则是卖给家庭的产品。两者都叫硬件，采购方和销售岗位不同。",
+      "items": [
+        { "name": "智慧学习业务", "detail": "新东方 2021 年起做智能学习系统及设备。2026 财年活跃付费用户 59.8 万，已在约 60 个城市使用。设备和系统是不是全部自研、哪些部件外购，年报没有拆开。", "precision": "官方/年报", "sources": ["eduSec", "eduQ4"] },
+        { "name": "一体机安装个案", "detail": "广州一家集成商 2026 年 11 月自述，为广州新东方校区供应并安装希沃交互智能一体机。这是供应商宣传页，不是新东方招标结果。", "precision": "行业或媒体", "sources": ["seewoGz"] },
+        { "name": "对手的硬件收入", "detail": "好未来 2026 财年学习内容解决方案收入 10.62 亿美元，年报称增长主要来自学习设备和配套图书。有道 2025 年智能硬件收入 7.40 亿元，同比下降 18.2%。", "precision": "官方/年报", "sources": ["tal20f", "dao20f"] }
+      ],
+      "companyLinks": [
+        { "name": "新东方", "slug": "neworiental" },
+        { "name": "好未来", "slug": "tal" },
+        { "name": "有道" },
+        { "name": "希沃 / 广州集成商" }
+      ]
+    },
+    {
+      "id": "services",
+      "level": "上游服务",
+      "name": "考试授权、招生系统、广告、场地与师资",
+      "summary": "培训机构要持续拿到可教的考试内容，也要自己招生、投放和培训老师。授权关系能核对的不多。",
+      "items": [
+        { "name": "ETS 与 TPO", "detail": "2007 年新东方公告：ETS 授权新东方在培训课中销售托福在线练习 TPO，并可在书店向公众销售。这是当年的合作，不是 2026 年合同文本。", "precision": "官方/年报", "sources": ["etsXdf"] },
+        { "name": "招生方式", "detail": "年报称主要靠口碑转介绍，同时使用线上试听、社交媒体和户外广告。课程顾问招聘页写公司提供线索池，顾问负责邀约和面咨。", "precision": "官方/年报", "sources": ["eduSec", "jobXdfZz"] },
+        { "name": "师资培训", "detail": "年报披露教师招聘要经过筛选、资格测试、面试和试讲，并用线上平台和现场课程做标准化培训，再用教学质量评估系统看老师表现。内部培训为主，外部师资培训供应商未点名。", "precision": "官方/年报", "sources": ["eduSec"] },
+        { "name": "广告投放渠道金额", "detail": "集团销售及营销开支 2026 财年为 8.56 亿美元，但没有按平台拆分。抖音、电梯和校园渠道的投放额未公开。", "precision": "未公开", "sources": ["edu20f"] }
+      ],
+      "companyLinks": [
+        { "name": "新东方", "slug": "neworiental" },
+        { "name": "ETS" },
+        { "name": "剑桥大学出版社及评估机构" }
+      ]
+    },
+    {
+      "id": "rivals",
+      "level": "同业",
+      "name": "竞争对手",
+      "summary": "好未来、高途、有道都还在做面向家庭的学习和销售。收入规模接近的，是不同财年和不同业务 mix。",
+      "items": [
+        { "name": "好未来", "detail": "截至 2026 年 2 月 28 日的财年，净收入 30.09 亿美元，同比增长 33.7%。学习服务 19.47 亿美元，学习内容解决方案 10.62 亿美元。学习中心 602 个，分布在 45 个城市及境外若干城市。", "precision": "官方/年报", "sources": ["tal20f"] },
+        { "name": "高途", "detail": "2025 年净收入 61.47 亿元，同比增长 35.0%。学习服务占 98.2%。全年仍净亏损 3.23 亿元。员工 17,483 人，其中销售及营销 7,762 人。", "precision": "官方/年报", "sources": ["gotu20f"] },
+        { "name": "有道", "detail": "2025 年净收入 59.09 亿元。学习服务 26.31 亿元，智能硬件 7.40 亿元，在线营销 25.39 亿元。全职员工 3,595 人。有道同时做广告，不只是培训对手。", "precision": "官方/年报", "sources": ["dao20f"] },
+        { "name": "竞争因素", "detail": "新东方年报把品牌、全国覆盖、教学质量、产品宽度、学员体验和技术列为主要竞争因素。没有给出各对手的市场份额。", "precision": "官方/年报", "sources": ["eduSec"] }
+      ],
+      "companyLinks": [
+        { "name": "好未来", "slug": "tal" },
+        { "name": "高途", "slug": "gaotu" },
+        { "name": "有道" },
+        { "name": "新东方", "slug": "neworiental" }
+      ]
+    },
+    {
+      "id": "exams",
+      "level": "下游",
+      "name": "考试主办与在华考点",
+      "summary": "学员先在培训机构上课，再去考点考试。考点运营方收考试费，培训机构收学费。",
+      "items": [
+        { "name": "雅思权属", "detail": "IDP 官网写明，雅思由 IDP、英国文化教育协会和剑桥大学出版社及评估共同拥有。剑桥负责命题、评分和质量保证。", "precision": "官方/年报", "sources": ["ieltsOwn"] },
+        { "name": "雅思在华", "detail": "教育考试网写明，2004 年 2 月 23 日教育考试院与英国文化教育协会签约，内地雅思由双方合作举办。协会 2024 年 11 月称考点合作方增至 169 个、覆盖 44 个城市，2023 年在中国内地为超过 100 万考生提供考试服务。教育考试网页上的 75 个考点是更早口径。", "precision": "官方/年报", "sources": ["neeaIelts", "bcChina"] },
+        { "name": "IDP 进入中国", "detail": "IDP 2026 财年年报称在长三角开设 13 个雅思考点。2026 年 10 月股东大会材料称此后又开 12 个，合计 25 个。管理层称中国采用第三方交付，毛利率低于自营考点。", "precision": "官方/年报", "sources": ["idpFy26", "idpAgm"] },
+        { "name": "托福与 GRE", "detail": "2006 年公开报道：ETS 与教育考试院签约，由考试院在华提供托福和 GRE 网考运营服务。这是历史合同报道，现行合同文本本次没有重新打开。", "precision": "行业或媒体", "sources": ["ets2006"] },
+        { "name": "SAT 与 College Board", "detail": "新东方开设 SAT 等出国备考课。本次没有找到新东方与 College Board 的现行授权或联合运营文件，College Board 在本页只作为考试代表机构。", "precision": "未公开", "sources": ["eduSec"] }
+      ],
+      "companyLinks": [
+        { "name": "英国文化教育协会中国", "slug": "britishcouncil" },
+        { "name": "IDP Education" },
+        { "name": "剑桥大学出版社及评估机构" },
+        { "name": "ETS / 中国教育考试院" },
+        { "name": "College Board" },
+        { "name": "新东方", "slug": "neworiental" }
+      ]
+    },
+    {
+      "id": "abroad",
+      "level": "下游",
+      "name": "留学咨询与海外院校",
+      "summary": "考试之后是申请。新东方把留学咨询单独列为一个报告分部，海外大学是申请目的地。",
+      "items": [
+        { "name": "留学咨询收入", "detail": "2026 财年留学咨询服务净收入 5.11 亿美元，占总净收入 9.0%，同比约 -1.0%。分部经营利润 6543 万美元。成本主要是申请服务成本和员工成本。", "precision": "官方/年报", "sources": ["edu20f"] },
+        { "name": "服务内容", "detail": "年报称顾问协助海外院校申请和录取，并提供院校、研究生和职业建议，以及签证、住宿等留学手续辅导。", "precision": "官方/年报", "sources": ["eduSec"] },
+        { "name": "海外大学", "detail": "海外大学接收申请并作出录取，不是新东方的供应商。具体合作院校名单和佣金安排未在年报中列出。投资者关系页把 Shorelight、NCUK 列为合作机构，合作细节本次没有展开核对。", "precision": "官方/年报", "sources": ["eduFaq"] }
+      ],
+      "companyLinks": [
+        { "name": "新东方前途出国", "slug": "neworiental" },
+        { "name": "海外大学" }
+      ]
+    },
+    {
+      "id": "adjacent",
+      "level": "集团业务",
+      "name": "文旅、东方甄选、素养与出版",
+      "summary": "这些业务都在新东方体系内，但客户、成本和销售方式已经离开传统课堂。",
+      "items": [
+        { "name": "其他分部", "detail": "2026 财年“其他”净收入 3.36 亿美元，分部经营亏损 9860 万美元。年报说明教材及分销单独计算未超过 10% 的定量门槛，因此并入其他。文旅也在这一侧，但没有单独收入。", "precision": "官方/年报", "sources": ["edu20f"] },
+        { "name": "文旅经营口径", "detail": "2026 财年第四季度业绩会材料称，学生研学约在 55 个城市开展，中老年文旅覆盖国内约 30 个省份及部分出境目的地，康养文旅与超过 45 家康养机构合作。这是业绩会口径，不是分部报表。", "precision": "行业或媒体", "sources": ["eduQ4"] },
+        { "name": "东方甄选", "detail": "新东方 2026 财年年报披露持有东方甄选 55.61%。东方甄选 2026 财年总营收 57.01 亿元，自营产品收入 48.39 亿元。新东方合并报表里的自营产品及直播电商分部收入 8.07 亿美元，口径与东方甄选人民币报表不同。", "precision": "官方/年报", "sources": ["edu20f", "ebFy26"] },
+        { "name": "素养课", "detail": "2026 财年非学科辅导报名人次约 311.7 万，已在约 60 个城市开设。第四季度该业务覆盖约 60 城、报名人次约 107.2 万。", "precision": "官方/年报", "sources": ["eduSec", "eduQ4"] }
+      ],
+      "companyLinks": [
+        { "name": "新东方", "slug": "neworiental" },
+        { "name": "东方甄选", "slug": "eastbuy" }
+      ]
+    }
+  ],
+  "industryScale": [
+    { "metric": "新东方净收入", "value": 56.61, "unit": "亿美元", "period": "2026 财年", "yoy": "+15.5%", "detail": "教育服务及备考 40.07 亿美元，占 70.8%。经营利润 6.43 亿美元，净利润 5.17 亿美元。", "precision": "官方/年报", "sources": ["edu20f"] },
+    { "metric": "新东方学校与学习中心", "value": "75 所学校，1459 个学习中心", "period": "2026-05-31", "detail": "分布在 69 个城市。教师约 44,200 人。全职员工 81,054 人，合同教师及员工 7,318 人。", "precision": "官方/年报", "sources": ["eduSec"] },
+    { "metric": "好未来净收入", "value": 30.09, "unit": "亿美元", "period": "截至 2026-02-28 财年", "yoy": "+33.7%", "detail": "经营利润 2.76 亿美元。全职员工约 26,100 人。", "precision": "官方/年报", "sources": ["tal20f"] },
+    { "metric": "高途净收入", "value": 61.47, "unit": "亿元人民币", "period": "2025", "yoy": "+35.0%", "detail": "净亏损 3.23 亿元。员工 17,483 人。", "precision": "官方/年报", "sources": ["gotu20f"] },
+    { "metric": "有道净收入", "value": 59.09, "unit": "亿元人民币", "period": "2025", "yoy": "+5.0%", "detail": "学习服务同比下降 4.2%，在线营销同比增长 28.5%。", "precision": "官方/年报", "sources": ["dao20f"] },
+    { "metric": "东方甄选总营收", "value": 57.01, "unit": "亿元人民币", "period": "2026 财年", "yoy": "+29.8%", "detail": "年内溢利 5.44 亿元。全职 1,233 人，兼职 579 人。", "precision": "官方/年报", "sources": ["ebFy26"] },
+    { "metric": "全国教培市场规模", "value": null, "period": "2025–2026", "detail": "没有找到与上市公司年报口径一致、可核对的全国教培总规模。本页只用公司披露数字。", "precision": "未公开", "sources": [] }
+  ],
+  "clusters": [
+    { "id": "beijing", "name": "北京", "lat": 39.9, "lng": 116.4, "specialty": "新东方总部、好未来和有道的主要办公地，也是出国考试培训的传统中心。", "facts": ["新东方北京 5 所学校、57 个学习中心、1 家书店", "好未来约 7,200 名全职员工在北京", "英国文化教育协会中国主任在北京"], "precision": "官方/年报", "sources": ["eduSec", "tal20f", "bcTeam"] },
+    { "id": "shanghai", "name": "上海", "lat": 31.2, "lng": 121.5, "specialty": "新东方在上海有学校、学习中心和书店。", "facts": ["1 所学校、56 个学习中心、1 家书店"], "precision": "官方/年报", "sources": ["eduSec"] },
+    { "id": "guangzhou", "name": "广州", "lat": 23.1, "lng": 113.3, "specialty": "华南网点最多的城市之一。英国文化教育协会华南负责人驻广州。", "facts": ["新东方广州 1 所学校、68 个学习中心、1 家书店"], "precision": "官方/年报", "sources": ["eduSec", "bcTeam"] },
+    { "id": "nanjing", "name": "南京", "lat": 32.1, "lng": 118.8, "specialty": "新东方学习中心数量最多的城市。", "facts": ["1 所学校、85 个学习中心"], "precision": "官方/年报", "sources": ["eduSec"] },
+    { "id": "hangzhou", "name": "杭州", "lat": 30.3, "lng": 120.2, "specialty": "华东重点城市，学习中心密度高。", "facts": ["1 所学校、75 个学习中心"], "precision": "官方/年报", "sources": ["eduSec"] },
+    { "id": "wuhan", "name": "武汉", "lat": 30.6, "lng": 114.3, "specialty": "华中重点城市。英国文化教育协会设武汉办公室。", "facts": ["新东方武汉 1 所学校、56 个学习中心"], "precision": "官方/年报", "sources": ["eduSec", "bcTeam"] }
+  ],
+  "margins": {
+    "edu2026": [
+      { "product": "教育服务及备考课程", "grossMargin": 60.8, "revenueYi": 40.07 },
+      { "product": "留学咨询服务", "grossMargin": 50.0, "revenueYi": 5.11 },
+      { "product": "自营产品及直播电商", "grossMargin": 35.2, "revenueYi": 8.07 },
+      { "product": "其他", "grossMargin": 34.7, "revenueYi": 3.36 }
+    ],
+    "notes": [
+      { "point": "毛利率由 2026 财年分部净收入减分部营收成本后除以分部净收入得出，保留一位小数。教育服务 60.8%，留学咨询 50.0%，直播电商 35.2%，其他 34.7%。", "precision": "估算" },
+      { "point": "分部经营利润率同样按年报计算：教育服务 23.4%，直播电商 10.9%，留学咨询 12.8%，其他为 -29.3%。其他分部仍在亏损。", "precision": "估算" },
+      { "point": "集团营收成本 25.68 亿美元，占净收入 45.4%；销售及营销 8.56 亿美元，占 15.1%；一般及行政 15.94 亿美元，占 28.2%。", "precision": "官方/年报" },
+      { "point": "好未来 2026 财年毛利率 55.4%，销售及营销费用占净收入 29.5%。高途 2025 年毛利率 67.4%，销售费用占净收入 53.5%。两家成本和获客结构不同，不能直接说谁的课更好卖。", "precision": "官方/年报" }
+    ]
+  },
+  "dealFlow": [
+    { "step": "线索进入", "detail": "新东方课程顾问招聘页写明，公司提供线索，顾问用电话和面咨把意向客户约到校区。高途招聘页也写公司提供体验课名单，顾问不必自己陌拜。" },
+    { "step": "试听与方案", "detail": "顾问介绍课程、价格和班型，素养课还常配合宣讲或体验课。留学顾问则先问国家、学历和预算，再给申请方案。" },
+    { "step": "签约缴费", "detail": "培训费通常预收，再按上课进度确认收入。留学咨询按服务合同收费，具体提成比例招聘页没有统一写法。" },
+    { "step": "上课与学管", "detail": "学管或班主任跟进考勤、续费和家校沟通。新东方南京学管岗位写明续费带有销售性质。" },
+    { "step": "续费、扩科或转介绍", "detail": "课程销售的复购来自续班、扩科和转介绍。留学申请通常一次完成，后续复购弱于课程。" }
+  ],
+  "salesRoles": [
+    {
+      "role": "课程顾问",
+      "stage": "rivals",
+      "date": "2026 年公开招聘",
+      "postings": [
+        { "title": "线下班课课程顾问", "company": "新东方，杭州", "pay": "无责底薪 4.5k + 绩效 0–1.5k + 提成 2%–6%，综合 8–13k/月", "source": "jobXdfCc" },
+        { "title": "初中课程顾问", "company": "新东方，郑州", "pay": "底薪 3000–4500 + 新人绩效 + 提成约 3%–10%；页面称成熟顾问月薪 10–15k", "source": "jobXdfZz" },
+        { "title": "少儿素养课程顾问", "company": "新东方，郑州", "pay": "底薪 3200–4200 + 提成 3%–8%；页面称成熟顾问综合年化月薪 9k–15k", "source": "jobXdfSy" },
+        { "title": "课程顾问", "company": "好未来，北京", "pay": "挂牌 8000–16000 元/月", "source": "jobTalBj" },
+        { "title": "课程顾问", "company": "高途，郑州", "pay": "无责底薪 3.5k + 提成，综合 8–13k，页面称头部可到 3 万以上", "source": "jobGotuZz" }
+      ],
+      "assessment": {
+        "repeat": "中高：续班和扩科会再来，但要靠学管和教学一起留人",
+        "profit": "素养课和新东方教育分部毛利率较高；顾问个人收入仍取决于提成",
+        "support": "中高：有线索、试听和教学配合，不是一个人从零找客户",
+        "transferable": "中：面咨和续费方法能带到其他教培，行业受监管影响",
+        "verdict": "入行岗位多，底薪低。值得做的前提是线索质量稳定、提成规则写清楚。寒暑假更忙，杭州岗位写明旺季可能单休或大小周。"
+      }
+    },
+    {
+      "role": "留学顾问",
+      "stage": "abroad",
+      "date": "2026 年公开招聘",
+      "postings": [
+        { "title": "高端留学顾问（英联邦）", "company": "新东方前途，北京", "pay": "1.5–2.5 万元/月；底薪 + 提成 + 绩效，上不封顶", "source": "jobLxBj" },
+        { "title": "留学顾问", "company": "新东方前途，南昌", "pay": "10,000–20,000 元/月；浮动底薪 3.3k–20k + 提成；页面写 1 年内年薪 8–12 万", "source": "jobLxNc" }
+      ],
+      "assessment": {
+        "repeat": "低到中：一个学生的主申请通常做一次，转介绍和二次申请才是后续",
+        "profit": "留学咨询分部毛利率约 50%，但 2026 财年收入略降",
+        "support": "高：北京岗位写明有文案和后期团队，顾问负责跟进、方案和签约",
+        "transferable": "中高：院校研究和申请流程能留下，但强依赖留学目的地政策",
+        "verdict": "挂牌收入高于普通课程顾问，也更吃英语、经验和签约。适合能长期做咨询的人，不适合只想要稳定底薪的人。"
+      }
+    },
+    {
+      "role": "学管 / 班主任",
+      "stage": "adjacent",
+      "date": "2026-11",
+      "postings": [
+        { "title": "学管班主任（省域 OMO）", "company": "新东方，南京", "pay": "底薪 4000 + 绩效 2000 + 季度绩效；页面写综合 8–12k，挂牌区间 6000–11000 元/月", "source": "jobXgNj" }
+      ],
+      "payNote": "这不是纯销售岗。南京这条招聘写明要做学员续费，带有销售性质。",
+      "assessment": {
+        "repeat": "高：续费是这个岗位的一部分",
+        "profit": "续费不增加多少获客成本，对校区利润重要",
+        "support": "高：和老师、前台一起服务在读学员",
+        "transferable": "中：学员服务经验可迁移，收入上限通常低于头部课程顾问",
+        "verdict": "比课程顾问更稳，销售压力小一些。想做销售的人，要先接受它主要是服务岗。"
+      }
+    },
+    {
+      "role": "教材与渠道销售",
+      "stage": "content",
+      "date": "2026-08",
+      "postings": [
+        { "title": "销售助理", "company": "外研社，北京", "pay": "8000–10000 元/月，13 薪", "source": "jobFltrp" },
+        { "title": "市场经理（阅读分社）", "company": "外研社，北京", "pay": "1–2 万元/月", "source": "jobFltrpMkt" }
+      ],
+      "assessment": {
+        "repeat": "高：教材和馆配按学期、按年代理商返单",
+        "profit": "外研社没有公开分产品毛利率",
+        "support": "高：销售助理岗位要对接储运、出版和客户账期",
+        "transferable": "中高：经销商、回款和招投标经验能带到其他出版发行",
+        "verdict": "比课程顾问更接近渠道销售，收入弹性较小，出差和账期是日常工作。"
+      }
+    },
+    {
+      "role": "高途课程顾问（晚间班）",
+      "stage": "rivals",
+      "date": "2026 年公开招聘",
+      "postings": [
+        { "title": "AI 教育项目课程顾问", "company": "高途", "pay": "无责底薪 4500/5000 + 提成 5%–11%", "source": "jobGotuAi" }
+      ],
+      "payNote": "郑州、成都、西安多条高途课程顾问招聘把工作时间写成下午到晚上 10 点半左右，周一二休息。",
+      "assessment": {
+        "repeat": "中：体验课转正价，之后还要续报",
+        "profit": "高途 2025 年仍亏损，销售费用占收入一半以上",
+        "support": "中：有名单和主讲，顾问负责社群和转化",
+        "transferable": "中：电销和社群转化可迁移",
+        "verdict": "提成比例写得比部分新东方岗位更高，但工时在晚上。先核对作息能不能接受。"
+      }
+    }
+  ],
+  "salesCriteria": [
+    "学员或渠道会不会续费、返单",
+    "这条业务还在不在增长、公司赚不赚钱",
+    "有没有线索、教学、学管或文案团队托底",
+    "做几年能留下课程理解、客户关系和申请经验"
+  ],
+  "travel": [
+    "新东方杭州课程顾问工作日写的是周三到周日，寒暑假可能加班。",
+    "高途多条课程顾问岗位写下午到晚上，并提供晚间打车补贴。",
+    "外研社销售助理写明要能接受出差。",
+    "留学顾问北京岗位写公司提供意向客户，无需外出陌拜。",
+    "公开招聘能看到班次，不能确认每月加班小时。具体强度未做员工调查。"
+  ],
+  "risks": [
+    { "risk": "监管", "detail": "新东方、好未来、高途年报都把双减及后续校外培训规定列为持续风险。义务教育阶段学科培训已经停掉，高中和素养业务仍受地方执行影响。", "precision": "官方/年报", "sources": ["edu20f", "tal20f", "gotu20f"] },
+    { "risk": "留学需求波动", "detail": "新东方年报提示国际关系、签证和海外招生政策会影响出国备考和留学咨询。2026 财年留学咨询收入同比约下降 1%。", "precision": "官方/年报", "sources": ["edu20f"] },
+    { "risk": "获客成本", "detail": "高途 2025 年销售费用 32.89 亿元，占净收入 53.5%。好未来销售及营销费用占 29.5%。增长如果靠投放，利润会被费用吃掉。", "precision": "官方/年报", "sources": ["gotu20f", "tal20f"] },
+    { "risk": "考试渠道变化", "detail": "IDP 进入中国雅思考试，考点供给增加。培训机构的课和考试机构的报名不是同一件事，但考生选择变多。", "precision": "官方/年报", "sources": ["idpFy26", "bcChina"] },
+    { "risk": "新业务亏损", "detail": "新东方“其他”分部 2026 财年经营亏损 9860 万美元。业绩会称文旅仍在亏损。东方甄选已扭亏，但主播和食品安全仍是年报风险。", "precision": "官方/年报", "sources": ["edu20f", "ebFy26"] }
+  ],
+  "gaps": [
+    "全国教培市场规模没有采用无法与年报核对的第三方总数",
+    "新东方课程顾问、学管、留学顾问的准确人数未公开",
+    "教材印刷、课桌椅、全国装修和广告平台的供应商及金额未公开",
+    "文旅收入、大愚文化收入没有从分部里单独拆出",
+    "新东方与 College Board 的现行授权关系未找到可核对文件",
+    "ETS 与教育考试院 2006 年合同之后的现行文本本次没有重新取得",
+    "英国文化教育协会、IDP 都不披露中国区考试收入",
+    "外研社收入和利润金额未公开",
+    "课程顾问提成的实际发放比例、退费扣减规则，招聘页通常不写全"
+  ],
+  "atlasCompanies": [
+    { "slug": "neworiental", "name": "新东方", "role": "集团中心，教育、留学、出版和控股东方甄选" },
+    { "slug": "tal", "name": "好未来", "role": "素养课与学习机，主要竞争对手" },
+    { "slug": "gaotu", "name": "高途", "role": "在线与线下学习服务，销售人员占比高" },
+    { "slug": "eastbuy", "name": "东方甄选", "role": "新东方控股的自营产品与直播电商" },
+    { "slug": "britishcouncil", "name": "英国文化教育协会中国", "role": "雅思在华考试合作方" },
+    { "slug": "fltrp", "name": "外研社", "role": "外语教材与考试内容出版，渠道销售" }
+  ]
+}

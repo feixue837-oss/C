@@ -1,0 +1,324 @@
+{
+  "id": "neworiental",
+  "name_zh": "新东方",
+  "name_en": "New Oriental",
+  "nav_label": "新东方",
+  "nav_sub": "EDU / 9901 · 集团",
+  "sort": 31,
+  "atlas_group": "edu",
+  "country_hq": "北京海淀",
+  "industry": "教培：考试培训、素养、智慧学习、留学咨询、教材与文旅",
+  "ownership": "纽交所 EDU，港交所 9901。开曼控股公司，境内业务主要通过新东方中国等可变利益实体运营。俞敏洪为创始人、执行主席。",
+  "listed": true,
+  "one_liner": "这条教培链的中心公司。2026 财年年报能核对收入分部、学校网点、教师和内容人员。内部部门没有完整官方组织图，课程顾问、学管和留学顾问来自公开招聘，并单独标明。",
+  "careers_url": "https://zhaopin.xdf.cn/",
+  "careers_label": "新东方招聘",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "业务" },
+    { "id": "function", "label": "教学与职能" },
+    { "id": "region", "label": "学校与城市" }
+  ],
+  "chain": {
+    "industry_id": "edu",
+    "position": "教培集团中心：上游采购与授权、同业竞争、考试留学出口，以及留学、文旅、电商和出版",
+    "stages": ["content", "campus", "hardware", "services", "rivals", "exams", "abroad", "adjacent"],
+    "cluster": "北京总部，69 个城市",
+    "legal_entity": "New Oriental Education & Technology Group Inc.；境内运营主体主要为新东方教育科技集团有限公司及其学校、子公司",
+    "legal_note": "2026 财年年报披露持有东方甄选 55.61%。组织树上的课程顾问、学管节点来自招聘，不是年报部门编制。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索课程顾问、学管、前途出国、大愚、南京学习中心",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "no-root",
+    "name": "新东方教育科技集团",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "1993 年由俞敏洪在北京创办。2026 财年净收入 56.61 亿美元。截至 2026 年 5 月 31 日有 75 所学校、1459 个学习中心、约 44,200 名教师。下面按治理、业务、教学交付、招生服务、区域网点和集团其他业务展开。没有官方到部门的完整编制表。",
+    "scale": ["2026 财年净收入 56.61 亿美元", "全职员工 81,054 人", "教师约 44,200 人"],
+    "source": [
+      { "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" },
+      { "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }
+    ],
+    "children": [
+      {
+        "id": "no-gov",
+        "name": "董事会与高管",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "2026 年 9 月年报所载董事会包括俞敏洪、周成刚、谢东萤，以及独立董事李彦宏、李廷斌、诸葛越。",
+        "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }],
+        "children": [
+          { "id": "no-yu", "name": "执行主席 俞敏洪", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "创始人。截至 2026 年 9 月 11 日实益拥有约 12.9% 股份。世纪友好由其持有 99% 股权。", "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }] },
+          { "id": "no-zhou", "name": "董事 周成刚", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "年报董事会成员。公开报道中长期负责集团业务，具体分管条线以公司最新任命为准，年报董事名单本身不写分管部门。", "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }] },
+          { "id": "no-yang", "name": "执行总裁兼首席财务官 杨志辉", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "年报列明职务。持有世纪友好 1% 股权。", "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }] },
+          { "id": "no-board", "name": "独立董事", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "年报所列独立董事为李彦宏、李廷斌、诸葛越。", "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }] }
+        ]
+      },
+      {
+        "id": "no-vie",
+        "name": "上市主体与境内运营",
+        "type": "group",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "开曼公司不直接持有可变利益实体股权，通过外商独资企业和合同安排合并境内学校与子公司。",
+        "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }],
+        "children": [
+          { "id": "no-china", "name": "新东方中国及学校、子公司", "type": "company", "level": 2, "category": "governance", "conf": "official", "plain": "新东方教育科技集团有限公司是境内运营控股主体，并作为学校举办者。教材分销和留学咨询也由多家境内公司经营。", "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }] },
+          { "id": "no-xuncheng", "name": "北京迅程", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "东方甄选的可变利益实体。2024 年 3 月，原东方甄选在线教育业务被新东方收购，此后主要记入备考课程。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] }
+        ]
+      },
+      {
+        "id": "no-edu",
+        "name": "教育服务及备考课程",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "2026 财年分部净收入 40.07 亿美元，占集团 70.8%。营收成本 15.70 亿美元，分部经营利润 9.38 亿美元。",
+        "scale": ["分部净收入 40.07 亿美元", "分部经营利润 9.38 亿美元"],
+        "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }],
+        "children": [
+          { "id": "no-overseas-test", "name": "出国考试培训", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "包括雅思、托福、SAT、AP、A Level、GRE、GMAT 等。2026 财年出国考试培训报名人次约 60.1 万。课程价格年报区间约 1000 至 49800 元，出国课通常更高。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-cn-test", "name": "国内考试培训", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "包括四六级、考研，以及专升本等。2026 财年国内考试培训报名人次约 57.2 万。备考课合计约 117.3 万人次。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-suyang", "name": "非学科素养课", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2021 年后扩展。2026 财年报名人次约 311.7 万，已在约 60 个城市开设。第四季度业绩称覆盖约 60 城、报名人次约 107.2 万。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }, { "title": "新东方 2026 财年第四季度业绩", "url": "https://investor.neworiental.org/news-releases/news-release-details/new-oriental-announces-results-fourth-fiscal-quarter-and-9/" }] },
+          { "id": "no-smart", "name": "智慧学习系统及设备", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2026 财年活跃付费用户 59.8 万，约在 60 个城市使用。后台由教师查看学习进度。硬件外购比例未公开。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-koolearn", "name": "线上课程与 Koolearn", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "线上课通过包括 Koolearn 在内的平台交付。低线城市可用 OMO：名师在线上课，当地助教在现场带班。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] }
+        ]
+      },
+      {
+        "id": "no-teach",
+        "name": "教研、教师与教学质量",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "年报把教师和内容开发当作教育业务的核心投入。教师薪酬是底薪加绩效奖金。",
+        "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }],
+        "children": [
+          { "id": "no-teachers", "name": "教师", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "截至 2026 年 5 月 31 日约 44,200 人，以全职为主，其余为合同教师。暑假备考旺季合同教师会增加。招聘要经过资格测试、面试和试讲。", "scale": ["约 44,200 名教师"], "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-content", "name": "内容开发", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "截至 2026 年 5 月 31 日约 2,600 人从事内容开发。公司使用自有的七步教学法，并按学习数据调整材料。", "scale": ["约 2,600 人"], "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-train", "name": "教师培训", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "通过线上教师培训平台和境内外现场课程做标准化培训。部门人数未单列。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-qad", "name": "教学质量评估", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "年报称为 Quality Assurance Development 系统，用来看教师表现并给出改进建议。人数未公开。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] }
+        ]
+      },
+      {
+        "id": "no-sales",
+        "name": "招生、课程顾问与学管",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "年报说明获客靠品牌、转介绍、试听和广告，并写明要招聘销售及营销人员。课程顾问和学管的岗位名称、薪资来自 2026 年公开招聘，不是年报编制。",
+        "roles": ["课程顾问", "学管 / 班主任"],
+        "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }],
+        "children": [
+          {
+            "id": "no-cc",
+            "name": "课程顾问",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "招聘页把课程顾问写成招生老师：电话邀约、体验课后面咨、老生扩科。杭州班课岗位写底薪 4.5k、提成 2%–6%，综合 8–13k。郑州岗位写底薪加提成，成熟顾问综合收入更高。提成是否扣退费，页面通常不写全。",
+            "roles": ["课程顾问", "课程顾问-储备店长-校区店长"],
+            "source": [
+              { "title": "新东方杭州课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC120002360J40985534502.htm" },
+              { "title": "新东方郑州初中课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC120002360J41001131402.htm" }
+            ],
+            "children": [
+              { "id": "no-cc-k12", "name": "素养与中学课程顾问", "type": "internal", "level": 3, "category": "business", "conf": "public", "plain": "郑州招聘把小学素养、初中班课、高中班课和一对一分列。一对一页面写提成参考 3%–5%，并称客单价更高。这些是招聘口径。", "source": [{ "title": "新东方郑州 K12 课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC120002360J40965739702.htm" }] },
+              { "id": "no-cc-lead", "name": "线索与市场配合", "type": "internal", "level": 3, "category": "function", "conf": "public", "plain": "郑州初中课程顾问招聘写公司提供线索池，顾问不必陌拜。市场部人数未公开。", "source": [{ "title": "新东方郑州初中课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC120002360J41001131402.htm" }] }
+            ]
+          },
+          {
+            "id": "no-xg",
+            "name": "学管 / 班主任",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "负责学员接待、课时、家校沟通和续费。南京岗位写底薪 4000 加绩效，并明确续费带有销售性质。北京国际教育方向学管招聘写续费只占工作的 10%–20%。",
+            "roles": ["学管师", "班主任", "学习管理师"],
+            "source": [
+              { "title": "新东方南京学管班主任招聘", "url": "https://zhaodagong.com/job/16944496" },
+              { "title": "新东方北京学管师招聘", "url": "https://www.liepin.com/job/1968463047.shtml" }
+            ]
+          },
+          { "id": "no-campus-ops", "name": "校区运营", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "课程顾问招聘把晋升写成顾问、储备店长、校区店长、区域经理。店长负责校区业绩和现场管理。这是招聘页的晋升描述，年报没有店长人数。", "source": [{ "title": "新东方郑州课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC120002360J40965739702.htm" }] }
+        ]
+      },
+      {
+        "id": "no-region",
+        "name": "学校与学习中心网络",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "年报按城市列出学校、学习中心和书店。大城市学校带完整行政服务，学习中心以教室和有限报名功能为主。",
+        "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }],
+        "children": [
+          { "id": "no-bj", "name": "北京学校网络", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "5 所学校、57 个学习中心、1 家书店。总部在海淀中街 6 号。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-east", "name": "上海、南京、杭州", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "上海 1 所学校、56 个学习中心；南京 85 个学习中心；杭州 75 个学习中心。南京是年报表中学习中心最多的城市。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-south", "name": "广州、深圳、武汉", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "广州 68 个学习中心，深圳 42 个，武汉 56 个。广州另有 1 家书店。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] },
+          { "id": "no-other-city", "name": "其余城市学校", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "年报列出 69 个城市的网点。多数城市是 1 所学校加若干学习中心。完整名单见年报城市表，这里不逐城展开。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] }
+        ]
+      },
+      {
+        "id": "no-abroad",
+        "name": "留学咨询",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "2026 财年分部净收入 5.11 亿美元，经营利润 6543 万美元。对外常用前途出国品牌。顾问、文案和后期的编制年报没有拆开。",
+        "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }],
+        "children": [
+          { "id": "no-lx-advisor", "name": "留学顾问", "type": "internal", "level": 2, "category": "business", "conf": "public", "plain": "招聘主体常见为北京新东方前途出国咨询或留学服务公司。工作是跟进意向客户、做方案、签约。北京英联邦高端顾问挂牌 1.5–2.5 万元/月，结构为底薪、提成和绩效。", "roles": ["留学顾问", "留学咨询顾问"], "source": [{ "title": "新东方前途高端留学顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CCL1482093140J40863267513.htm" }] },
+          { "id": "no-lx-delivery", "name": "申请与后期服务", "type": "internal", "level": 2, "category": "function", "conf": "public", "plain": "北京留学顾问招聘写要配合市场、文案和后期团队。后期编制和薪资未在该招聘页给出。", "source": [{ "title": "新东方前途高端留学顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CCL1482093140J40863267513.htm" }] }
+        ]
+      },
+      {
+        "id": "no-books",
+        "name": "教材、大愚文化与书店",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "教材及分销 2026 财年未达到单独报告的定量门槛，并入“其他”。2026 财年产品收入中，图书及其他教材销售 8340 万美元。",
+        "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }],
+        "children": [
+          { "id": "no-dayu", "name": "新东方大愚文化", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "集团内容出版品牌。2026 年新东方网称其继续拥有《剑桥雅思官方真题集》在中国大陆的发行权。大愚自身收入未单独披露。", "source": [{ "title": "新东方网：剑桥雅思官方真题集 21", "url": "https://www.xdf.cn/info/202607/15262219.html" }] },
+          { "id": "no-stores", "name": "自营书店与经销商", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "截至 2026 年 5 月 31 日有 8 家自营书店、350 家第三方经销商。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] }
+        ]
+      },
+      {
+        "id": "no-tour",
+        "name": "新东方文旅",
+        "type": "internal",
+        "level": 1,
+        "category": "business",
+        "conf": "public",
+        "plain": "年报把游学、研学营和文化旅游列为新业务，并持有旅行社业务许可。收入没有单独披露。2026 财年第四季度业绩会称研学约在 55 城开展，康养文旅与超过 45 家机构合作，文旅仍在亏损。内部部门图未公开。",
+        "source": [
+          { "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" },
+          { "title": "新东方 2026 财年第四季度业绩", "url": "https://investor.neworiental.org/news-releases/news-release-details/new-oriental-announces-results-fourth-fiscal-quarter-and-9/" }
+        ]
+      },
+      {
+        "id": "no-eb",
+        "name": "东方甄选",
+        "type": "company",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "港股 1797，新东方持股 55.61%。自营产品和直播电商单独建档。新东方合并报表中该分部 2026 财年净收入 8.07 亿美元。",
+        "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }]
+      },
+      {
+        "id": "no-func",
+        "name": "集团职能",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "年报披露一般及行政开支，以及未分配企业开支 3.49 亿美元。财务、人力、技术的部门人数没有拆开。",
+        "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }],
+        "children": [
+          { "id": "no-fin", "name": "财务", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "首席财务官杨志辉。财务人员总数未公开。", "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }] },
+          { "id": "no-hr", "name": "人力资源与招聘", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "年报称扩张学习中心和文旅时人员增加，推高人力成本。人力资源部门人数未公开。", "source": [{ "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }] },
+          { "id": "no-tech", "name": "技术与 OMO 系统", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "年报称用 OMO 系统连接线下课堂和线上教学，并用学习数据保持教学质量。技术人员数量未单列。", "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2026 财年（截至 2026-05-31）",
+    "currency": "美元",
+    "accounting": "美国公认会计原则",
+    "accuracy": "官方年报",
+    "total_revenue": { "display": "56.61 亿美元", "yoy": "+15.5%" },
+    "segments": [
+      { "name": "教育服务及备考课程", "value": 4006.8, "display": "40.07 亿美元", "share": "占 70.8%" },
+      { "name": "自营产品及直播电商", "value": 806.9, "display": "8.07 亿美元", "share": "占 14.3%" },
+      { "name": "留学咨询服务", "value": 511.3, "display": "5.11 亿美元", "share": "占 9.0%" },
+      { "name": "其他", "value": 336.3, "display": "3.36 亿美元", "share": "教材分销未单独达到报告门槛" }
+    ],
+    "segments_note": "分部收入来自 2026 财年年报。教育服务营收成本 15.70 亿美元，留学咨询营收成本 2.56 亿美元，直播电商营收成本 5.23 亿美元。毛利率见产业链页的估算。",
+    "cost_breakdown": [
+      { "item": "营收成本", "amount": "25.68 亿美元", "pct_of_revenue": "45.4%", "note": "教育业务主要是教师课酬、奖金和租金" },
+      { "item": "销售及营销开支", "amount": "8.56 亿美元", "pct_of_revenue": "15.1%" },
+      { "item": "一般及行政开支", "amount": "15.94 亿美元", "pct_of_revenue": "28.2%" },
+      { "item": "经营利润", "amount": "6.43 亿美元", "pct_of_revenue": "11.4%", "yoy": "+50.2%" },
+      { "item": "净利润", "amount": "5.17 亿美元", "pct_of_revenue": "9.1%" }
+    ],
+    "note": "销售及营销开支用合并利润表的 8.56 亿美元。分部表里的销售及营销合计略低，差额在未分配项目，不在这里重算。",
+    "source": [
+      { "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": 81054, "as_of": "2026-05-31", "accuracy": "官方年报", "note": "全职员工。另有合同教师及员工 7,318 人。投资者关系页把两者合计写成超过 88,300 人。" },
+    "china": { "value": "未按境内外拆分", "accuracy": "未公开", "note": "年报写分支机构在中国 69 个城市，没有给出境外员工数。" },
+    "departments": [
+      { "unit": "教师", "value": "约 44,200", "accuracy": "官方年报", "note": "含全职和合同教师，年报用“约”。" },
+      { "unit": "内容开发", "value": "约 2,600", "accuracy": "官方年报" },
+      { "unit": "课程顾问", "value": null, "accuracy": "未公开", "note": "招聘量大，但没有全国人数。" },
+      { "unit": "学管 / 班主任", "value": null, "accuracy": "未公开" },
+      { "unit": "留学顾问", "value": null, "accuracy": "未公开" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "未按人均披露到手工资", "accuracy": "未公开", "note": "年报称教师薪酬为固定底薪加绩效奖金，并称这一组合在国内民办教育中具有竞争力。没有给出平均工资。" },
+    "departments": "年报不按课程顾问、学管或留学顾问披露薪资。",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年公开招聘",
+      "bands": [
+        { "role": "课程顾问（班课）", "cities": "杭州", "range": "综合 8,000–13,000 元/月", "note": "底薪 4.5k + 绩效 + 提成 2%–6%" },
+        { "role": "初中课程顾问", "cities": "郑州", "range": "成熟顾问页面称 10,000–15,000 元/月", "note": "底薪 3000–4500 + 提成约 3%–10%" },
+        { "role": "学管班主任", "cities": "南京", "range": "挂牌 6,000–11,000 元/月", "note": "页面另写综合 8–12k" },
+        { "role": "留学顾问", "cities": "北京", "range": "15,000–25,000 元/月", "note": "底薪 + 提成 + 绩效" },
+        { "role": "留学顾问", "cities": "南昌", "range": "10,000–20,000 元/月", "note": "页面写 1 年内年薪 8–12 万" }
+      ],
+      "note": "挂牌薪资来自招聘转载，投递前要核对原帖。教师课时费未找到可引用的全国标准。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有足够的员工公开评价可支撑全公司评级。销售和教学岗位的班次能从招聘页看到。" },
+    "departments": [
+      { "unit": "课程顾问", "rating": "反馈不足", "rationale": "杭州岗位写周三到周日上班，寒暑假可能单休或大小周。这是招聘说明，不是工时统计。" },
+      { "unit": "学管 / 班主任", "rating": "反馈不足", "rationale": "南京岗位写春秋季朝九晚六、周一周二休息，寒暑假按排课调整。" },
+      { "unit": "教师", "rating": "反馈不足", "rationale": "年报说明暑假是备考旺季，没有公布课时上限。" }
+    ],
+    "caveat": "工作强度缺少可靠的员工公开反馈，标为反馈不足。"
+  },
+  "china_footprint": {
+    "cities": ["北京", "上海", "广州", "南京", "杭州", "武汉", "成都", "西安", "郑州"],
+    "summary": "69 个城市有网点。这里只列学习中心较多或作为总部的城市。",
+    "entities": ["新东方教育科技集团有限公司", "北京新东方前途出国咨询有限公司", "北京新东方大愚文化传播有限公司"],
+    "source": [{ "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }]
+  },
+  "sources": [
+    { "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" },
+    { "title": "New Oriental 20-F FY2026", "url": "https://www.sec.gov/Archives/edgar/data/1372920/000119312526397192/d157159d20f.htm" }
+  ],
+  "footer": {
+    "reading": "收入、分部、网点、教师和内容人员来自 2026 财年年报。课程顾问、学管和留学顾问来自公开招聘，属于推断出的岗位层，不是官方组织图。文旅收入未单独披露。",
+    "sources": [
+      { "title": "新东方 2026 财年年报", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201154_c.pdf" }
+    ],
+    "careers": true
+  }
+}

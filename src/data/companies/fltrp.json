@@ -1,0 +1,170 @@
+{
+  "id": "fltrp",
+  "name_zh": "外研社",
+  "name_en": "FLTRP",
+  "nav_label": "外研社",
+  "nav_sub": "外语教材出版",
+  "sort": 36,
+  "atlas_group": "edu",
+  "country_hq": "北京海淀",
+  "industry": "外语教材、阅读与教育出版",
+  "ownership": "北京外国语大学所属出版机构。未上市，收入和利润金额未公开。",
+  "listed": false,
+  "one_liner": "外语教材和阅读产品的出版社，也是培训机构上游的内容方。没有年报。组织架构按外研社自己发布的经营会和社长文章整理，销售岗位来自公开招聘。",
+  "careers_url": "https://www.fltrp.com/",
+  "careers_label": "外研社官网",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "出版业务" },
+    { "id": "function", "label": "职能与数字" },
+    { "id": "region", "label": "营销与渠道" }
+  ],
+  "chain": {
+    "industry_id": "edu",
+    "position": "上游内容与教材出版；与培训机构是内容和渠道关系，不是已核对的独家供应合同",
+    "stages": ["content", "services"],
+    "cluster": "北京",
+    "legal_entity": "外语教学与研究出版社",
+    "legal_note": "本次没有找到外研社与新东方之间的现行独家供应合同。两者都做外语教材和考试相关内容，页面把外研社作为出版环节的代表公司，并单独标明。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索基础教育、外研在线、销售助理、阅读分社",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "fl-root",
+    "name": "外语教学与研究出版社",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "北京外国语大学所属。2023 年社长寄语写员工 2,222 人。2024 年社长文章写员工超过 2,200 人，全职数字化员工超过四分之一。收入金额未公开。2026 财年经营总结会称完成收入和利润指标。",
+    "scale": ["员工超过 2,200 人（2024 年口径）", "收入金额未公开"],
+    "source": [
+      { "title": "外研社 2024 社长文章", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml" },
+      { "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" }
+    ],
+    "children": [
+      {
+        "id": "fl-gov",
+        "name": "社委会",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "2026 年 12 月经营总结会列出的社领导包括社长王芳、总编辑常小玲、副社长王勇、副总编辑彭冬林。",
+        "source": [{ "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" }],
+        "children": [
+          { "id": "fl-president", "name": "社长 王芳", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "外研集团党委书记、董事长，外研社社长。", "source": [{ "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" }] },
+          { "id": "fl-editor", "name": "总编辑 常小玲", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "2026 财年经营总结会由总编辑主持。此前公开报道中的总编辑姓名与 2026 年 12 月会议报道不同，以最近一次会议报道为准。", "source": [{ "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" }] }
+        ]
+      },
+      {
+        "id": "fl-biz",
+        "name": "出版业务板块",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "2026 年会议按基础教育、高等教育与职业教育、一般图书汇报。2024 年会议还点名多个分社和外研在线。",
+        "source": [
+          { "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" },
+          { "title": "外研社 2024 财年经营总结会", "url": "https://www.fltrp.com/c/2024-11-29/526297.shtml" }
+        ],
+        "children": [
+          { "id": "fl-basic", "name": "基础教育", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "教材进入中小学教学场景。2024 年文章称全国约三分之一中小学生使用外研社英语教材。这是出版社自己的口径。", "source": [{ "title": "外研社 2024 社长文章", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml" }] },
+          { "id": "fl-higher", "name": "高等教育与职业教育", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2024 年文章称全国约一半大学生使用外研社英语教材。职业教育出版分社在 2024 年经营会上单独汇报。", "source": [{ "title": "外研社 2024 社长文章", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml" }, { "title": "外研社 2024 财年经营总结会", "url": "https://www.fltrp.com/c/2024-11-29/526297.shtml" }] },
+          { "id": "fl-trade", "name": "一般图书与阅读", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "阅读出版分社在 2024 年经营会上汇报。分级阅读面向家庭和培训场景，和学校教材不是同一条销售线。", "source": [{ "title": "外研社 2024 财年经营总结会", "url": "https://www.fltrp.com/c/2024-11-29/526297.shtml" }] },
+          { "id": "fl-online", "name": "外研在线", "type": "company", "level": 2, "category": "business", "conf": "official", "plain": "全资数字化子公司。2024 年文章称外研在线约 500 人，是数字出版的核心载体。", "source": [{ "title": "外研社 2024 社长文章", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml" }] }
+        ]
+      },
+      {
+        "id": "fl-sales",
+        "name": "营销与销售",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "经营会把销售作为专项汇报。2026 年会议提出营销体系数字化、私域和分领域营销。销售人员总数未公开。",
+        "source": [{ "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" }],
+        "children": [
+          { "id": "fl-basic-mkt", "name": "基础营销", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "公开招聘有基础营销中心市场经理，职责是辖区数字产品推广、客户维护和出差。薪资该条未写明。", "roles": ["市场经理"], "source": [{ "title": "外研社基础营销中心市场经理", "url": "https://offerseek.ai/jobs/257522" }] },
+          { "id": "fl-sales-asst", "name": "销售助理", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "2026 年招聘：制单发货、客户对接、账期和退货。挂牌 8000–10000 元/月，13 薪，要求能出差。这是渠道销售支持，不是课程顾问。", "roles": ["销售助理"], "source": [{ "title": "外研社销售助理招聘", "url": "https://www.quanzhi.com/job/6a7f59e9f87cf99210ca15b4" }] },
+          { "id": "fl-read-mkt", "name": "阅读分社市场", "type": "internal", "level": 2, "category": "region", "conf": "public", "plain": "阅读分社市场经理招聘负责达人合作、直播和销售指标，挂牌 1–2 万元/月。", "roles": ["市场经理"], "source": [{ "title": "外研社阅读分社市场经理招聘", "url": "https://www.zhaopin.com/jobdetail/CC000385270J40864547701.htm" }] }
+        ]
+      },
+      {
+        "id": "fl-func",
+        "name": "职能与共享",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "2024 年经营会提到经营、财务、人力、销售专项，以及职能部门和共享中心。人数未拆。",
+        "source": [{ "title": "外研社 2024 财年经营总结会", "url": "https://www.fltrp.com/c/2024-11-29/526297.shtml" }],
+        "children": [
+          { "id": "fl-digital", "name": "数字业务管理", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "社长文章称设有数字业务论证与评审委员会，分社内也有数字资源团队，对接外研在线。", "source": [{ "title": "外研社 2024 社长文章", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml" }] },
+          { "id": "fl-share", "name": "共享中心与职能", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "2024 年会议由职能部门和共享中心汇报。具体部门名单没有在该新闻里列全。", "source": [{ "title": "外研社 2024 财年经营总结会", "url": "https://www.fltrp.com/c/2024-11-29/526297.shtml" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "未公开",
+    "summary": "外研社不公布收入、成本和利润金额。官网只写完成收入和利润指标，或收入利润增长。",
+    "public_figures": [
+      { "metric": "员工", "value": "2,222 人", "period": "2023", "accuracy": "官方年报", "note": "2024 年社长新春寄语" },
+      { "metric": "员工", "value": "超过 2,200 人", "period": "2024", "accuracy": "官方年报", "note": "社长文章；全职数字化员工超过四分之一" },
+      { "metric": "外研在线", "value": "约 500 人", "period": "2024", "accuracy": "官方年报", "note": "社长文章" }
+    ],
+    "source": [
+      { "title": "外研社 2024 社长文章", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml" },
+      { "title": "外研社 2023 年员工口径", "url": "https://www.fltrp.com/c/2024-02-06/522203.shtml" }
+    ]
+  },
+  "headcount": {
+    "company_wide": { "value": "超过 2,200", "as_of": "2024 年文章", "accuracy": "官方年报", "note": "2023 年精确口径是 2,222 人。2026 年会议只写参会干部员工 2000 余人，不能当成最新在职总数。" },
+    "china": { "value": "未单列", "accuracy": "未公开", "note": "总部和主要招聘在北京海淀。" },
+    "departments": [
+      { "unit": "外研在线", "value": "约 500", "accuracy": "官方年报" },
+      { "unit": "销售人员", "value": null, "accuracy": "未公开" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "未公开", "accuracy": "未公开" },
+    "departments": "出版社不披露部门平均工资。",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年公开招聘",
+      "bands": [
+        { "role": "销售助理", "cities": "北京", "range": "8,000–10,000 元/月，13 薪", "note": "猎聘转载，2026-08" },
+        { "role": "市场经理（阅读分社）", "cities": "北京", "range": "10,000–20,000 元/月", "note": "智联招聘" }
+      ],
+      "note": "这些岗位做教材和图书渠道，提成规则未公开。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有足够员工公开评价。" },
+    "departments": [
+      { "unit": "销售与市场", "rating": "反馈不足", "rationale": "销售助理和市场经理招聘都写要能接受出差或业绩压力。" }
+    ],
+    "caveat": "工作强度缺少可靠公开反馈。"
+  },
+  "china_footprint": {
+    "cities": ["北京"],
+    "summary": "总部和本次收录的招聘都在北京海淀。全国营销人员分布未公开。",
+    "source": [{ "title": "外研社官网", "url": "https://www.fltrp.com/" }]
+  },
+  "sources": [
+    { "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" },
+    { "title": "外研社 2024 社长文章", "url": "https://www.fltrp.com/c/2024-09-23/523929.shtml" }
+  ],
+  "footer": {
+    "reading": "组织和人数来自外研社自己的会议报道和社长文章。收入金额未公开。销售岗位来自公开招聘。与新东方的供应关系本次没有核对到合同，页面按出版环节的代表公司处理。",
+    "sources": [{ "title": "外研社 2026 财年经营总结会", "url": "http://www.fltrp.com/c/2026-12-23/545488.shtml" }],
+    "careers": true
+  }
+}

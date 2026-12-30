@@ -1,0 +1,201 @@
+{
+  "id": "tal",
+  "name_zh": "好未来",
+  "name_en": "TAL Education",
+  "nav_label": "好未来",
+  "nav_sub": "TAL · 学而思",
+  "sort": 32,
+  "atlas_group": "edu",
+  "country_hq": "北京",
+  "industry": "教培：学习服务与学习内容解决方案",
+  "ownership": "纽交所上市，TAL。开曼控股公司，境内主要通过学而思等可变利益实体运营。张邦鑫为董事长兼首席执行官。",
+  "listed": true,
+  "one_liner": "新东方在素养课和学习硬件上的主要对手。年报能核对收入拆分、学习中心和员工数。课程顾问来自公开招聘。",
+  "careers_url": "https://job.tal.com/",
+  "careers_label": "好未来招聘",
+  "filters": [
+    { "id": "all", "label": "全部" },
+    { "id": "governance", "label": "治理" },
+    { "id": "business", "label": "业务" },
+    { "id": "function", "label": "职能" },
+    { "id": "region", "label": "城市与网点" }
+  ],
+  "chain": {
+    "industry_id": "edu",
+    "position": "竞争对手：学而思学习服务，以及学习机和配套内容",
+    "stages": ["rivals", "hardware"],
+    "cluster": "北京总部，45 个城市及境外若干城市",
+    "legal_entity": "TAL Education Group；境内主要运营主体包括北京学而思教育科技有限公司、北京学而思网络科技有限公司等",
+    "legal_note": "2026 财年可变利益实体及其子公司贡献净收入的 78.6%。"
+  },
+  "filter_mode": "category",
+  "search_placeholder": "搜索学而思培优、学习机、课程顾问、学习中心",
+  "header_layout": "foreign",
+  "finance_layout": "foreign",
+  "people_layout": "foreign",
+  "org_tree": {
+    "id": "tal-root",
+    "name": "好未来教育集团",
+    "type": "group",
+    "level": 0,
+    "category": "governance",
+    "conf": "official",
+    "plain": "2026 财年净收入 30.09 亿美元。学习服务 19.47 亿美元，学习内容解决方案 10.62 亿美元。截至 2026 年 2 月 28 日有 602 个学习中心。年报没有完整内部组织图。",
+    "scale": ["净收入 30.09 亿美元", "全职员工约 26,100 人", "学习中心 602 个"],
+    "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }],
+    "children": [
+      {
+        "id": "tal-gov",
+        "name": "治理与可变利益实体",
+        "type": "parent",
+        "level": 1,
+        "category": "governance",
+        "conf": "official",
+        "plain": "张邦鑫为董事长兼首席执行官。年报列出学而思教育、学而思网络等可变利益实体。",
+        "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }],
+        "children": [
+          { "id": "tal-ceo", "name": "董事长兼首席执行官 张邦鑫", "type": "internal", "level": 2, "category": "governance", "conf": "official", "plain": "年报披露其持有 30.1% 普通股、75.2% 投票权。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] },
+          { "id": "tal-vie", "name": "学而思教育与学而思网络", "type": "company", "level": 2, "category": "governance", "conf": "official", "plain": "境内学校和学习业务主要通过这些可变利益实体及其子公司开展。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] }
+        ]
+      },
+      {
+        "id": "tal-biz",
+        "name": "两条收入线",
+        "type": "group",
+        "level": 1,
+        "category": "business",
+        "conf": "official",
+        "plain": "年报只拆成学习服务及其他、学习内容解决方案，没有再公布学而思培优的单独收入。",
+        "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }],
+        "children": [
+          { "id": "tal-service", "name": "学习服务及其他", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2026 财年收入 19.47 亿美元，占 64.7%，同比增长 26.9%。年报称增长主要来自学而思培优扩容带来的人次增加。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] },
+          { "id": "tal-device", "name": "学习内容解决方案", "type": "internal", "level": 2, "category": "business", "conf": "official", "plain": "2026 财年收入 10.62 亿美元，占 35.3%，同比增长 48.4%。年报称增长主要来自学习设备和配套数字内容的图书。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] },
+          { "id": "tal-think", "name": "Think Academy 等境外品牌", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "年报把 Think Academy 列为中国内地以外的品牌。境外收入没有单独数字。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] }
+        ]
+      },
+      {
+        "id": "tal-net",
+        "name": "学习中心网络",
+        "type": "group",
+        "level": 1,
+        "category": "region",
+        "conf": "official",
+        "plain": "学习中心是上课的实体地点。收入仍集中在少数城市。",
+        "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }],
+        "children": [
+          { "id": "tal-centers", "name": "学习中心", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "2026 年 2 月 28 日有 602 个学习中心，分布在中国 45 个城市及境外若干城市。上年是 526 个、40 个城市。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] },
+          { "id": "tal-bj", "name": "北京校区与办公室", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "北京租赁学习中心和服务中心约 57,800 平方米，办公室约 44,600 平方米。约 7,200 名全职员工在北京。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] },
+          { "id": "tal-cities", "name": "其他城市", "type": "internal", "level": 2, "category": "region", "conf": "official", "plain": "年报点名北京、上海、广州、深圳、成都的学习服务收入占比较高，但没有给出各城金额。其余 44 个城市及境外合计租赁学习中心约 567,500 平方米。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] }
+        ]
+      },
+      {
+        "id": "tal-people",
+        "name": "教师、销售与支持",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "年报披露全职员工和合同教师，没有按教师、销售拆分全职人数。",
+        "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }],
+        "children": [
+          { "id": "tal-teachers", "name": "教师", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "全职教师人数未单列。另有约 1,800 名合同教师。营收成本包括教师课酬和绩效奖金。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] },
+          { "id": "tal-rd", "name": "教研与学习机产品", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "年报把研发人才和教师一起列为扩张所需人员。学习机依赖存储、处理器等部件，部件涨价会压毛利。研发人数未公开。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] },
+          {
+            "id": "tal-cc",
+            "name": "课程顾问",
+            "type": "internal",
+            "level": 2,
+            "category": "business",
+            "conf": "public",
+            "plain": "公开招聘把课程顾问写成邀约到访、匹配课程、维护在读学员。北京岗位挂牌 8000–16000 元/月。校招页面写保障年薪 10–15 万，并写明这是有销售属性的工作。人数未公开。",
+            "roles": ["课程顾问", "学而思课程顾问"],
+            "source": [
+              { "title": "好未来北京课程顾问招聘", "url": "https://www.zhaopin.com/jobdetail/CC602273320J40851332001.htm" },
+              { "title": "学而思课程顾问 27 秋招", "url": "https://job.tal.com/campus/home/positions/3d64af44-b109-4cca-b4ed-f0e64bfae2a6?orgId=tal&route_code=kg8Meh" }
+            ]
+          },
+          { "id": "tal-mkt", "name": "销售及营销", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "2026 财年销售及营销费用 8.89 亿美元，占净收入 29.5%。费用包括广告、推广和销售人员薪酬。销售人员人数未公开。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] }
+        ]
+      },
+      {
+        "id": "tal-func",
+        "name": "职能",
+        "type": "group",
+        "level": 1,
+        "category": "function",
+        "conf": "official",
+        "plain": "一般及行政费用 5.00 亿美元。财务、人力的人数未拆开。",
+        "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }],
+        "children": [
+          { "id": "tal-ga", "name": "一般及行政", "type": "internal", "level": 2, "category": "function", "conf": "official", "plain": "2026 财年一般及行政费用 5.00 亿美元。部门名单年报没有给出。", "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }] }
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "status": "已核实",
+    "fiscal_year": "2026 财年（截至 2026-02-28）",
+    "currency": "美元",
+    "accounting": "美国公认会计原则",
+    "accuracy": "官方年报",
+    "total_revenue": { "display": "30.09 亿美元", "yoy": "+33.7%" },
+    "segments": [
+      { "name": "学习服务及其他", "value": 1947.0, "display": "19.47 亿美元", "share": "占 64.7%" },
+      { "name": "学习内容解决方案", "value": 1062.0, "display": "10.62 亿美元", "share": "占 35.3%" }
+    ],
+    "segments_note": "年报没有公布分业务毛利率。学习机收入含在学习内容解决方案里。",
+    "cost_breakdown": [
+      { "item": "营收成本", "amount": "13.43 亿美元", "pct_of_revenue": "44.6%" },
+      { "item": "毛利", "amount": "16.65 亿美元", "pct_of_revenue": "55.4%" },
+      { "item": "销售及营销费用", "amount": "8.89 亿美元", "pct_of_revenue": "29.5%" },
+      { "item": "一般及行政费用", "amount": "5.00 亿美元", "pct_of_revenue": "16.6%" },
+      { "item": "经营利润", "amount": "2.76 亿美元", "pct_of_revenue": "9.2%" },
+      { "item": "净利润", "amount": "5.30 亿美元", "pct_of_revenue": "17.6%", "note": "合并净利润；归母净利润本次未单独从利润表摘出" }
+    ],
+    "note": "毛利率由净收入和营收成本计算。净利润取合并报表约数，精确到百万美元。",
+    "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }]
+  },
+  "headcount": {
+    "company_wide": { "value": 26100, "as_of": "2026-02-28", "accuracy": "官方年报", "note": "约数。另有约 1,800 名合同教师。" },
+    "china": { "value": "未单列", "accuracy": "未公开", "note": "约 7,200 人在北京，约 18,900 人在中国其他地方及境外。" },
+    "departments": [
+      { "unit": "北京全职员工", "value": "约 7,200", "accuracy": "官方年报" },
+      { "unit": "合同教师", "value": "约 1,800", "accuracy": "官方年报" },
+      { "unit": "课程顾问", "value": null, "accuracy": "未公开" }
+    ]
+  },
+  "compensation": {
+    "company_level": { "value": "未披露人均工资", "accuracy": "未公开", "note": "年报称员工薪酬包括基本工资和绩效奖金。" },
+    "departments": "年报不按课程顾问披露薪资。",
+    "china": {
+      "accuracy": "公开招聘/职场参考",
+      "currency": "人民币",
+      "as_of": "2026 年公开招聘",
+      "bands": [
+        { "role": "课程顾问", "cities": "北京", "range": "8,000–16,000 元/月", "note": "智联招聘挂牌" },
+        { "role": "学而思课程顾问（校招）", "cities": "多城市", "range": "保障年薪 10–15 万", "note": "好未来招聘官网，2026-11-26" }
+      ],
+      "note": "校招页还写签单提成区间，属于招聘宣传，实际发放规则要看录用文件。"
+    }
+  },
+  "work_intensity": {
+    "overall": { "rating": "反馈不足", "rationale": "没有足够员工公开评价。" },
+    "departments": [
+      { "unit": "课程顾问", "rating": "反馈不足", "rationale": "广州课程顾问招聘写周一休息、周二到周日上班。校招页写要接受周末和节假日排班。" }
+    ],
+    "caveat": "工作强度缺少可靠公开反馈。"
+  },
+  "china_footprint": {
+    "cities": ["北京", "上海", "广州", "深圳", "成都"],
+    "summary": "学习中心覆盖 45 个国内城市。年报点名的收入集中城市如上。",
+    "source": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }]
+  },
+  "sources": [
+    { "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }
+  ],
+  "footer": {
+    "reading": "收入、网点、员工来自 2026 财年 20-F。课程顾问来自公开招聘。全职教师人数和课程顾问人数未公开。",
+    "sources": [{ "title": "好未来 2026 财年 20-F", "url": "https://www.sec.gov/Archives/edgar/data/1499620/000110465926073410/tal-20260228x20f.htm" }],
+    "careers": true
+  }
+}
